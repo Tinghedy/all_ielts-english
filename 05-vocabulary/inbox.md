@@ -643,3 +643,8 @@
 - outrageous
   - 💡 adj. 駭人聽聞的、過分的，常用於形容行為或價格極度不合理或令人震驚。
   - 📝 The cost of accommodation in major cities has reached outrageous levels. (大城市的住宿費用已經達到了令人咋舌的程度。)
+
+## 2026-11-29
+- hold it in
+  - 💡 ph. 忍住（情緒、笑聲或生理需求等），常搭配 feelings 或 laughter。
+  - 📝 It is not healthy to hold your emotions in when you are facing heavy stress. (面對沉重壓力時，把情緒忍在心裡是不健康的。)
