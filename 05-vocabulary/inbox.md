@@ -640,3 +640,6 @@
   - ✏️ 原寫：put me in the good mood｜應使用不定冠詞 a 而非定冠詞 the，因為 mood 在此為可數名詞的首次提及。
   - 💡 put someone in a good mood (片語) 使某人心情好；常用搭配詞為 put/get sb in a good mood。
   - 📝 Listening to classical music always puts me in a good mood before a stressful exam. (聽古典音樂總能在壓力大的考試前讓我有好心情。)
+- outrageous
+  - 💡 adj. 駭人聽聞的、過分的，常用於形容行為或價格極度不合理或令人震驚。
+  - 📝 The cost of accommodation in major cities has reached outrageous levels. (大城市的住宿費用已經達到了令人咋舌的程度。)
