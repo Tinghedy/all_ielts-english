@@ -648,3 +648,6 @@
 - hold it in
   - 💡 ph. 忍住（情緒、笑聲或生理需求等），常搭配 feelings 或 laughter。
   - 📝 It is not healthy to hold your emotions in when you are facing heavy stress. (面對沉重壓力時，把情緒忍在心裡是不健康的。)
+- feel critical to
+  - 💡 critical to (形容詞片語)：對...至關重要、不可或缺（常接於be動詞後，同義詞為crucial to）。
+  - 📝 Government funding is critical to the success of higher education. (政府資金對於高等教育的成功至關重要。)
