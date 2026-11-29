@@ -700,3 +700,6 @@
 - morph
   - 💡 v. 改變，轉化（指形體或結構上的顯著變化，常與 into 搭配使用）
   - 📝 With the rapid advancement of artificial intelligence, traditional education is morphing into a more personalized learning experience. (隨著人工智慧的快速發展，傳統教育正轉變為更具個人化的學習體驗。)
+- illuminate
+  - 💡 vt. 闡明、解釋；照亮。常搭配 issues, concepts 等抽象名詞，指使複雜的概念變得清晰易懂。
+  - 📝 The professor used recent research data to illuminate the complex economic issue. (教授利用最近的研究數據來闡明這個複雜的經濟問題。)
