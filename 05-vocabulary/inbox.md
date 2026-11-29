@@ -694,3 +694,6 @@
 - brush up on
   - 💡 phrv. 重溫，複習（知識或技能），常用於改善或恢復先前學過但生疏的事物。
   - 📝 I need to brush up on my academic writing skills before taking the IELTS exam. (我需要在參加雅思考試前複習我的學術寫作技巧。)
+- Veteran
+  - 💡 n. 老兵、退伍軍人；有經驗的老手（常搭配 experienced veteran）
+  - 📝 The company hired a veteran software engineer to lead the new tech project. (這家公司雇用了一位資深軟體工程師來帶領這項新的科技專案。)
