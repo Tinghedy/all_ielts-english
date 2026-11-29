@@ -666,3 +666,6 @@
 - lately
   - 💡 adv. 最近，近來（常與現在完成時連用，指過去一段時間到現在）
   - 📝 There has been a significant increase in remote working opportunities lately. (最近遠距工作的機會顯著增加。)
+- urban air quality
+  - 💡 n. 都市空氣品質（phr.，常搭配 improve、monitor、deteriorate）
+  - 📝 Governments must take immediate action to improve urban air quality. (政府必須立即採取行動以改善都市空氣品質。)
