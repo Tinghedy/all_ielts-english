@@ -663,3 +663,6 @@
 - offer different perspectives
   - 💡 offer different perspectives (v. phr.) 提供不同的觀點。常用於討論或寫作中表達多角度思考。
   - 📝 Group discussions allow students to share ideas and offer different perspectives on global issues. (小組討論能讓學生分享想法，並對全球議題提供不同的觀點。)
+- lately
+  - 💡 adv. 最近，近來（常與現在完成時連用，指過去一段時間到現在）
+  - 📝 There has been a significant increase in remote working opportunities lately. (最近遠距工作的機會顯著增加。)
