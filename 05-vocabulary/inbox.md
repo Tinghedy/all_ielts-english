@@ -672,3 +672,6 @@
 - disciple
   - 💡 n. 信徒、門徒（指宗教、哲學或政治領袖的追隨者）
   - 📝 The professor inspired a group of loyal disciples who continued his research in artificial intelligence. (這位教授啟發了一群忠實的門徒，他們繼續他在人工智慧領域的研究。)
+- a text
+  - 💡 text (n.) 指文字、正文或傳送簡訊（當動詞用）。常見搭配詞為 send a text。
+  - 📝 Candidates should read the text carefully before answering the reading comprehension questions. (考生在回答閱讀測驗題目之前，應仔細閱讀文章。)
