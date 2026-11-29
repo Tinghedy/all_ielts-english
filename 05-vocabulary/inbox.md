@@ -697,3 +697,6 @@
 - Veteran
   - 💡 n. 老兵、退伍軍人；有經驗的老手（常搭配 experienced veteran）
   - 📝 The company hired a veteran software engineer to lead the new tech project. (這家公司雇用了一位資深軟體工程師來帶領這項新的科技專案。)
+- morph
+  - 💡 v. 改變，轉化（指形體或結構上的顯著變化，常與 into 搭配使用）
+  - 📝 With the rapid advancement of artificial intelligence, traditional education is morphing into a more personalized learning experience. (隨著人工智慧的快速發展，傳統教育正轉變為更具個人化的學習體驗。)
