@@ -669,3 +669,6 @@
 - urban air quality
   - 💡 n. 都市空氣品質（phr.，常搭配 improve、monitor、deteriorate）
   - 📝 Governments must take immediate action to improve urban air quality. (政府必須立即採取行動以改善都市空氣品質。)
+- disciple
+  - 💡 n. 信徒、門徒（指宗教、哲學或政治領袖的追隨者）
+  - 📝 The professor inspired a group of loyal disciples who continued his research in artificial intelligence. (這位教授啟發了一群忠實的門徒，他們繼續他在人工智慧領域的研究。)
