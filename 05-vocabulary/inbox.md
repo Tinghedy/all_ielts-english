@@ -657,3 +657,6 @@
 - when I grew up
   - 💡 grow up (v. phr.) 成長、長大，常用於談論童年經歷或人生變化。
   - 📝 When I grew up in a rural area, I learned to appreciate nature. (當我在鄉村長大時，我學會了欣賞大自然。)
+- enter graduate school
+  - 💡 動詞片語，進入研究所就讀（enter 亦可用 go to 或 be admitted to）。
+  - 📝 Many ambitious students strive to enter graduate school after completing their undergraduate degrees. (許多有抱負的學生在完成大學學業後，努力考取研究所。)
