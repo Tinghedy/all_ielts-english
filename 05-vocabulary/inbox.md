@@ -691,3 +691,6 @@
 - cram for
   - 💡 phrasal verb, 臨時抱佛腳、死記硬背以應付考試。常與 exam 或 test 搭配。
   - 📝 Many university students tend to cram for their final exams at the last minute. (許多大學生往往在最後一關才臨時抱佛腳準備期末考。)
+- brush up on
+  - 💡 phrv. 重溫，複習（知識或技能），常用於改善或恢復先前學過但生疏的事物。
+  - 📝 I need to brush up on my academic writing skills before taking the IELTS exam. (我需要在參加雅思考試前複習我的學術寫作技巧。)
