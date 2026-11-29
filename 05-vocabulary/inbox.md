@@ -654,3 +654,6 @@
 - indulge
   - 💡 v. 放縱，沉溺（常與介詞 in 並用，表 indulge in sth）
   - 📝 Many busy professionals tend to indulge in online shopping to relieve stress. (許多忙碌的專業人士傾向於沉溺於網購來釋放壓力。)
+- when I grew up
+  - 💡 grow up (v. phr.) 成長、長大，常用於談論童年經歷或人生變化。
+  - 📝 When I grew up in a rural area, I learned to appreciate nature. (當我在鄉村長大時，我學會了欣賞大自然。)
