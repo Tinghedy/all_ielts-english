@@ -651,3 +651,6 @@
 - feel critical to
   - 💡 critical to (形容詞片語)：對...至關重要、不可或缺（常接於be動詞後，同義詞為crucial to）。
   - 📝 Government funding is critical to the success of higher education. (政府資金對於高等教育的成功至關重要。)
+- indulge
+  - 💡 v. 放縱，沉溺（常與介詞 in 並用，表 indulge in sth）
+  - 📝 Many busy professionals tend to indulge in online shopping to relieve stress. (許多忙碌的專業人士傾向於沉溺於網購來釋放壓力。)
