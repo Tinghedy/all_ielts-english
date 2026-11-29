@@ -660,3 +660,6 @@
 - enter graduate school
   - 💡 動詞片語，進入研究所就讀（enter 亦可用 go to 或 be admitted to）。
   - 📝 Many ambitious students strive to enter graduate school after completing their undergraduate degrees. (許多有抱負的學生在完成大學學業後，努力考取研究所。)
+- offer different perspectives
+  - 💡 offer different perspectives (v. phr.) 提供不同的觀點。常用於討論或寫作中表達多角度思考。
+  - 📝 Group discussions allow students to share ideas and offer different perspectives on global issues. (小組討論能讓學生分享想法，並對全球議題提供不同的觀點。)
