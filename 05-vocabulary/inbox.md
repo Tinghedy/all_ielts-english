@@ -678,3 +678,6 @@
 - cheetah and jackal
   - 💡 n. 獵豹與胡狼，皆為非洲大草原常見的掠食性動物。
   - 📝 The cheetah and the jackal often compete for food in the savannah ecosystem. (獵豹與胡狼經常在稀樹草原生態系統中競爭食物。)
+- it’s down to luck
+  - 💡 ph. 歸因於，取決於（片語，常接 noun / V-ing，表示某事的結果完全由某因素決定）
+  - 📝 Success in this competitive job market is not just down to luck, but also hard work and preparation. (在這個競爭激烈的就業市場中成功不只是靠運氣，還需要努力與準備。)
