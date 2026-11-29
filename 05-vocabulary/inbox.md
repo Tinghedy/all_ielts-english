@@ -684,3 +684,7 @@
 - the fewest people
   - 💡 fewest (adj.) 最少的，用於可數名詞複數前，表數量極低（常與 the 連用）。
   - 📝 The remote-learning program aims to ensure the fewest people drop out of school. (遠距學習計畫旨在確保最少的人中途輟學。)
+- my undergraduate degree is in Chinese literature
+  - ✏️ 原寫：my undergraduate degree is Chinese literature｜學位主修應使用介系詞 in，表達主修某個學科。
+  - 💡 undergraduate degree (n.) 學士學位。常用搭配：have an undergraduate degree in [主修科目]。
+  - 📝 Having an undergraduate degree in environmental science helps me understand climate change better. (擁有環境科學學士學位有助於我更好地理解氣候變遷。)
