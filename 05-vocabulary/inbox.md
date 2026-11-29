@@ -681,3 +681,6 @@
 - it’s down to luck
   - 💡 ph. 歸因於，取決於（片語，常接 noun / V-ing，表示某事的結果完全由某因素決定）
   - 📝 Success in this competitive job market is not just down to luck, but also hard work and preparation. (在這個競爭激烈的就業市場中成功不只是靠運氣，還需要努力與準備。)
+- the fewest people
+  - 💡 fewest (adj.) 最少的，用於可數名詞複數前，表數量極低（常與 the 連用）。
+  - 📝 The remote-learning program aims to ensure the fewest people drop out of school. (遠距學習計畫旨在確保最少的人中途輟學。)
