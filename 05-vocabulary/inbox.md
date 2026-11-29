@@ -688,3 +688,6 @@
   - ✏️ 原寫：my undergraduate degree is Chinese literature｜學位主修應使用介系詞 in，表達主修某個學科。
   - 💡 undergraduate degree (n.) 學士學位。常用搭配：have an undergraduate degree in [主修科目]。
   - 📝 Having an undergraduate degree in environmental science helps me understand climate change better. (擁有環境科學學士學位有助於我更好地理解氣候變遷。)
+- cram for
+  - 💡 phrasal verb, 臨時抱佛腳、死記硬背以應付考試。常與 exam 或 test 搭配。
+  - 📝 Many university students tend to cram for their final exams at the last minute. (許多大學生往往在最後一關才臨時抱佛腳準備期末考。)
