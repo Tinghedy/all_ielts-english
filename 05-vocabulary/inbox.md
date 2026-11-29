@@ -675,3 +675,6 @@
 - a text
   - 💡 text (n.) 指文字、正文或傳送簡訊（當動詞用）。常見搭配詞為 send a text。
   - 📝 Candidates should read the text carefully before answering the reading comprehension questions. (考生在回答閱讀測驗題目之前，應仔細閱讀文章。)
+- cheetah and jackal
+  - 💡 n. 獵豹與胡狼，皆為非洲大草原常見的掠食性動物。
+  - 📝 The cheetah and the jackal often compete for food in the savannah ecosystem. (獵豹與胡狼經常在稀樹草原生態系統中競爭食物。)
