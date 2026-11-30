@@ -752,3 +752,7 @@
 - underwhelming
   - 💡 adj. 不如預期的，令人失望的（通常用來形容某事未達到期望的水準）
   - 📝 The government's new policy on carbon emissions has been described as underwhelming by environmental experts. (政府關於碳排放的新政策被環境專家形容為令人失望的。)
+- live up
+  - ✏️ 原寫：live uo｜拼字錯誤，應將 uo 改為 up 組成片語。
+  - 💡 live up (phrv.) 實踐、達到（期望或標準），常與 to 連用 (live up to expectations)。
+  - 📝 Students often feel pressured to live up to their parents' high expectations. (學生們常感到壓力，要達到父母的高期望。)
