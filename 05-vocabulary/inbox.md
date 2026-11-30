@@ -749,3 +749,6 @@
 - cramped
   - 💡 adj. 狹窄的、擁擠的（常形容房間、空間等小到讓人活動不便）
   - 📝 Many university students have to live in cramped dormitories. (許多大學生被迫住在狹窄的宿舍裡。)
+- underwhelming
+  - 💡 adj. 不如預期的，令人失望的（通常用來形容某事未達到期望的水準）
+  - 📝 The government's new policy on carbon emissions has been described as underwhelming by environmental experts. (政府關於碳排放的新政策被環境專家形容為令人失望的。)
