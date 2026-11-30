@@ -720,3 +720,6 @@
 - patient and encouraging
   - 💡 patient (adj. 有耐心的，常與 with 搭配) / encouraging (adj. 鼓勵人的)
   - 📝 The teacher was patient and encouraging during the online lecture. (這位老師在線上講課時既有耐心又鼓勵人。)
+- sticking to my favorite places
+  - 💡 phr. 堅持、固守（某個習慣、計劃或地方），後方常接名詞或動名詞。
+  - 📝 I prefer sticking to my favorite places when I travel rather than exploring unfamiliar cities. (我旅遊時比較喜歡固守自己最愛的地方，而不是去探索不熟悉的城市。)
