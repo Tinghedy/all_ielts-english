@@ -730,3 +730,6 @@
   - ✏️ 原寫：That really brought out the taste of the other ingredients. So, you had tried different types of Mexican food Before｜將完成式「had tried」改為「have tried」，並將句尾改為問號。
   - 💡 bring out (phr. v.) 突顯、發揮（特質或味道），常用於形容食物、特色等。
   - 📝 Adding a pinch of salt can really bring out the natural sweetness of the vegetables. (加一小撮鹽真的能突顯蔬菜的自然甜味。)
+- stood out
+  - 💡 phrv. 突出，顯眼；表現優秀（動詞片語，常搭配 from 或 among 使用）
+  - 📝 Her innovative approach to the environmental crisis made her project stand out among all the submissions. (她對環境危機的創新方法使她的專案在所有提交的作品中脫穎而出。)
