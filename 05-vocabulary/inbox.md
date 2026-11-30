@@ -782,3 +782,7 @@
   - ✏️ 原寫：t quite straightforward｜漏掉主詞與be動詞，應補上「It's」使句型完整。
   - 💡 straightforward (adj.) 簡單易懂的、直接的。常搭配 it is straightforward to do sth。
   - 📝 It is quite straightforward to analyze the data using this software. (使用這個軟體來分析數據相當簡單明瞭。)
+- outskirts
+  - ✏️ 原寫：outskirt｜outskirt 通常以複數形態 outskirts 使用，表示郊區。
+  - 💡 outskirts (n. 複數) 城市外緣、郊區，常用搭配詞為 on the outskirts。
+  - 📝 Many commuters choose to live on the outskirts of the city to save on housing costs. (許多通勤族選擇住在城市郊區以節省住房成本。)
