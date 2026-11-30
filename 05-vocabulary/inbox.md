@@ -726,3 +726,7 @@
 - take risks
   - 💡 take risks (片語 v.) 冒險，指在不確定結果的情況下採取行動，常搭配 take calculated risks（承擔經過計算的風險）。
   - 📝 Entrepreneurs often need to take risks to achieve business success. (企業家通常需要冒險來取得商業成功。)
+- That really brought out the taste of the other ingredients. So, you have tried different types of Mexican food before?
+  - ✏️ 原寫：That really brought out the taste of the other ingredients. So, you had tried different types of Mexican food Before｜將完成式「had tried」改為「have tried」，並將句尾改為問號。
+  - 💡 bring out (phr. v.) 突顯、發揮（特質或味道），常用於形容食物、特色等。
+  - 📝 Adding a pinch of salt can really bring out the natural sweetness of the vegetables. (加一小撮鹽真的能突顯蔬菜的自然甜味。)
