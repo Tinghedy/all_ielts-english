@@ -743,3 +743,6 @@
 - American-style
   - 💡 adj. 美式風格的，通常用於描述建築、教育或生活方式等名詞前。
   - 📝 Many modern universities have adopted an American-style education system. (許多現代大學已經採用了美式教育體制。)
+- unpretentious
+  - 💡 adj. 謙遜的、不造作的（常指人低調隨和，或事物樸實無華）
+  - 📝 Despite his immense wealth, the CEO lives a remarkably unpretentious lifestyle. (儘管擁有巨額財富，這位執行長過著非常樸實無華的生活。)
