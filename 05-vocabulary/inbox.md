@@ -762,3 +762,6 @@
 - casually
   - 💡 adv. 隨意地、輕鬆地；偶然地。常修飾動詞，表示不拘小節或非正式的態度。
   - 📝 Employees are allowed to dress casually on Fridays to create a relaxed work environment. (員工星期五可以穿著隨意上班，以營造輕鬆的工作環境。)
+- eat like a horse
+  - 💡 (片語) 形容食量很大、胃口極佳 (動詞片語，通常不加冠詞 a 以外的變化)。
+  - 📝 Athletes often need to eat like a horse to maintain their high energy levels during intense training. (運動員在密集訓練期間經常需要吃得很多，以維持他們的高能量水準。)
