@@ -786,3 +786,6 @@
   - ✏️ 原寫：outskirt｜outskirt 通常以複數形態 outskirts 使用，表示郊區。
   - 💡 outskirts (n. 複數) 城市外緣、郊區，常用搭配詞為 on the outskirts。
   - 📝 Many commuters choose to live on the outskirts of the city to save on housing costs. (許多通勤族選擇住在城市郊區以節省住房成本。)
+- This trend provides individuals with greater access to information, enabling them to broaden their understanding of the digital world
+  - 💡 access (n.) 接近、取得的機會；通常搭配介系詞 to 使用，表示「獲得...的管道」。
+  - 📝 Online libraries give students greater access to educational resources for their research. (線上圖書館讓學生有更多機會取得研究用的教育資源。)
