@@ -778,3 +778,7 @@
 - a sense of accomplishment
   - 💡 n. 成就感（常用搭配詞如: gain / achieve a sense of accomplishment）
   - 📝 Volunteers often gain a deep sense of accomplishment from helping disadvantaged communities. (志工常從協助弱勢社區中獲得深刻的成就感。)
+- It's quite straightforward
+  - ✏️ 原寫：t quite straightforward｜漏掉主詞與be動詞，應補上「It's」使句型完整。
+  - 💡 straightforward (adj.) 簡單易懂的、直接的。常搭配 it is straightforward to do sth。
+  - 📝 It is quite straightforward to analyze the data using this software. (使用這個軟體來分析數據相當簡單明瞭。)
