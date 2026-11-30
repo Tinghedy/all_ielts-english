@@ -792,3 +792,7 @@
 - profound
   - 💡 adj. 深遠的、深刻的；常用於形容影響、改變或感受（如 profound impact / change）。
   - 📝 Technology has a profound impact on modern education. (科技對現代教育有深遠的影響。)
+- queue
+  - ✏️ 原寫：queqe｜原字拼寫錯誤，正確的拼法為 queue。
+  - 💡 n. / v. 行列、隊伍；排隊等候（常見搭配詞：form a queue, wait in a queue）
+  - 📝 Passengers had to wait in a long queue to pass through airport security. (乘客們必須在大排長龍的隊伍中等待通過機場安檢。)
