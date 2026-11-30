@@ -765,3 +765,7 @@
 - eat like a horse
   - 💡 (片語) 形容食量很大、胃口極佳 (動詞片語，通常不加冠詞 a 以外的變化)。
   - 📝 Athletes often need to eat like a horse to maintain their high energy levels during intense training. (運動員在密集訓練期間經常需要吃得很多，以維持他們的高能量水準。)
+- have a sweet food
+  - ✏️ 原寫：have a sweet foods｜food 在此作為不可數或總稱時通常不用複數形式 foods，應改為單數 food。
+  - 💡 sweet food (n.) 甜食，通常指含有大量糖分的糖果、甜點等食物。
+  - 📝 Eating too much sweet food can lead to various health problems like obesity. (吃太多甜食會導致肥胖等各種健康問題。)
