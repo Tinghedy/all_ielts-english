@@ -796,3 +796,7 @@
   - ✏️ 原寫：queqe｜原字拼寫錯誤，正確的拼法為 queue。
   - 💡 n. / v. 行列、隊伍；排隊等候（常見搭配詞：form a queue, wait in a queue）
   - 📝 Passengers had to wait in a long queue to pass through airport security. (乘客們必須在大排長龍的隊伍中等待通過機場安檢。)
+- warm-hearted
+  - ✏️ 原寫：warm hearted｜複合形容詞 warm-hearted 需要加上連字號連接。
+  - 💡 warm-hearted (adj.) 熱心腸的、善良的；常搭配 person 或 individual。
+  - 📝 Volunteering at the local shelter allowed me to meet many warm-hearted people who care deeply about animal welfare. (在當地收容所當志工讓我遇到許多熱心腸的人，他們非常關心動物福利。)
