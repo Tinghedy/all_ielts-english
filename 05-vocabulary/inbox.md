@@ -723,3 +723,6 @@
 - sticking to my favorite places
   - 💡 phr. 堅持、固守（某個習慣、計劃或地方），後方常接名詞或動名詞。
   - 📝 I prefer sticking to my favorite places when I travel rather than exploring unfamiliar cities. (我旅遊時比較喜歡固守自己最愛的地方，而不是去探索不熟悉的城市。)
+- take risks
+  - 💡 take risks (片語 v.) 冒險，指在不確定結果的情況下採取行動，常搭配 take calculated risks（承擔經過計算的風險）。
+  - 📝 Entrepreneurs often need to take risks to achieve business success. (企業家通常需要冒險來取得商業成功。)
