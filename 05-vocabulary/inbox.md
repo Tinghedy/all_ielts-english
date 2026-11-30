@@ -772,3 +772,6 @@
 - grab a bite
   - 💡 (phr.) 隨便吃點東西、吃個便餐（動詞片語，常用於肚子餓時簡單覓食）
   - 📝 We only have ten minutes before the lecture, so let's grab a bite at the cafeteria. (我們在講座開始前只有十分鐘，所以在自助餐廳隨便吃點東西吧。)
+- spend extra time helping me
+  - 💡 spend + 時間 + V-ing（動詞片語）花時間做某事，常用於表達投入心力或資源。
+  - 📝 Teachers should spend extra time helping students who are falling behind in class. (老師們應該花額外時間幫助班上進度落後的學生。)
