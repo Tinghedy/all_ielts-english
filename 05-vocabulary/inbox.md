@@ -746,3 +746,6 @@
 - unpretentious
   - 💡 adj. 謙遜的、不造作的（常指人低調隨和，或事物樸實無華）
   - 📝 Despite his immense wealth, the CEO lives a remarkably unpretentious lifestyle. (儘管擁有巨額財富，這位執行長過著非常樸實無華的生活。)
+- cramped
+  - 💡 adj. 狹窄的、擁擠的（常形容房間、空間等小到讓人活動不便）
+  - 📝 Many university students have to live in cramped dormitories. (許多大學生被迫住在狹窄的宿舍裡。)
