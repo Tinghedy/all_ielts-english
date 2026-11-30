@@ -775,3 +775,6 @@
 - spend extra time helping me
   - 💡 spend + 時間 + V-ing（動詞片語）花時間做某事，常用於表達投入心力或資源。
   - 📝 Teachers should spend extra time helping students who are falling behind in class. (老師們應該花額外時間幫助班上進度落後的學生。)
+- a sense of accomplishment
+  - 💡 n. 成就感（常用搭配詞如: gain / achieve a sense of accomplishment）
+  - 📝 Volunteers often gain a deep sense of accomplishment from helping disadvantaged communities. (志工常從協助弱勢社區中獲得深刻的成就感。)
