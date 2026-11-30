@@ -740,3 +740,6 @@
   - ✏️ 原寫：mexican burrito｜國家或地區的形容詞首字母必須大寫。
   - 💡 Mexican (adj.) 墨西哥的；burrito (n.) 墨西哥捲餅（常搭配 eat, order ）。
   - 📝 Many busy office workers choose to order a Mexican burrito for a quick lunch during work hours. (許多忙碌的上班族選擇在工作時間點一份墨西哥捲餅作為快速午餐。)
+- American-style
+  - 💡 adj. 美式風格的，通常用於描述建築、教育或生活方式等名詞前。
+  - 📝 Many modern universities have adopted an American-style education system. (許多現代大學已經採用了美式教育體制。)
