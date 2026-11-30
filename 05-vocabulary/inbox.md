@@ -733,3 +733,6 @@
 - stood out
   - 💡 phrv. 突出，顯眼；表現優秀（動詞片語，常搭配 from 或 among 使用）
   - 📝 Her innovative approach to the environmental crisis made her project stand out among all the submissions. (她對環境危機的創新方法使她的專案在所有提交的作品中脫穎而出。)
+- meal
+  - 💡 n. 餐，一餐（可數名詞，常用搭配詞如 have a meal、prepare a meal）
+  - 📝 Eating a healthy meal before studying can improve your concentration. (在讀書前吃一餐健康的食物可以提升你的專注力。)
