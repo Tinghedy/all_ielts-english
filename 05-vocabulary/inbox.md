@@ -759,3 +759,6 @@
 - dining experience
   - 💡 n. 用餐體驗（常搭配 pleasant、unpleasant 等形容詞）
   - 📝 The restaurant offers customers a truly unforgettable dining experience. (這家餐廳提供顧客真正難忘的用餐體驗。)
+- casually
+  - 💡 adv. 隨意地、輕鬆地；偶然地。常修飾動詞，表示不拘小節或非正式的態度。
+  - 📝 Employees are allowed to dress casually on Fridays to create a relaxed work environment. (員工星期五可以穿著隨意上班，以營造輕鬆的工作環境。)
