@@ -714,3 +714,6 @@
 - attend after-school tutoring lessons
   - 💡 v. phr. 參加課後補習（tutoring 為名詞或形容詞，指個別或小班教學）
   - 📝 Many high school students in Taiwan attend after-school tutoring lessons to improve their exam scores. (台灣許多高中生參加課後補習班以提高考試成績。)
+- abacus
+  - 💡 n. 算盤；一種古老的計算工具，常用於指代傳統或基礎的計算方式。
+  - 📝 Despite the dominance of digital calculators, some elementary schools still teach children how to use an abacus. (儘管電子計算機佔據主導地位，一些小學仍然教導兒童如何使用算盤。)
