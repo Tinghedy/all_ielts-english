@@ -736,3 +736,7 @@
 - meal
   - 💡 n. 餐，一餐（可數名詞，常用搭配詞如 have a meal、prepare a meal）
   - 📝 Eating a healthy meal before studying can improve your concentration. (在讀書前吃一餐健康的食物可以提升你的專注力。)
+- Mexican burrito
+  - ✏️ 原寫：mexican burrito｜國家或地區的形容詞首字母必須大寫。
+  - 💡 Mexican (adj.) 墨西哥的；burrito (n.) 墨西哥捲餅（常搭配 eat, order ）。
+  - 📝 Many busy office workers choose to order a Mexican burrito for a quick lunch during work hours. (許多忙碌的上班族選擇在工作時間點一份墨西哥捲餅作為快速午餐。)
