@@ -703,3 +703,8 @@
 - illuminate
   - 💡 vt. 闡明、解釋；照亮。常搭配 issues, concepts 等抽象名詞，指使複雜的概念變得清晰易懂。
   - 📝 The professor used recent research data to illuminate the complex economic issue. (教授利用最近的研究數據來闡明這個複雜的經濟問題。)
+
+## 2026-11-30
+- I worked as a UI/UX designer at a tech company.
+  - 💡 UI/UX designer (n.) 使用者介面與使用者體驗設計師，常搭配 work as (擔任) 使用。
+  - 📝 Many tech companies are looking for talented UI/UX designers to improve user engagement. (許多科技公司都在尋找優秀的 UI/UX 設計師來提升使用者參與度。)
