@@ -789,3 +789,6 @@
 - This trend provides individuals with greater access to information, enabling them to broaden their understanding of the digital world
   - 💡 access (n.) 接近、取得的機會；通常搭配介系詞 to 使用，表示「獲得...的管道」。
   - 📝 Online libraries give students greater access to educational resources for their research. (線上圖書館讓學生有更多機會取得研究用的教育資源。)
+- profound
+  - 💡 adj. 深遠的、深刻的；常用於形容影響、改變或感受（如 profound impact / change）。
+  - 📝 Technology has a profound impact on modern education. (科技對現代教育有深遠的影響。)
