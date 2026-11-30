@@ -708,3 +708,6 @@
 - I worked as a UI/UX designer at a tech company.
   - 💡 UI/UX designer (n.) 使用者介面與使用者體驗設計師，常搭配 work as (擔任) 使用。
   - 📝 Many tech companies are looking for talented UI/UX designers to improve user engagement. (許多科技公司都在尋找優秀的 UI/UX 設計師來提升使用者參與度。)
+- wrap up
+  - 💡 phrv. 圓滿結束、告一段落（常搭配 project, meeting, discussion 等受詞）
+  - 📝 We need to wrap up the meeting before five o'clock to catch the train. (我們必須在五點前結束會議去趕火車。)
