@@ -769,3 +769,6 @@
   - ✏️ 原寫：have a sweet foods｜food 在此作為不可數或總稱時通常不用複數形式 foods，應改為單數 food。
   - 💡 sweet food (n.) 甜食，通常指含有大量糖分的糖果、甜點等食物。
   - 📝 Eating too much sweet food can lead to various health problems like obesity. (吃太多甜食會導致肥胖等各種健康問題。)
+- grab a bite
+  - 💡 (phr.) 隨便吃點東西、吃個便餐（動詞片語，常用於肚子餓時簡單覓食）
+  - 📝 We only have ten minutes before the lecture, so let's grab a bite at the cafeteria. (我們在講座開始前只有十分鐘，所以在自助餐廳隨便吃點東西吧。)
