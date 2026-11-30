@@ -756,3 +756,6 @@
   - ✏️ 原寫：live uo｜拼字錯誤，應將 uo 改為 up 組成片語。
   - 💡 live up (phrv.) 實踐、達到（期望或標準），常與 to 連用 (live up to expectations)。
   - 📝 Students often feel pressured to live up to their parents' high expectations. (學生們常感到壓力，要達到父母的高期望。)
+- dining experience
+  - 💡 n. 用餐體驗（常搭配 pleasant、unpleasant 等形容詞）
+  - 📝 The restaurant offers customers a truly unforgettable dining experience. (這家餐廳提供顧客真正難忘的用餐體驗。)
