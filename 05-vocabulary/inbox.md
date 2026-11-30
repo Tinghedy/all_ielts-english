@@ -711,3 +711,6 @@
 - wrap up
   - 💡 phrv. 圓滿結束、告一段落（常搭配 project, meeting, discussion 等受詞）
   - 📝 We need to wrap up the meeting before five o'clock to catch the train. (我們必須在五點前結束會議去趕火車。)
+- attend after-school tutoring lessons
+  - 💡 v. phr. 參加課後補習（tutoring 為名詞或形容詞，指個別或小班教學）
+  - 📝 Many high school students in Taiwan attend after-school tutoring lessons to improve their exam scores. (台灣許多高中生參加課後補習班以提高考試成績。)
