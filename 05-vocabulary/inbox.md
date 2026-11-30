@@ -717,3 +717,6 @@
 - abacus
   - 💡 n. 算盤；一種古老的計算工具，常用於指代傳統或基礎的計算方式。
   - 📝 Despite the dominance of digital calculators, some elementary schools still teach children how to use an abacus. (儘管電子計算機佔據主導地位，一些小學仍然教導兒童如何使用算盤。)
+- patient and encouraging
+  - 💡 patient (adj. 有耐心的，常與 with 搭配) / encouraging (adj. 鼓勵人的)
+  - 📝 The teacher was patient and encouraging during the online lecture. (這位老師在線上講課時既有耐心又鼓勵人。)
