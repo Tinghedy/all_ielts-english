@@ -921,3 +921,6 @@
 - bring considerable benefits
   - 💡 bring considerable benefits (片語) 帶來相當大的好處，常用於表達某政策或科技帶來的正面影響。
   - 📝 Implementing renewable energy sources can bring considerable benefits to the local economy. (實施再生能源可以為當地經濟帶來相當大的好處。)
+- it does more harm than good
+  - 💡 phr. 得不償失，弊多於利 (用作動詞片語，表示某事的負面影響大於正面效益)
+  - 📝 Banning mobile phones in schools may do more harm than good by hindering digital literacy. (在學校禁止使用手機可能會弊多於利，因為這會妨礙數位素養的培養。)
