@@ -811,3 +811,6 @@
 - similar to sth,
   - 💡 adj. 與...相似（常搭配 be similar to，用於比較兩者）
   - 📝 Online learning is similar to traditional classroom education in terms of structure. (線上學習在結構上與傳統課堂教育相似。)
+- notably
+  - 💡 adverb 顯著地、特別是，常用品來引出顯著的例子或強調某事。
+  - 📝 Many industries are adopting AI technologies, notably in the manufacturing and healthcare sectors. (許多產業正在採用人工智慧技術，特別是在製造業和醫療保健領域。)
