@@ -905,3 +905,7 @@
 - fall to a low
   - 💡 (v. phr.) 跌至低谷、降到最低點（常用於描述數據、價格或水準下降）。
   - 📝 Sales figures fell to a low last month due to fierce market competition. (由於激烈的市場競爭，上個月的銷售額跌至谷底。)
+- particularly
+  - ✏️ 原寫：paticularlly｜原單字拼字錯誤，正確拼法為 particularly。
+  - 💡 adv. 特別、尤其（用以強調某個特定的人、事、物或情況）
+  - 📝 Remote learning has become particularly popular among working professionals. (遠距學習在在職人士中變得特別受歡迎。)
