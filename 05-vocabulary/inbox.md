@@ -936,3 +936,6 @@
 - fulfilling
   - 💡 adj. 令人滿足的、具成就感的，常用於形容工作、經驗或生活方式。
   - 📝 Working as a volunteer can be a deeply fulfilling experience. (當志工可以是一段極具成就感的經驗。)
+- heart-warming
+  - 💡 adj. 溫馨的、令人感動的，常用於形容事件、故事或手勢等（作定語時常寫作 heart-warming，也可寫作 heartwarming）。
+  - 📝 The community's support for the homeless family was truly heart-warming. (社區對無家可歸家庭的支持真的很溫馨。)
