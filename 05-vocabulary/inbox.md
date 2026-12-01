@@ -880,3 +880,6 @@
 - taxation
   - 💡 n. 稅收，課稅（不可數；常搭配 raise taxation、taxation system）
   - 📝 The government plans to increase taxation on carbon emissions to protect the environment. (政府計劃提高碳排放稅以保護環境。)
+- MSG
+  - 💡 n. 訊息、留言（可數名詞，常用作簡訊或通訊軟體的代稱，常搭配 send a message）
+  - 📝 Candidates should read the exam instructions carefully before sending any message to the supervisor. (考生在向監考官發送任何訊息之前，應仔細閱讀考試說明。)
