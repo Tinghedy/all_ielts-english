@@ -820,3 +820,6 @@
 - figure
   - 💡 n. 數字、數據；人物；身材。常用於 IELTS 圖表題描述數據（如: employment figure）。
   - 📝 The government needs to address the rising unemployment figure immediately. (政府必須立即解決不斷攀升的失業數據問題。)
+- by far
+  - 💡 副詞片語，意為「顯然地、最……（用於加強最高級或比較級的語氣）」。
+  - 📝 Remote work is by far the most popular option among young professionals today. (遠距工作是當今青年專業人士中最受歡迎的選擇。)
