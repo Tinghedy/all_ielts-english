@@ -851,3 +851,6 @@
 - food additives
   - 💡 食品添加物 (n.)，指加入食物中以改善保存期限或外觀的化學物質，常搭配 harmful additives
   - 📝 Many processed snacks contain high levels of artificial food additives. (許多加工零食含有大量的人工食品添加物。)
+- be a viable / practical approach
+  - 💡 viable / practical approach (片語) 切實可行的辦法，形容方案或策略具備成功執行的潛力。
+  - 📝 Investing in renewable energy is a viable approach to reducing carbon emissions. (投資再生能源是減少碳排放切實可行的辦法。)
