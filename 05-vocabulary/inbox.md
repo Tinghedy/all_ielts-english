@@ -927,3 +927,6 @@
 - far outweigh
   - 💡 ph.v. 遠大於、勝過（常作及物動詞片語，主語通常為抽象名詞如 advantages、costs、risks 等）
   - 📝 The benefits of remote work far outweigh the potential drawbacks for most employees. (遠端工作的益處對多數員工而言遠大於潛在的缺點。)
+- tortilla
+  - 💡 n. 薄餅，玉米或麵粉製成的墨西哥薄餅（常包肉類或蔬菜食用）。
+  - 📝 She prepared a quick lunch using a warm tortilla and leftover chicken. (她用溫熱的薄餅和剩雞肉準備了一份快速午餐。)
