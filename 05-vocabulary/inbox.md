@@ -915,3 +915,6 @@
 - consumers' cravings
   - 💡 n. 消費者的渴望、強烈慾望（通常搭配 food / shopping cravings）
   - 📝 Marketing campaigns often exploit consumers' cravings for instant gratification. (行銷活動經常利用消費者對即時滿足的渴望。)
+- had the highest proportion / rate / figure
+  - 💡 proportion / rate / figure (n.) 比例、比率、數據，常在 IELTS寫作 Task 1 描述圖表最高值時交替使用。
+  - 📝 The renewable energy sector had the highest proportion of investment last year. (再生能源產業去年獲得最高比例的投資。)
