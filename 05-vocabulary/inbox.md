@@ -844,3 +844,6 @@
 - 項目 + represent + X% + of + 整體
   - 💡 代表、佔...（動詞，常與百分比、比例搭配使用，可用於 IELTS 寫作圖表描述）
   - 📝 Renewable energy sources represent 35% of the total electricity consumption in this country. (可再生能源佔該國總電力消耗的百分之三十五。)
+- the figure from 種類
+  - 💡 n. 數據、數字、人物；常用於圖表題 (IELTS Writing Task 1)，指特定的統計數值。
+  - 📝 The figure from the latest report indicates a steady rise in renewable energy usage. (最新報告中的數據顯示可再生能源的使用量穩步上升。)
