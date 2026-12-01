@@ -896,3 +896,6 @@
   - ✏️ 原寫：expiraton｜單字拼字錯誤，漏掉了一個字母 i。
   - 💡 expiration (n.) 期滿，截止；常用搭配詞如 expiration date（有效期限）。
   - 📝 Candidates must check the expiration date of their passports before booking the flight. (考生在預訂航班前必須檢查護照的有效期限。)
+- had a dip
+  - 💡 have a dip (v. phr.) 意指「去泡水游泳」或「稍微下降」，常用於放鬆休閒或數據短暫下滑的情境。
+  - 📝 After a long day of studying for the IELTS exam, I decided to have a dip in the pool to relax. (在準備雅思考試漫長的一天後，我決定去泳池泡水放鬆一下。)
