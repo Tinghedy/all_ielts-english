@@ -933,3 +933,6 @@
 - salsa
   - 💡 salsa (n.) 莎莎醬（常搭配餅乾食用）；莎莎舞（一種拉丁美洲舞蹈）
   - 📝 Many people enjoy eating corn chips with spicy salsa at parties. (許多人喜歡在派對上吃玉米片配辣味莎莎醬。)
+- fulfilling
+  - 💡 adj. 令人滿足的、具成就感的，常用於形容工作、經驗或生活方式。
+  - 📝 Working as a volunteer can be a deeply fulfilling experience. (當志工可以是一段極具成就感的經驗。)
