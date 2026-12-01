@@ -874,3 +874,6 @@
   - ✏️ 原寫：In my view, while both policies offer distinct advantages
   - 💡 distinct (adj.) 明顯不同的、獨特的。常搭配 advantages、features 等詞，指事物具有清楚可辨的特點。
   - 📝 Remote working offers the distinct advantage of reducing daily commuting time. (遠距工作提供了減少每日通勤時間的獨特優勢。)
+- place a substantial financial burden on public budgets
+  - 💡 片語，對...造成沉重的財務負擔。常用於 IELTS 討論公共支出或政策影響。
+  - 📝 Implementing free public transportation would place a substantial financial burden on public budgets. (實施免費大眾運輸將會對公共預算造成沉重的財務負擔。)
