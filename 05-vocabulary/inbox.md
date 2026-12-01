@@ -835,3 +835,6 @@
 - be made up
   - 💡 phrasal verb, 由...組成、構成 (通常用於被動語態 be made up of，或指虛構、捏造)。
   - 📝 The committee is made up of experts from various environmental organizations. (委員會由來自各個環保組織的專家組成。)
+- represented
+  - 💡 代表、象徵 (v.，常搭配 represent someone/something 或 be represented by)
+  - 📝 The chart illustrates the percentage of renewable energy represented in the total consumption. (圖表說明了再生能源佔總消耗量的百分比。)
