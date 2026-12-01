@@ -805,3 +805,6 @@
 - Street, Road, Avenue, Lane, Drive, Close, Court, Place, Square, Crescent, Terrace, Gardens, Park, Way.
   - 💡 n. 用於地名中的各種街道與路名後綴，常見於雅思寫作任務一的圖表題或地址書寫中。
   - 📝 The university campus is located on Victoria Avenue. (這座大學校園位於維多利亞大道上。)
+- Terrace
+  - 💡 n. 陽台、露台，常用於形容房屋外側的平坦休閒空間（搭配詞：outdoor terrace）。
+  - 📝 Many modern office buildings now feature a green terrace for employees to relax during breaks. (許多現代辦公大樓現在都設有綠色露台，供員工在休息時間放鬆。)
