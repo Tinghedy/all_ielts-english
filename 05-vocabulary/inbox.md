@@ -892,3 +892,7 @@
 - shelf life
   - 💡 名詞，指「保存期限」或「有效期限」，常用於食品或產品。
   - 📝 Supermarkets often offer discounts on dairy products that are close to their expiration date to extend their shelf life. (超級市場經常對即將到期的乳製品提供折扣以延長其銷售期限。)
+- expiration
+  - ✏️ 原寫：expiraton｜單字拼字錯誤，漏掉了一個字母 i。
+  - 💡 expiration (n.) 期滿，截止；常用搭配詞如 expiration date（有效期限）。
+  - 📝 Candidates must check the expiration date of their passports before booking the flight. (考生在預訂航班前必須檢查護照的有效期限。)
