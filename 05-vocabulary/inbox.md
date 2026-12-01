@@ -867,3 +867,6 @@
 - impose taxes on
   - 💡 impose taxes on (片語動詞) 對...課稅、徵稅。常用於政府政策或經濟相關主題。
   - 📝 The government decided to impose taxes on carbon emissions to combat climate change. (政府決定對碳排放課稅以對抗氣候變遷。)
+- fresh produce
+  - 💡 n. 新鮮農產品（如蔬菜、水果），通常作不可數名詞使用。
+  - 📝 Consuming fresh produce daily is essential for maintaining a balanced and healthy diet. (每天食用新鮮農產品對於保持均衡和健康的飲食至關重要。)
