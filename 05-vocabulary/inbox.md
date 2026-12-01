@@ -864,3 +864,6 @@
 - argue, maintain, believe
   - 💡 動詞片語：表「主張、堅信」，常引述他人觀點或在 IELTS 寫作中表達個人立場（搭配名詞子句 that...）。
   - 📝 Many experts argue that remote work improves overall productivity. (許多專家主張遠距工作能提升整體生產力。)
+- impose taxes on
+  - 💡 impose taxes on (片語動詞) 對...課稅、徵稅。常用於政府政策或經濟相關主題。
+  - 📝 The government decided to impose taxes on carbon emissions to combat climate change. (政府決定對碳排放課稅以對抗氣候變遷。)
