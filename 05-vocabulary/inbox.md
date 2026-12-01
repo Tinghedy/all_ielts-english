@@ -861,3 +861,6 @@
   - ✏️ 原寫：take into acount.｜account 的拼字錯誤，少了一個 c。
   - 💡 phrv. 考慮、顧及 (動詞片語，常用搭配詞有 take sth into account 或 take into account sth)。
   - 📝 When writing an essay, students must take cultural differences into account. (寫論文時，學生必須把文化差異考慮進去。)
+- argue, maintain, believe
+  - 💡 動詞片語：表「主張、堅信」，常引述他人觀點或在 IELTS 寫作中表達個人立場（搭配名詞子句 that...）。
+  - 📝 Many experts argue that remote work improves overall productivity. (許多專家主張遠距工作能提升整體生產力。)
