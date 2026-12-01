@@ -902,3 +902,6 @@
 - plummet
   - 💡 v. 暴跌，急降（常與 to 或 by 連用，雅思寫作常用於描述數據惡化）
   - 📝 House prices in major cities plummeted due to the economic recession. (由於經濟衰退，各大城市的房價急劇下跌。)
+- fall to a low
+  - 💡 (v. phr.) 跌至低谷、降到最低點（常用於描述數據、價格或水準下降）。
+  - 📝 Sales figures fell to a low last month due to fierce market competition. (由於激烈的市場競爭，上個月的銷售額跌至谷底。)
