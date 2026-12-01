@@ -841,3 +841,6 @@
 - comprise
   - 💡 v. 包含、組成（常被誤用為 be comprised of，正確用法為 sth comprise sth 或 be composed of）
   - 📝 Renewable energy sources comprise a growing percentage of the national grid. (再生能源佔國家電網日益增長的比例。)
+- 項目 + represent + X% + of + 整體
+  - 💡 代表、佔...（動詞，常與百分比、比例搭配使用，可用於 IELTS 寫作圖表描述）
+  - 📝 Renewable energy sources represent 35% of the total electricity consumption in this country. (可再生能源佔該國總電力消耗的百分之三十五。)
