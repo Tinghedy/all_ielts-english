@@ -899,3 +899,6 @@
 - had a dip
   - 💡 have a dip (v. phr.) 意指「去泡水游泳」或「稍微下降」，常用於放鬆休閒或數據短暫下滑的情境。
   - 📝 After a long day of studying for the IELTS exam, I decided to have a dip in the pool to relax. (在準備雅思考試漫長的一天後，我決定去泳池泡水放鬆一下。)
+- plummet
+  - 💡 v. 暴跌，急降（常與 to 或 by 連用，雅思寫作常用於描述數據惡化）
+  - 📝 House prices in major cities plummeted due to the economic recession. (由於經濟衰退，各大城市的房價急劇下跌。)
