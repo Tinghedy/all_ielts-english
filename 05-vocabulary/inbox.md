@@ -909,3 +909,6 @@
   - ✏️ 原寫：paticularlly｜原單字拼字錯誤，正確拼法為 particularly。
   - 💡 adv. 特別、尤其（用以強調某個特定的人、事、物或情況）
   - 📝 Remote learning has become particularly popular among working professionals. (遠距學習在在職人士中變得特別受歡迎。)
+- substantial
+  - 💡 substantial (adj.) 大量的、重大的，常搭配 increase、decrease、change 等詞。
+  - 📝 There has been a substantial increase in the number of electric cars on the road. (路上電動車的數量有了大幅度的增加。)
