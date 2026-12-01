@@ -829,3 +829,6 @@
 - rank first
   - 💡 rank first (v. phr.) 名列第一，常用於表達在排名、評比或比賽中居於領先地位（搭配介系詞 in 時可接領域）。
   - 📝 Renewable energy must rank first in our national development strategy to combat climate change. (再生能源必須在我們的國家發展策略中名列第一，以對抗氣候變遷。)
+- account for
+  - 💡 phrv. 說明、解釋（原因），或佔（比例、數量）。
+  - 📝 Carbon emissions from vehicles account for a significant portion of the city's total pollution. (來自車輛的碳排放佔了該城市總污染的很大一部分。)
