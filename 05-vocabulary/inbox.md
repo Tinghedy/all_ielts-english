@@ -877,3 +877,6 @@
 - place a substantial financial burden on public budgets
   - 💡 片語，對...造成沉重的財務負擔。常用於 IELTS 討論公共支出或政策影響。
   - 📝 Implementing free public transportation would place a substantial financial burden on public budgets. (實施免費大眾運輸將會對公共預算造成沉重的財務負擔。)
+- taxation
+  - 💡 n. 稅收，課稅（不可數；常搭配 raise taxation、taxation system）
+  - 📝 The government plans to increase taxation on carbon emissions to protect the environment. (政府計劃提高碳排放稅以保護環境。)
