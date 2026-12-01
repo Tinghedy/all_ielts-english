@@ -848,3 +848,6 @@
   - 💡 n. 數據、數字、人物；常用於圖表題 (IELTS Writing Task 1)，指特定的統計數值。
   - 📝 The figure from the latest report indicates a steady rise in renewable energy usage. (最新報告中的數據顯示可再生能源的使用量穩步上升。)
 - MSG
+- food additives
+  - 💡 食品添加物 (n.)，指加入食物中以改善保存期限或外觀的化學物質，常搭配 harmful additives
+  - 📝 Many processed snacks contain high levels of artificial food additives. (許多加工零食含有大量的人工食品添加物。)
