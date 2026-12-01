@@ -808,3 +808,6 @@
 - Terrace
   - 💡 n. 陽台、露台，常用於形容房屋外側的平坦休閒空間（搭配詞：outdoor terrace）。
   - 📝 Many modern office buildings now feature a green terrace for employees to relax during breaks. (許多現代辦公大樓現在都設有綠色露台，供員工在休息時間放鬆。)
+- similar to sth,
+  - 💡 adj. 與...相似（常搭配 be similar to，用於比較兩者）
+  - 📝 Online learning is similar to traditional classroom education in terms of structure. (線上學習在結構上與傳統課堂教育相似。)
