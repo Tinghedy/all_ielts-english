@@ -823,3 +823,6 @@
 - by far
   - 💡 副詞片語，意為「顯然地、最……（用於加強最高級或比較級的語氣）」。
   - 📝 Remote work is by far the most popular option among young professionals today. (遠距工作是當今青年專業人士中最受歡迎的選擇。)
+- grow further
+  - 💡 動詞片語，指（能力、規模、程度等）進一步成長或發展，常與 business, economy 等詞搭配。
+  - 📝 The company aims to expand its market share and grow further in the coming year. (這家公司旨在明年擴大其市佔率並進一步成長。)
