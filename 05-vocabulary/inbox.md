@@ -912,3 +912,6 @@
 - substantial
   - 💡 substantial (adj.) 大量的、重大的，常搭配 increase、decrease、change 等詞。
   - 📝 There has been a substantial increase in the number of electric cars on the road. (路上電動車的數量有了大幅度的增加。)
+- consumers' cravings
+  - 💡 n. 消費者的渴望、強烈慾望（通常搭配 food / shopping cravings）
+  - 📝 Marketing campaigns often exploit consumers' cravings for instant gratification. (行銷活動經常利用消費者對即時滿足的渴望。)
