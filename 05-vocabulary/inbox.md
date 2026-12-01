@@ -889,3 +889,6 @@
 - public health
   - 💡 n. 公共衛生（指保護和促進社區健康的科學與實務，常用搭配詞有 public health issue / policy）
   - 📝 Governments must invest more resources in public health to prevent future pandemics. (政府必須在公共衛生投入更多資源以預防未來的全球大流行。)
+- shelf life
+  - 💡 名詞，指「保存期限」或「有效期限」，常用於食品或產品。
+  - 📝 Supermarkets often offer discounts on dairy products that are close to their expiration date to extend their shelf life. (超級市場經常對即將到期的乳製品提供折扣以延長其銷售期限。)
