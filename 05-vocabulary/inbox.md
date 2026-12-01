@@ -886,3 +886,6 @@
 - exert a detrimental impact
   - 💡 ph. 產生有害影響（動詞片語，detrimental為形容詞，常搭配 impact 或 effect）
   - 📝 Excessive screen time can exert a detrimental impact on children's development. (過多的螢幕使用時間會對兒童的發展產生有害影響。)
+- public health
+  - 💡 n. 公共衛生（指保護和促進社區健康的科學與實務，常用搭配詞有 public health issue / policy）
+  - 📝 Governments must invest more resources in public health to prevent future pandemics. (政府必須在公共衛生投入更多資源以預防未來的全球大流行。)
