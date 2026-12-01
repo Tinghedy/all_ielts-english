@@ -918,3 +918,6 @@
 - had the highest proportion / rate / figure
   - 💡 proportion / rate / figure (n.) 比例、比率、數據，常在 IELTS寫作 Task 1 描述圖表最高值時交替使用。
   - 📝 The renewable energy sector had the highest proportion of investment last year. (再生能源產業去年獲得最高比例的投資。)
+- bring considerable benefits
+  - 💡 bring considerable benefits (片語) 帶來相當大的好處，常用於表達某政策或科技帶來的正面影響。
+  - 📝 Implementing renewable energy sources can bring considerable benefits to the local economy. (實施再生能源可以為當地經濟帶來相當大的好處。)
