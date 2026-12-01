@@ -857,3 +857,7 @@
 - bargain
   - 💡 n. 協議，交易；便宜貨。常用搭配如 strike a bargain（達成協議）。
   - 📝 The new public transport system is a real bargain for daily commuters. (這套新的大眾運輸系統對每日通勤族來說真是一大划算交易。)
+- take into account
+  - ✏️ 原寫：take into acount.｜account 的拼字錯誤，少了一個 c。
+  - 💡 phrv. 考慮、顧及 (動詞片語，常用搭配詞有 take sth into account 或 take into account sth)。
+  - 📝 When writing an essay, students must take cultural differences into account. (寫論文時，學生必須把文化差異考慮進去。)
