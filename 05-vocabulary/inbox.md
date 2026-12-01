@@ -800,3 +800,8 @@
   - ✏️ 原寫：warm hearted｜複合形容詞 warm-hearted 需要加上連字號連接。
   - 💡 warm-hearted (adj.) 熱心腸的、善良的；常搭配 person 或 individual。
   - 📝 Volunteering at the local shelter allowed me to meet many warm-hearted people who care deeply about animal welfare. (在當地收容所當志工讓我遇到許多熱心腸的人，他們非常關心動物福利。)
+
+## 2026-12-01
+- Street, Road, Avenue, Lane, Drive, Close, Court, Place, Square, Crescent, Terrace, Gardens, Park, Way.
+  - 💡 n. 用於地名中的各種街道與路名後綴，常見於雅思寫作任務一的圖表題或地址書寫中。
+  - 📝 The university campus is located on Victoria Avenue. (這座大學校園位於維多利亞大道上。)
