@@ -838,3 +838,6 @@
 - represented
   - 💡 代表、象徵 (v.，常搭配 represent someone/something 或 be represented by)
   - 📝 The chart illustrates the percentage of renewable energy represented in the total consumption. (圖表說明了再生能源佔總消耗量的百分比。)
+- comprise
+  - 💡 v. 包含、組成（常被誤用為 be comprised of，正確用法為 sth comprise sth 或 be composed of）
+  - 📝 Renewable energy sources comprise a growing percentage of the national grid. (再生能源佔國家電網日益增長的比例。)
