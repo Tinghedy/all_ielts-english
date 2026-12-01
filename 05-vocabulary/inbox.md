@@ -826,3 +826,6 @@
 - grow further
   - 💡 動詞片語，指（能力、規模、程度等）進一步成長或發展，常與 business, economy 等詞搭配。
   - 📝 The company aims to expand its market share and grow further in the coming year. (這家公司旨在明年擴大其市佔率並進一步成長。)
+- rank first
+  - 💡 rank first (v. phr.) 名列第一，常用於表達在排名、評比或比賽中居於領先地位（搭配介系詞 in 時可接領域）。
+  - 📝 Renewable energy must rank first in our national development strategy to combat climate change. (再生能源必須在我們的國家發展策略中名列第一，以對抗氣候變遷。)
