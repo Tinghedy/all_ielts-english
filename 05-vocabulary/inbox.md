@@ -924,3 +924,6 @@
 - it does more harm than good
   - 💡 phr. 得不償失，弊多於利 (用作動詞片語，表示某事的負面影響大於正面效益)
   - 📝 Banning mobile phones in schools may do more harm than good by hindering digital literacy. (在學校禁止使用手機可能會弊多於利，因為這會妨礙數位素養的培養。)
+- far outweigh
+  - 💡 ph.v. 遠大於、勝過（常作及物動詞片語，主語通常為抽象名詞如 advantages、costs、risks 等）
+  - 📝 The benefits of remote work far outweigh the potential drawbacks for most employees. (遠端工作的益處對多數員工而言遠大於潛在的缺點。)
