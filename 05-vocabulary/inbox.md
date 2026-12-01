@@ -930,3 +930,6 @@
 - tortilla
   - 💡 n. 薄餅，玉米或麵粉製成的墨西哥薄餅（常包肉類或蔬菜食用）。
   - 📝 She prepared a quick lunch using a warm tortilla and leftover chicken. (她用溫熱的薄餅和剩雞肉準備了一份快速午餐。)
+- salsa
+  - 💡 salsa (n.) 莎莎醬（常搭配餅乾食用）；莎莎舞（一種拉丁美洲舞蹈）
+  - 📝 Many people enjoy eating corn chips with spicy salsa at parties. (許多人喜歡在派對上吃玉米片配辣味莎莎醬。)
