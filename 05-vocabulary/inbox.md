@@ -883,3 +883,6 @@
 - MSG
   - 💡 n. 訊息、留言（可數名詞，常用作簡訊或通訊軟體的代稱，常搭配 send a message）
   - 📝 Candidates should read the exam instructions carefully before sending any message to the supervisor. (考生在向監考官發送任何訊息之前，應仔細閱讀考試說明。)
+- exert a detrimental impact
+  - 💡 ph. 產生有害影響（動詞片語，detrimental為形容詞，常搭配 impact 或 effect）
+  - 📝 Excessive screen time can exert a detrimental impact on children's development. (過多的螢幕使用時間會對兒童的發展產生有害影響。)
