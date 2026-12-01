@@ -817,3 +817,6 @@
 - remain unchanged
   - 💡 remain unchanged (v. phr.) 保持不變，常用於描述數據、情況或趨勢沒有發生變化。
   - 📝 Despite the new economic policy, the unemployment rate remained unchanged for six months. (儘管有了新的經濟政策，失業率仍保持了六個月不變。)
+- figure
+  - 💡 n. 數字、數據；人物；身材。常用於 IELTS 圖表題描述數據（如: employment figure）。
+  - 📝 The government needs to address the rising unemployment figure immediately. (政府必須立即解決不斷攀升的失業數據問題。)
