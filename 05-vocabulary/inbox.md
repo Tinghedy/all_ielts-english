@@ -814,3 +814,6 @@
 - notably
   - 💡 adverb 顯著地、特別是，常用品來引出顯著的例子或強調某事。
   - 📝 Many industries are adopting AI technologies, notably in the manufacturing and healthcare sectors. (許多產業正在採用人工智慧技術，特別是在製造業和醫療保健領域。)
+- remain unchanged
+  - 💡 remain unchanged (v. phr.) 保持不變，常用於描述數據、情況或趨勢沒有發生變化。
+  - 📝 Despite the new economic policy, the unemployment rate remained unchanged for six months. (儘管有了新的經濟政策，失業率仍保持了六個月不變。)
