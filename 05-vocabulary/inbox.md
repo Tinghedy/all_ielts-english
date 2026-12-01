@@ -870,3 +870,7 @@
 - fresh produce
   - 💡 n. 新鮮農產品（如蔬菜、水果），通常作不可數名詞使用。
   - 📝 Consuming fresh produce daily is essential for maintaining a balanced and healthy diet. (每天食用新鮮農產品對於保持均衡和健康的飲食至關重要。)
+- In my view, while both policies offer distinct advantages.
+  - ✏️ 原寫：In my view, while both policies offer distinct advantages
+  - 💡 distinct (adj.) 明顯不同的、獨特的。常搭配 advantages、features 等詞，指事物具有清楚可辨的特點。
+  - 📝 Remote working offers the distinct advantage of reducing daily commuting time. (遠距工作提供了減少每日通勤時間的獨特優勢。)
