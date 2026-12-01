@@ -832,3 +832,6 @@
 - account for
   - 💡 phrv. 說明、解釋（原因），或佔（比例、數量）。
   - 📝 Carbon emissions from vehicles account for a significant portion of the city's total pollution. (來自車輛的碳排放佔了該城市總污染的很大一部分。)
+- be made up
+  - 💡 phrasal verb, 由...組成、構成 (通常用於被動語態 be made up of，或指虛構、捏造)。
+  - 📝 The committee is made up of experts from various environmental organizations. (委員會由來自各個環保組織的專家組成。)
