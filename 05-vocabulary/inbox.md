@@ -854,3 +854,6 @@
 - be a viable / practical approach
   - 💡 viable / practical approach (片語) 切實可行的辦法，形容方案或策略具備成功執行的潛力。
   - 📝 Investing in renewable energy is a viable approach to reducing carbon emissions. (投資再生能源是減少碳排放切實可行的辦法。)
+- bargain
+  - 💡 n. 協議，交易；便宜貨。常用搭配如 strike a bargain（達成協議）。
+  - 📝 The new public transport system is a real bargain for daily commuters. (這套新的大眾運輸系統對每日通勤族來說真是一大划算交易。)
