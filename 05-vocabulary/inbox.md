@@ -968,3 +968,6 @@
 - Off the top of my head
   - 💡 phr. 憑記憶、不加思索地（用於表達沒有經過查證或深思熟慮的直覺回答）
   - 📝 Off the top of my head, I cannot recall the exact statistics for the renewable energy report. (憑我的記憶，我無法回想出這份再生能源報告的確切統計數據。)
+- I am into Ving
+  - 💡 be into 片語，意指「對……很感興趣、熱衷於」（動詞片語，後接名詞或動名詞 V-ing），常用於口說或非正式寫作。
+  - 📝 I am into environmental protection and hope to work in a green industry. (我熱衷於環境保護，並希望能綠色產業工作。)
