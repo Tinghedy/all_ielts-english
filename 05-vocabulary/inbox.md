@@ -971,3 +971,7 @@
 - I am into Ving
   - 💡 be into 片語，意指「對……很感興趣、熱衷於」（動詞片語，後接名詞或動名詞 V-ing），常用於口說或非正式寫作。
   - 📝 I am into environmental protection and hope to work in a green industry. (我熱衷於環境保護，並希望能綠色產業工作。)
+- animated characters
+  - ✏️ 原寫：animated charactors｜單字 characters 拼字錯誤，結尾應為 ters 而非 tors。
+  - 💡 animated characters (n.phr.) 動畫角色 / 動畫人物，通常用於描述影視作品中的虛構人物。
+  - 📝 Modern educational software often uses animated characters to engage young learners. (現代的教育軟體經常使用動畫角色來吸引年輕學習者的注意。)
