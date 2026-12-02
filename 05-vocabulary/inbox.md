@@ -1017,3 +1017,6 @@
   - ✏️ 原寫：commsion 2j/4h6｜commsion 拼字錯誤，正確拼法為 commission。
   - 💡 n. 佣金、回扣（通常指銷售商品或服務所抽取的比例），常用搭配如 earn a commission。
   - 📝 Real estate agents usually earn a commission on every house they sell. (房地產經紀人通常從他們售出的每棟房屋中賺取佣金。)
+- commission 動詞
+  - 💡 v. 委託，指派（常指委託藝術創作、調查或建造），常用搭配為 commission someone to do something。
+  - 📝 The local government commissioned a new study on urban traffic congestion. (當地政府委託了一項關於城市交通擁堵的新研究。)
