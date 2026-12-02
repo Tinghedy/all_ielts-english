@@ -1033,3 +1033,6 @@
   - ✏️ 原寫：significantly, sharply, considerably, drammatically｜修正了 drammatically 的拼字錯誤，正確拼法為 dramatically。
   - 💡 dramatically (adv.) 顯著地、戲劇性地；常搭配動詞表示數據大幅上升或下降，適用於雅思圖表寫作。
   - 📝 Global carbon emissions have increased dramatically over the past decade. (過去十年中，全球碳排放量急劇增加。)
+- increase by 10 percentage points
+  - 💡 percentage point (名詞) 百分點，用於表示兩個百分比之間的數值差距，不可直接用 percent。
+  - 📝 The unemployment rate increased by 10 percentage points over the last year. (失業率在過去一年內增加了10個百分點。)
