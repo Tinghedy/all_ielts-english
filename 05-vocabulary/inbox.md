@@ -975,3 +975,7 @@
   - ✏️ 原寫：animated charactors｜單字 characters 拼字錯誤，結尾應為 ters 而非 tors。
   - 💡 animated characters (n.phr.) 動畫角色 / 動畫人物，通常用於描述影視作品中的虛構人物。
   - 📝 Modern educational software often uses animated characters to engage young learners. (現代的教育軟體經常使用動畫角色來吸引年輕學習者的注意。)
+- break down complex characters
+  - ✏️ 原寫：break down complex charactors｜charactors 拼字錯誤，正確拼法為 characters。
+  - 💡 v. phr. 分解、拆解（複雜的概念、結構或文字），常搭配 complex、barrier 等。
+  - 📝 Teachers often break down complex characters to help students memorize them more easily. (老師常拆解複雜的字元來幫助學生更容易記住它們。)
