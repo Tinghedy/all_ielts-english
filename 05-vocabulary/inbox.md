@@ -939,3 +939,8 @@
 - heart-warming
   - 💡 adj. 溫馨的、令人感動的，常用於形容事件、故事或手勢等（作定語時常寫作 heart-warming，也可寫作 heartwarming）。
   - 📝 The community's support for the homeless family was truly heart-warming. (社區對無家可歸家庭的支持真的很溫馨。)
+
+## 2026-12-02
+- glued to the screen
+  - 💡 ph. 盯著螢幕不放，形影不離地看著螢幕（常用於形容沉迷於電子產品或電視）。
+  - 📝 Many students are glued to their phones instead of focusing on lectures. (許多學生盯著手機不放，而不是專心聽講。)
