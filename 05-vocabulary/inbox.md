@@ -1013,3 +1013,7 @@
 - commission
   - 💡 n. 佣金，手續費；委員會（通常指官方或專業組織）。常用搭配詞：earn a commission（賺取佣金）。
   - 📝 Real estate agents usually earn a commission on every property they sell. (房地產經紀人通常從他們售出的每處房產中賺取佣金。)
+- commission 2j/4h6
+  - ✏️ 原寫：commsion 2j/4h6｜commsion 拼字錯誤，正確拼法為 commission。
+  - 💡 n. 佣金、回扣（通常指銷售商品或服務所抽取的比例），常用搭配如 earn a commission。
+  - 📝 Real estate agents usually earn a commission on every house they sell. (房地產經紀人通常從他們售出的每棟房屋中賺取佣金。)
