@@ -982,3 +982,6 @@
 - Diversity & Inclusion
   - 💡 n. 多元與包容（常簡稱為 D&I，指職場或社會中重視並接納不同背景成員的政策與文化）
   - 📝 Many modern companies prioritize diversity and inclusion to foster a more innovative workplace. (許多現代企業優先推動多元與包容，以營造更具創新力的職場環境。)
+- pursue a degree in
+  - 💡 phr. 修讀...學位。常用於表達攻讀某個科系的學位，常搭配 major 或 specific field。
+  - 📝 Many young people choose to pursue a degree in computer science to improve their job prospects. (許多青年選擇攻讀電腦科學學位以提升就業前景。)
