@@ -1020,3 +1020,6 @@
 - commission 動詞
   - 💡 v. 委託，指派（常指委託藝術創作、調查或建造），常用搭配為 commission someone to do something。
   - 📝 The local government commissioned a new study on urban traffic congestion. (當地政府委託了一項關於城市交通擁堵的新研究。)
+- discretion
+  - 💡 n. 謹慎，斟酌決定權（常用搭配詞如 at someone's discretion 依某人自行決定）
+  - 📝 The manager left the final decision on the project budget to the team's discretion. (經理將專案預算的最終決定權交由團隊自行斟酌。)
