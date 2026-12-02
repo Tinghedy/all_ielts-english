@@ -1036,3 +1036,6 @@
 - increase by 10 percentage points
   - 💡 percentage point (名詞) 百分點，用於表示兩個百分比之間的數值差距，不可直接用 percent。
   - 📝 The unemployment rate increased by 10 percentage points over the last year. (失業率在過去一年內增加了10個百分點。)
+- captivate
+  - 💡 vt. 迷住，吸引（常與賓語連用，形容人或事物極具吸引力）
+  - 📝 The speaker used captivating stories to engage the audience during the lecture. (演講者在講座中運用引人入勝的故事來吸引觀眾。)
