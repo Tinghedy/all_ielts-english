@@ -979,3 +979,6 @@
   - ✏️ 原寫：break down complex charactors｜charactors 拼字錯誤，正確拼法為 characters。
   - 💡 v. phr. 分解、拆解（複雜的概念、結構或文字），常搭配 complex、barrier 等。
   - 📝 Teachers often break down complex characters to help students memorize them more easily. (老師常拆解複雜的字元來幫助學生更容易記住它們。)
+- Diversity & Inclusion
+  - 💡 n. 多元與包容（常簡稱為 D&I，指職場或社會中重視並接納不同背景成員的政策與文化）
+  - 📝 Many modern companies prioritize diversity and inclusion to foster a more innovative workplace. (許多現代企業優先推動多元與包容，以營造更具創新力的職場環境。)
