@@ -1026,3 +1026,6 @@
 - umpire
   - 💡 n. 裁判（用於板球、網球、棒球等運動，也可用作動詞表示「擔任裁判」）
   - 📝 The umpire made a controversial decision during the final match. (裁判在決賽中做出了一個具爭議性的判決。)
+- travel to work
+  - 💡 ph. 通勤（指從住家到工作地點的移動過程，動詞片語）
+  - 📝 Many employees spend over an hour every day to travel to work. (許多員工每天花費超過一個小時通勤上班。)
