@@ -988,3 +988,7 @@
 - Get the hang of
   - 💡 ph. 掌握、學會（某事物的訣竅或用法），常搭配介系詞 of 使用。
   - 📝 It takes time to get the hang of using the new database system at work. (花了一些時間才掌握公司新資料庫系統的使用訣竅。)
+- AI tools have been a game changer
+  - ✏️ 原寫：AI tools has been the game changer｜主詞 AI tools 是複數，需搭配助動詞 have；且 game changer 是可數名詞，前面應加上不定冠詞 a。
+  - 💡 n. 改變遊戲規則的人或事物、關鍵轉折點（常搭配動詞 become、be）。
+  - 📝 Online learning platforms have been a game changer for students in remote areas. (線上學習平台對偏遠地區的學生來說是一大關鍵轉折點。)
