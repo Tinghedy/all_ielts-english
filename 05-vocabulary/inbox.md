@@ -1048,3 +1048,6 @@
 - captivate
   - 💡 vt. 迷住，吸引（常與賓語連用，形容人或事物極具吸引力）
   - 📝 The speaker used compelling data to captivate the audience throughout the lecture. (演講者使用引人入勝的數據在整個講座中吸引了觀眾的目光。)
+- captivate the imagination
+  - 💡 captivate the imagination (片語): 吸引想像力、引人入勝。常搭配 stimulate 或 capture 使用。
+  - 📝 The latest space mission never fails to captivate the imagination of the public. (這項最新的太空任務總是能吸引大眾的想像力。)
