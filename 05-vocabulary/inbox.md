@@ -944,3 +944,6 @@
 - glued to the screen
   - 💡 ph. 盯著螢幕不放，形影不離地看著螢幕（常用於形容沉迷於電子產品或電視）。
   - 📝 Many students are glued to their phones instead of focusing on lectures. (許多學生盯著手機不放，而不是專心聽講。)
+- Realizing how much valuable time it was eating up
+  - 💡 eat up (phrasal verb) 耗盡、消耗（時間或資源），常用於說明某事佔用了大量寶貴時間。
+  - 📝 Preparing for the IELTS exam can eat up a significant amount of your daily schedule. (準備雅思考試會佔去你日常行程中相當多的時間。)
