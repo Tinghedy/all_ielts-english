@@ -1042,3 +1042,6 @@
 - societal values
   - 💡 societal values (片語名詞) 社會價值觀，指整個社會共同認可並推崇的道德標準與信念。
   - 📝 Rapid technological advancements often challenge traditional societal values. (科技的快速進步經常挑戰傳統的社會價值觀。)
+- whimsical
+  - 💡 adj. 異想天開的、奇思妙想的，常用於形容人或想法富有想像力且不切實際。
+  - 📝 The tech startup presented a whimsical solution to the city's traffic congestion problem. (這家科技新創公司提出了解決該市交通擁堵問題的異想天開的方案。)
