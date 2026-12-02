@@ -1064,3 +1064,8 @@
 - overtake
   - 💡 v. 超越、趕上（常與 by 搭配用於被動語態，或指問題、災難等「襲擊、壓倒」）。
   - 📝 Electric vehicles are expected to overtake traditional cars in the near future. (預計在不久的將來，電動車將會超越傳統汽車。)
+
+## 2026-12-03
+- skin color
+  - 💡 n. 皮膚顏色，指人的膚色（常用於探討種族與多元文化議題）
+  - 📝 Diversity policies ensure that people of all skin colors are treated equally in the workplace. (多元政策確保所有膚色的人在職場上都受到平等的对待。)
