@@ -1029,3 +1029,7 @@
 - travel to work
   - 💡 ph. 通勤（指從住家到工作地點的移動過程，動詞片語）
   - 📝 Many employees spend over an hour every day to travel to work. (許多員工每天花費超過一個小時通勤上班。)
+- significantly, sharply, considerably, dramatically
+  - ✏️ 原寫：significantly, sharply, considerably, drammatically｜修正了 drammatically 的拼字錯誤，正確拼法為 dramatically。
+  - 💡 dramatically (adv.) 顯著地、戲劇性地；常搭配動詞表示數據大幅上升或下降，適用於雅思圖表寫作。
+  - 📝 Global carbon emissions have increased dramatically over the past decade. (過去十年中，全球碳排放量急劇增加。)
