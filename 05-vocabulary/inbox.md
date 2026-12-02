@@ -1058,3 +1058,6 @@
 - beige
   - 💡 beige (adj.) 米色、杏色的。常用於形容服飾、室內設計或外觀顏色。
   - 📝 The modern office features minimalist furniture in shades of gray and beige. (這間現代辦公室採用了灰色與米色調的極簡主義家具。)
+- take the largest share
+  - 💡 片語，佔最大比例或份額。常用於描述數據、市場佔有率或資源分配。
+  - 📝 Renewable energy is expected to take the largest share of the power market by 2030. (預計到 2030 年，再生能源將佔據電力市場的最大份額。)
