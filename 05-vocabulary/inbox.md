@@ -992,3 +992,6 @@
   - ✏️ 原寫：AI tools has been the game changer｜主詞 AI tools 是複數，需搭配助動詞 have；且 game changer 是可數名詞，前面應加上不定冠詞 a。
   - 💡 n. 改變遊戲規則的人或事物、關鍵轉折點（常搭配動詞 become、be）。
   - 📝 Online learning platforms have been a game changer for students in remote areas. (線上學習平台對偏遠地區的學生來說是一大關鍵轉折點。)
+- earpiece
+  - 💡 n. 耳機，尤指無線或單耳佩戴的小型通訊設備 (collocate: wear an earpiece)
+  - 📝 The simultaneous interpreter wore an earpiece to translate the international conference in real time. (同步口譯員戴著耳機即時翻譯這場國際會議。)
