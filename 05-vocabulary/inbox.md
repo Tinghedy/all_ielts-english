@@ -1039,3 +1039,6 @@
 - captivate
   - 💡 vt. 迷住，吸引（常與賓語連用，形容人或事物極具吸引力）
   - 📝 The speaker used captivating stories to engage the audience during the lecture. (演講者在講座中運用引人入勝的故事來吸引觀眾。)
+- societal values
+  - 💡 societal values (片語名詞) 社會價值觀，指整個社會共同認可並推崇的道德標準與信念。
+  - 📝 Rapid technological advancements often challenge traditional societal values. (科技的快速進步經常挑戰傳統的社會價值觀。)
