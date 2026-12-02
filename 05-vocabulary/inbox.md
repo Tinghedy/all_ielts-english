@@ -1054,3 +1054,4 @@
 - symbolic meanings
   - 💡 n. 象徵意義，指人事物所代表的隱含意義或文化意涵。
   - 📝 The dove has deep symbolic meanings in many cultures, often representing peace and hope. (白鴿在許多文化中具有深刻的象徵意義，通常代表和平與希望。)
+- account for
