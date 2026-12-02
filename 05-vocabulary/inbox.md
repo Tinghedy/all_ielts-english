@@ -1055,3 +1055,6 @@
   - 💡 n. 象徵意義，指人事物所代表的隱含意義或文化意涵。
   - 📝 The dove has deep symbolic meanings in many cultures, often representing peace and hope. (白鴿在許多文化中具有深刻的象徵意義，通常代表和平與希望。)
 - account for
+- beige
+  - 💡 beige (adj.) 米色、杏色的。常用於形容服飾、室內設計或外觀顏色。
+  - 📝 The modern office features minimalist furniture in shades of gray and beige. (這間現代辦公室採用了灰色與米色調的極簡主義家具。)
