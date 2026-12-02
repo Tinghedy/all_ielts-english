@@ -965,3 +965,6 @@
 - has both pros and cons
   - 💡 have both pros and cons (片語) 既有利也有弊，適用於表達正反兩面的立場，常搭配 discuss 或 weigh 使用。
   - 📝 Remote working has both pros and cons for modern employees. (遠距工作對現代員工來說有利也有弊。)
+- Off the top of my head
+  - 💡 phr. 憑記憶、不加思索地（用於表達沒有經過查證或深思熟慮的直覺回答）
+  - 📝 Off the top of my head, I cannot recall the exact statistics for the renewable energy report. (憑我的記憶，我無法回想出這份再生能源報告的確切統計數據。)
