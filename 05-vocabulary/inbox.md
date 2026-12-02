@@ -1010,3 +1010,6 @@
 - heckling
   - 💡 n. 起鬨、質問，指在公眾場合大聲打擾或質疑演講者。
   - 📝 The politician tried to ignore the heckling from the audience during his speech. (這位政治人物試圖在演講時忽略來自觀眾的起鬨。)
+- commission
+  - 💡 n. 佣金，手續費；委員會（通常指官方或專業組織）。常用搭配詞：earn a commission（賺取佣金）。
+  - 📝 Real estate agents usually earn a commission on every property they sell. (房地產經紀人通常從他們售出的每處房產中賺取佣金。)
