@@ -962,3 +962,6 @@
 - sth appeals to sb
   - 💡 v. 吸引，對...產生吸引力（常用於物 appeal to 人）
   - 📝 The new flexible working hours policy appeals to many employees in the tech industry. (這項新的彈性工時政策吸引了科技產業中的許多員工。)
+- has both pros and cons
+  - 💡 have both pros and cons (片語) 既有利也有弊，適用於表達正反兩面的立場，常搭配 discuss 或 weigh 使用。
+  - 📝 Remote working has both pros and cons for modern employees. (遠距工作對現代員工來說有利也有弊。)
