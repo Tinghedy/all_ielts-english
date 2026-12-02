@@ -950,3 +950,6 @@
 - Parents use animal fables to instill good values in their kids.
   - 💡 instill (v.) 灌輸（思想、價值觀），常搭配 instill values/discipline in someone
   - 📝 Schools play a crucial role in instilling environmental awareness in students. (學校在向學生灌輸環保意識方面發揮著至關重要的作用。)
+- fight against crime
+  - 💡 phr. 對抗犯罪，常用於社會治安、法律與政府政策相關討論 (動詞片語)
+  - 📝 Governments must allocate more resources to fight against crime effectively. (政府必須分配更多資源來有效地打擊犯罪。)
