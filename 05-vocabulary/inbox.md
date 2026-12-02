@@ -956,3 +956,6 @@
 - are drawn to
   - 💡 ph. 吸引，被…所吸引（動詞片語，常與 to 搭配使用，表傾向或吸引力）
   - 📝 Many young professionals are drawn to cities offering better career opportunities. (許多青年專業人員被提供更好職涯機會的城市所吸引。)
+- universally exposed to
+  - 💡 phr. 普遍接觸到（adv. universally 修飾片語 be exposed to，常用於科技或教育議題）
+  - 📝 Students today are universally exposed to digital technologies from a very young age. (現今學生在很小的時候就普遍接觸到數位科技。)
