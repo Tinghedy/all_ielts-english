@@ -985,3 +985,6 @@
 - pursue a degree in
   - 💡 phr. 修讀...學位。常用於表達攻讀某個科系的學位，常搭配 major 或 specific field。
   - 📝 Many young people choose to pursue a degree in computer science to improve their job prospects. (許多青年選擇攻讀電腦科學學位以提升就業前景。)
+- Get the hang of
+  - 💡 ph. 掌握、學會（某事物的訣竅或用法），常搭配介系詞 of 使用。
+  - 📝 It takes time to get the hang of using the new database system at work. (花了一些時間才掌握公司新資料庫系統的使用訣竅。)
