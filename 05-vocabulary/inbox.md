@@ -1001,3 +1001,6 @@
 - tweak
   - 💡 vt. / n. 稍微調整、修改（通常指微調機器、系統或計畫以達到最佳效果）
   - 📝 The government needs to tweak the education policy to better support underprivileged students. (政府需要微調教育政策，以更好地支持弱勢學生。)
+- keen
+  - 💡 adj. 熱衷的、渴望的；常作 keen on sth 或 keen to do sth。
+  - 📝 Many university students are keen to study abroad to broaden their horizons. (許多大學生渴望出國留學以拓展視野。)
