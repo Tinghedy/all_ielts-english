@@ -1004,3 +1004,6 @@
 - keen
   - 💡 adj. 熱衷的、渴望的；常作 keen on sth 或 keen to do sth。
   - 📝 Many university students are keen to study abroad to broaden their horizons. (許多大學生渴望出國留學以拓展視野。)
+- flatten
+  - 💡 v. 使變平、弄平，常用於表示減少波動或降低曲線（如 flatten the curve）。
+  - 📝 Governments implemented strict lockdowns to flatten the infection curve during the pandemic. (政府實施嚴格的封城措施，以便在疫情期間壓平感染曲線。)
