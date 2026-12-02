@@ -959,3 +959,6 @@
 - universally exposed to
   - 💡 phr. 普遍接觸到（adv. universally 修飾片語 be exposed to，常用於科技或教育議題）
   - 📝 Students today are universally exposed to digital technologies from a very young age. (現今學生在很小的時候就普遍接觸到數位科技。)
+- sth appeals to sb
+  - 💡 v. 吸引，對...產生吸引力（常用於物 appeal to 人）
+  - 📝 The new flexible working hours policy appeals to many employees in the tech industry. (這項新的彈性工時政策吸引了科技產業中的許多員工。)
