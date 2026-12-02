@@ -1023,3 +1023,6 @@
 - discretion
   - 💡 n. 謹慎，斟酌決定權（常用搭配詞如 at someone's discretion 依某人自行決定）
   - 📝 The manager left the final decision on the project budget to the team's discretion. (經理將專案預算的最終決定權交由團隊自行斟酌。)
+- umpire
+  - 💡 n. 裁判（用於板球、網球、棒球等運動，也可用作動詞表示「擔任裁判」）
+  - 📝 The umpire made a controversial decision during the final match. (裁判在決賽中做出了一個具爭議性的判決。)
