@@ -1061,3 +1061,6 @@
 - take the largest share
   - 💡 片語，佔最大比例或份額。常用於描述數據、市場佔有率或資源分配。
   - 📝 Renewable energy is expected to take the largest share of the power market by 2030. (預計到 2030 年，再生能源將佔據電力市場的最大份額。)
+- overtake
+  - 💡 v. 超越、趕上（常與 by 搭配用於被動語態，或指問題、災難等「襲擊、壓倒」）。
+  - 📝 Electric vehicles are expected to overtake traditional cars in the near future. (預計在不久的將來，電動車將會超越傳統汽車。)
