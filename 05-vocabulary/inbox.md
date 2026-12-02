@@ -953,3 +953,6 @@
 - fight against crime
   - 💡 phr. 對抗犯罪，常用於社會治安、法律與政府政策相關討論 (動詞片語)
   - 📝 Governments must allocate more resources to fight against crime effectively. (政府必須分配更多資源來有效地打擊犯罪。)
+- are drawn to
+  - 💡 ph. 吸引，被…所吸引（動詞片語，常與 to 搭配使用，表傾向或吸引力）
+  - 📝 Many young professionals are drawn to cities offering better career opportunities. (許多青年專業人員被提供更好職涯機會的城市所吸引。)
