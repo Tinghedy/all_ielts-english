@@ -995,3 +995,6 @@
 - earpiece
   - 💡 n. 耳機，尤指無線或單耳佩戴的小型通訊設備 (collocate: wear an earpiece)
   - 📝 The simultaneous interpreter wore an earpiece to translate the international conference in real time. (同步口譯員戴著耳機即時翻譯這場國際會議。)
+- amend
+  - 💡 v. 修改、修訂（法律、法案、文件等，常搭配 amend a law/bill）
+  - 📝 The government plans to amend the environmental protection law next year. (政府計劃明年修訂環保法。)
