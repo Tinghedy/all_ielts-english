@@ -1007,3 +1007,6 @@
 - flatten
   - 💡 v. 使變平、弄平，常用於表示減少波動或降低曲線（如 flatten the curve）。
   - 📝 Governments implemented strict lockdowns to flatten the infection curve during the pandemic. (政府實施嚴格的封城措施，以便在疫情期間壓平感染曲線。)
+- heckling
+  - 💡 n. 起鬨、質問，指在公眾場合大聲打擾或質疑演講者。
+  - 📝 The politician tried to ignore the heckling from the audience during his speech. (這位政治人物試圖在演講時忽略來自觀眾的起鬨。)
