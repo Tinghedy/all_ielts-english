@@ -998,3 +998,6 @@
 - amend
   - 💡 v. 修改、修訂（法律、法案、文件等，常搭配 amend a law/bill）
   - 📝 The government plans to amend the environmental protection law next year. (政府計劃明年修訂環保法。)
+- tweak
+  - 💡 vt. / n. 稍微調整、修改（通常指微調機器、系統或計畫以達到最佳效果）
+  - 📝 The government needs to tweak the education policy to better support underprivileged students. (政府需要微調教育政策，以更好地支持弱勢學生。)
