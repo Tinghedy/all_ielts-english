@@ -1196,3 +1196,6 @@
 - beyond 同義詞
   - 💡 beyond (prep.) 超過、超出（常與 scope, expectation, control 等詞搭配）
   - 📝 The cost of the new technology is far beyond our initial budget. (這項新科技的成本遠遠超出了我們最初的預算。)
+- beyond 除了 同義詞
+  - 💡 prep. 除了...之外（通常用於否定句或疑問句，表示「超出、除...之外沒有」）。
+  - 📝 The benefits of remote work go beyond flexibility and include better work-life balance. (遠距工作的益處不僅限於彈性，還包含更好的工作生活平衡。)
