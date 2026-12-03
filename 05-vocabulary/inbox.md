@@ -1082,3 +1082,7 @@
 - grab children's attention
   - 💡 ph. 吸引注意力 (v. + n., 常搭配 grab/attract/draw one's attention)
   - 📝 Teachers often use multimedia tools to grab children's attention during online classes. (老師們常在線上課程中利用多媒體工具來吸引孩子們的注意力。)
+- dismantle
+  - ✏️ 原寫：dismentle｜拼字錯誤，正確拼法為 dismantle。
+  - 💡 vt. 拆卸，拆開（機器、建築等）；廢除（機構、系統）。
+  - 📝 The government plans to dismantle the outdated nuclear power plant next year. (政府計劃於明年拆除這座過時的核電廠。)
