@@ -1076,3 +1076,6 @@
 - pedantic
   - 💡 adj. 迂腐的、賣弄學問的，常用於形容人過於拘泥於微小的細節或規則。
   - 📝 The professor's pedantic lecture bored the students who just wanted a practical overview of the topic. (教授迂腐的講課讓那些只想了解該主題實用概況的學生感到無聊。)
+- hit or miss
+  - 💡 adj. 品質不一的，時好時壞的（用作形容詞，常作表語）
+  - 📝 Public transportation in this city can be hit or miss during rush hours. (這座城市的公共運輸在尖峰時段品質往往時好時壞。)
