@@ -1212,3 +1212,6 @@
 - magnificent
   - 💡 adj. 壯麗的、宏偉的、極好的，常修飾建築、景色或表現，如 magnificent view
   - 📝 The magnificent scenery of the national park left all the visitors in awe. (國家公園壯麗的景色讓所有訪客嘆為觀止。)
+- Kinkaku-ji
+  - 💡 n. 金閣寺（專有名詞，指位於日本京都的著名佛教寺廟）
+  - 📝 Kinkaku-ji is one of the most popular tourist attractions in Kyoto, attracting millions of visitors every year. (金閣寺是京都最受歡迎的旅遊景點之一，每年吸引數百万遊客。)
