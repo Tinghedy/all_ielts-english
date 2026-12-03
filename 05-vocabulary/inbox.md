@@ -1193,3 +1193,6 @@
 - prevalent
   - 💡 adj. 流行的、普遍的，常作表語或定詞，用於描述某現象或觀點在某地區或群體中很常見 (collocation: prevalent among/in)。
   - 📝 Remote work has become increasingly prevalent among tech companies since the pandemic. (遠距工作自從疫情以來在科技公司中變得日益普遍。)
+- beyond 同義詞
+  - 💡 beyond (prep.) 超過、超出（常與 scope, expectation, control 等詞搭配）
+  - 📝 The cost of the new technology is far beyond our initial budget. (這項新科技的成本遠遠超出了我們最初的預算。)
