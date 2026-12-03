@@ -1234,3 +1234,6 @@
 - vanish
   - 💡 v. (vi.) 消失、絕跡。指人或物突然不見，常搭配 into thin air。
   - 📝 Many traditional local businesses are at risk of vanishing due to the rapid growth of e-commerce. (許多傳統本地企業因電子商務的快速發展而面臨絕跡的風險。)
+- favorable
+  - 💡 favorable (adj.) 贊同的、有利的。常搭配 conditions 或 reviews 等。
+  - 📝 The renewable energy sector received favorable reviews from environmental experts. (再生能源產業獲得了環境專家的好評。)
