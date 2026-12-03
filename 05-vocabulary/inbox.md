@@ -1148,3 +1148,6 @@
 - raise
   - 💡 vt. 提高、增加；撫養、養育 (常用搭配: raise awareness, raise funds)
   - 📝 Governments must take immediate action to raise public awareness about climate change. (政府必須採取立即行動來提高公眾對氣候變遷的意識。)
+- critical
+  - 💡 adj. 關鍵的、至關重要的；批判性的（常搭配 issue, factor, thinking）
+  - 📝 Critical thinking is an essential skill for university students to analyze complex information. (批判性思考是大專學生分析複雜資訊的必備技能。)
