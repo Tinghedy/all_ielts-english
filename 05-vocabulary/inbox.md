@@ -1155,3 +1155,6 @@
   - ✏️ 原寫：results are cisible.｜拼字錯誤，將 "cisible" 修正為 "visible"。
   - 💡 visible (adj.) 明顯的、看得見的。常用於表達證據或成果顯而易見 (become visible / clearly visible)。
   - 📝 The positive impacts of the new educational policy are now clearly visible in student performance. (新教育政策的正面影響現在學生表現上已經清晰可見。)
+- recycling loop
+  - 💡 n. 循環回收，指廢棄物被收集、處理並重新製成新產品的過程 (collocation: close the recycling loop)
+  - 📝 Governments must work with industries to close the recycling loop and reduce plastic waste. (政府必須與產業界合作以閉合回收環節並減少塑膠垃圾。)
