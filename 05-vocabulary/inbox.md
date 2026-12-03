@@ -1206,3 +1206,6 @@
 - ask
   - 💡 v. 詢問、要求；常用於 ask someone for advice / assistance (向某人尋求建議/協助)
   - 📝 Candidates should always ask for clarification if they do not understand the exam instructions. (考生如果聽不懂考試說明，應隨時要求釐清。)
+- request
+  - 💡 n. / v. 請求、要求，常用搭配詞有 make a request（提出請求）、requesting permission（請求許可）。
+  - 📝 Candidates must submit their application requests before the deadline. (考生必須在截止日期前提交他們的申請請求。)
