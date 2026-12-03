@@ -1151,3 +1151,7 @@
 - critical
   - 💡 adj. 關鍵的、至關重要的；批判性的（常搭配 issue, factor, thinking）
   - 📝 Critical thinking is an essential skill for university students to analyze complex information. (批判性思考是大專學生分析複雜資訊的必備技能。)
+- results are visible.
+  - ✏️ 原寫：results are cisible.｜拼字錯誤，將 "cisible" 修正為 "visible"。
+  - 💡 visible (adj.) 明顯的、看得見的。常用於表達證據或成果顯而易見 (become visible / clearly visible)。
+  - 📝 The positive impacts of the new educational policy are now clearly visible in student performance. (新教育政策的正面影響現在學生表現上已經清晰可見。)
