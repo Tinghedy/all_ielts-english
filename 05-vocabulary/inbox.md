@@ -1127,3 +1127,6 @@
 - plus 名詞
   - 💡 n. 優點、好處（通常用單數形，常用於 a major plus 搭配）
   - 📝 Having flexible working hours is a major plus for modern employees. (擁有彈性工時對現代員工來說是一大優勢。)
+- staple
+  - 💡 n. / adj. 主要產物、主食，或主要的、基本的事物（常作形容詞用，如 staple food）
+  - 📝 Rice is the staple food for more than half of the world's population. (米是全球半數以上人口的主食。)
