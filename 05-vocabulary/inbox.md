@@ -1190,3 +1190,6 @@
   - ✏️ 原寫：favaroble｜拼字錯誤，正確的拼法為 favorable。
   - 💡 adj. 贊同的，有利的。常用搭配詞有 favorable condition（有利條件）、favorable review（好評論）。
   - 📝 The new policy received favorable feedback from local businesses. (這項新政策得到了當地企業的正面回饋。)
+- prevalent
+  - 💡 adj. 流行的、普遍的，常作表語或定詞，用於描述某現象或觀點在某地區或群體中很常見 (collocation: prevalent among/in)。
+  - 📝 Remote work has become increasingly prevalent among tech companies since the pandemic. (遠距工作自從疫情以來在科技公司中變得日益普遍。)
