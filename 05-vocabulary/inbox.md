@@ -1130,3 +1130,6 @@
 - staple
   - 💡 n. / adj. 主要產物、主食，或主要的、基本的事物（常作形容詞用，如 staple food）
   - 📝 Rice is the staple food for more than half of the world's population. (米是全球半數以上人口的主食。)
+- ice caps
+  - 💡 ice cap (n.) 冰帽、冰冠（指高山或極地覆蓋大面積陸地的冰層）。
+  - 📝 Melting ice caps pose a severe threat to global sea levels. (融化的冰帽對全球海平面造成嚴重的威脅。)
