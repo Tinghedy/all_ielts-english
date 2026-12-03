@@ -1167,3 +1167,6 @@
 - molten
   - 💡 adj. 熔化的、熔融的（通常用於金屬、岩漿或玻璃等高溫液化狀態）
   - 📝 The volcano erupted, sending streams of molten lava down the mountainside. (火山爆發，將熔岩流送下山坡。)
+- outline
+  - 💡 n. 大綱、要點；v. 概述（常用搭配：outline a plan/proposal）
+  - 📝 The professor asked us to write an outline before starting our essay. (教授要求我們在開始寫論文前先寫一份大綱。)
