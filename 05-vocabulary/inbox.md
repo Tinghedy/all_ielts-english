@@ -1224,3 +1224,4 @@
 - monotonous
   - 💡 adj. 單調的，乏味的；指聲音、動作或生活因毫無變化而令人厭煩，常搭配 routine、work、voice。
   - 📝 Many office workers struggle to escape the monotonous daily routine. (許多上班族努力掙脫單調乏味的日常生活。)
+- stick to a rule
