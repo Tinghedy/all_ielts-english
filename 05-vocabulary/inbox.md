@@ -1142,3 +1142,6 @@
 - moderate success
   - 💡 moderate success (片語) 中度成功、取得不小的成功。moderate 作形容詞表「適度的、中等的」，常搭配 success、growth 等詞。
   - 📝 The new recycling policy has achieved moderate success in reducing plastic waste. (這項新的回收政策在減少塑膠垃圾方面取得了適度的成功。)
+- soil
+  - 💡 n. 土壤、土地，常與 crop、erosion 等詞搭配，指適合植物生長的表層土。
+  - 📝 Deforestation can lead to severe soil erosion in tropical regions. (森林砍伐會導致熱帶地區嚴重的土壤侵蝕。)
