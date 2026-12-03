@@ -1164,3 +1164,6 @@
 - shred
   - 💡 v. 撕碎，切碎（常搭配 shred documents「銷毀文件」）
   - 📝 Many companies are required to shred sensitive financial documents before disposal. (許多公司被要求在丟棄前銷毀敏感的財務文件。)
+- molten
+  - 💡 adj. 熔化的、熔融的（通常用於金屬、岩漿或玻璃等高溫液化狀態）
+  - 📝 The volcano erupted, sending streams of molten lava down the mountainside. (火山爆發，將熔岩流送下山坡。)
