@@ -1099,3 +1099,6 @@
 - charcoal
   - 💡 n. 木炭，常在雅思環境或科技議題中用於討論碳排放或傳統燃料。
   - 📝 The government is phasing out the use of coal and charcoal to reduce carbon emissions. (政府正在逐步淘汰煤炭和木炭的使用以減少碳排放。)
+- avant
+  - 💡 n. 前衛（指藝術、文學等領域中走在時代尖端、具實驗性質的風格或思潮，常作為 avant-garde）
+  - 📝 Modern art often challenges traditional norms through avant-garde techniques. (現代藝術經常透過前衛的技巧來挑戰傳統規範。)
