@@ -1170,3 +1170,6 @@
 - outline
   - 💡 n. 大綱、要點；v. 概述（常用搭配：outline a plan/proposal）
   - 📝 The professor asked us to write an outline before starting our essay. (教授要求我們在開始寫論文前先寫一份大綱。)
+- convert
+  - 💡 v. 轉變，轉換（常與介詞 into 搭配使用）
+  - 📝 Governments must convert renewable energy into a primary power source. (政府必須將可再生能源轉化為主要電力來源。)
