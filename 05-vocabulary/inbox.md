@@ -1176,3 +1176,6 @@
 - pastureruse
   - 💡 此組合詞非標準英文單字，推測考生可能想表達 pasture（名詞，牧場、草原）或 misuse（動詞/名詞，誤用）。
   - 📝 Overgrazing can severely damage the fragile ecosystem of the local pasture. (過度放牧會嚴重破壞當地牧場脆弱的生態系統。)
+- pasteurise
+  - 💡 vt. 殺菌，消毒（尤指加熱牛奶或酒類以殺死有害細菌）
+  - 📝 The factory uses advanced technology to pasteurise the milk before packaging. (這家工廠在包裝前使用先進技術對牛奶進行殺菌。)
