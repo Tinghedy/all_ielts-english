@@ -1225,3 +1225,6 @@
   - 💡 adj. 單調的，乏味的；指聲音、動作或生活因毫無變化而令人厭煩，常搭配 routine、work、voice。
   - 📝 Many office workers struggle to escape the monotonous daily routine. (許多上班族努力掙脫單調乏味的日常生活。)
 - stick to a rule
+- the daily grind
+  - 💡 n. 日復一日的繁重乏味工作 (通常指為了生計而必須承受的苦差事)
+  - 📝 Many employees look forward to the weekend to escape the daily grind of city life. (許多員工期待週末來逃避城市生活中日復一日的繁重工作。)
