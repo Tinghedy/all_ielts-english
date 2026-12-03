@@ -1108,3 +1108,6 @@
 - botanical
   - 💡 adj. 植物學的，通常用來修飾與植物相關的科學研究或花園（如 botanical garden）。
   - 📝 Researchers at the botanical garden are studying endangered plant species from the rainforest. (植物學研究人員正在研究來自雨林的瀕危植物物種。)
+- abstract
+  - 💡 adj. 抽象的（指概念或理論而非具體事物）；n. 文摘、摘要（學術論文或研究報告的簡短概述）
+  - 📝 Candidates need to write a concise abstract before submitting their research papers. (考生在提交研究論文前，需要寫一份簡明的摘要。)
