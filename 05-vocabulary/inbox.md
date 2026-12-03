@@ -1096,3 +1096,6 @@
 - coal
   - 💡 n. 煤炭，不可數名詞（常用搭配詞如 coal mine 煤礦、coal-fired power plant 燃煤發電廠）。
   - 📝 Many countries are trying to phase out coal to reduce carbon emissions. (許多國家正試圖逐步淘汰煤炭以減少碳排放。)
+- charcoal
+  - 💡 n. 木炭，常在雅思環境或科技議題中用於討論碳排放或傳統燃料。
+  - 📝 The government is phasing out the use of coal and charcoal to reduce carbon emissions. (政府正在逐步淘汰煤炭和木炭的使用以減少碳排放。)
