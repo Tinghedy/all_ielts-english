@@ -1073,3 +1073,6 @@
   - ✏️ 原寫：mainfold｜拼字錯誤，字母 i 與 f 的順序顛倒了，正確拼法為 manifold。
   - 💡 adj. 種多樣的，繁多的（常修飾名词，如 manifold problems）。
   - 📝 The government faces manifold challenges in implementing the new environmental policy. (政府在實施這項新的環境政策時面臨諸多挑戰。)
+- pedantic
+  - 💡 adj. 迂腐的、賣弄學問的，常用於形容人過於拘泥於微小的細節或規則。
+  - 📝 The professor's pedantic lecture bored the students who just wanted a practical overview of the topic. (教授迂腐的講課讓那些只想了解該主題實用概況的學生感到無聊。)
