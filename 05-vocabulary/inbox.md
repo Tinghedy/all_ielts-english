@@ -1121,3 +1121,6 @@
   - ✏️ 原寫：on the tip of eveybody's tongue｜拼字錯誤，將 eveybody 修正為 everybody。
   - 💡 ph. (片語) 人人談論的、快要想起來卻說不出口的（常用於表達某個熱門話題）。
   - 📝 Artificial intelligence has been on the tip of everybody's tongue in recent years. (人工智慧近年來成為人人熱議的話題。)
+- stilt
+  - 💡 n. 支柱、高蹺（常指建築物或房屋底下的支撐柱）
+  - 📝 Many coastal houses are built on stilts to protect them from rising sea levels. (許多沿海房屋建在高地基支柱上，以保護它們免受海平面上升的影響。)
