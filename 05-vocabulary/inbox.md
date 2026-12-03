@@ -1199,3 +1199,7 @@
 - beyond 除了 同義詞
   - 💡 prep. 除了...之外（通常用於否定句或疑問句，表示「超出、除...之外沒有」）。
   - 📝 The benefits of remote work go beyond flexibility and include better work-life balance. (遠距工作的益處不僅限於彈性，還包含更好的工作生活平衡。)
+- lack interest in studies
+  - ✏️ 原寫：lack interests on studies｜lack 後方通常接名詞 interest，且搭配的介系詞應為 in 而非 on。
+  - 💡 lack interest in (phr.) 對……缺乏興趣，動詞片語，常搭配抽象名詞。
+  - 📝 Many modern students lack interest in traditional academic subjects. (許多現代學生對傳統學術科目缺乏興趣。)
