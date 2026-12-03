@@ -1102,3 +1102,6 @@
 - avant
   - 💡 n. 前衛（指藝術、文學等領域中走在時代尖端、具實驗性質的風格或思潮，常作為 avant-garde）
   - 📝 Modern art often challenges traditional norms through avant-garde techniques. (現代藝術經常透過前衛的技巧來挑戰傳統規範。)
+- avant-garde
+  - 💡 avant-garde (n. / adj.) 前衛的（藝術、思潮等），指突破傳統或具創新性的風格。
+  - 📝 The museum is famous for its collection of avant-garde art from the 20th century. (這間美術館以其二十世紀的前衛藝術收藏而聞名。)
