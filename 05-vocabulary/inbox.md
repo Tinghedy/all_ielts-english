@@ -1161,3 +1161,6 @@
 - wire
   - 💡 n. 金屬絲、電線；v. 裝設電線、匯款。常用於科技與基礎設施話題。
   - 📝 The technician needs to replace the damaged wire before the network can function properly. (技術人員需要在網路正常運作之前更換受損的電線。)
+- shred
+  - 💡 v. 撕碎，切碎（常搭配 shred documents「銷毀文件」）
+  - 📝 Many companies are required to shred sensitive financial documents before disposal. (許多公司被要求在丟棄前銷毀敏感的財務文件。)
