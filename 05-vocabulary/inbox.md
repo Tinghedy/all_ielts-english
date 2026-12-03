@@ -1111,3 +1111,6 @@
 - abstract
   - 💡 adj. 抽象的（指概念或理論而非具體事物）；n. 文摘、摘要（學術論文或研究報告的簡短概述）
   - 📝 Candidates need to write a concise abstract before submitting their research papers. (考生在提交研究論文前，需要寫一份簡明的摘要。)
+- reinvent
+  - 💡 vt. 重新創造、徹底改造（常與 wheel 搭配成 reinvent the wheel，意指白費力氣重發明輪子）
+  - 📝 Modern educational systems need to reinvent themselves to prepare students for the digital age. (現代教育體系需要徹底改造，以讓學生做好準備迎接數位時代。)
