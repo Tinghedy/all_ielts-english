@@ -1145,3 +1145,6 @@
 - soil
   - 💡 n. 土壤、土地，常與 crop、erosion 等詞搭配，指適合植物生長的表層土。
   - 📝 Deforestation can lead to severe soil erosion in tropical regions. (森林砍伐會導致熱帶地區嚴重的土壤侵蝕。)
+- raise
+  - 💡 vt. 提高、增加；撫養、養育 (常用搭配: raise awareness, raise funds)
+  - 📝 Governments must take immediate action to raise public awareness about climate change. (政府必須採取立即行動來提高公眾對氣候變遷的意識。)
