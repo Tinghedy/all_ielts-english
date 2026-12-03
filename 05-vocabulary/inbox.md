@@ -1086,3 +1086,7 @@
   - ✏️ 原寫：dismentle｜拼字錯誤，正確拼法為 dismantle。
   - 💡 vt. 拆卸，拆開（機器、建築等）；廢除（機構、系統）。
   - 📝 The government plans to dismantle the outdated nuclear power plant next year. (政府計劃於明年拆除這座過時的核電廠。)
+- take up a big proportion
+  - ✏️ 原寫：take up big proportion｜「proportion」為可數名詞，前面應加上不定冠詞 a。
+  - 💡 take up a big proportion (片語) 佔很大比例 (動詞片語，通常接介系詞 of)。
+  - 📝 Carbon emissions from transport take up a big proportion of the city's total pollution. (來自交通的碳排放佔了該城市總污染的很大比例。)
