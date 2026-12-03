@@ -1090,3 +1090,6 @@
   - ✏️ 原寫：take up big proportion｜「proportion」為可數名詞，前面應加上不定冠詞 a。
   - 💡 take up a big proportion (片語) 佔很大比例 (動詞片語，通常接介系詞 of)。
   - 📝 Carbon emissions from transport take up a big proportion of the city's total pollution. (來自交通的碳排放佔了該城市總污染的很大比例。)
+- breeder
+  - 💡 n. 飼養員、繁殖者，指培育動物或植物以供販售或保留品種的人，常搭配 animal breeder。
+  - 📝 The dog breeder ensured that all puppies were vaccinated before selling them. (這名犬隻繁殖者確保所有小狗在出售前都已接種疫苗。)
