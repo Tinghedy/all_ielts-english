@@ -1203,3 +1203,6 @@
   - ✏️ 原寫：lack interests on studies｜lack 後方通常接名詞 interest，且搭配的介系詞應為 in 而非 on。
   - 💡 lack interest in (phr.) 對……缺乏興趣，動詞片語，常搭配抽象名詞。
   - 📝 Many modern students lack interest in traditional academic subjects. (許多現代學生對傳統學術科目缺乏興趣。)
+- ask
+  - 💡 v. 詢問、要求；常用於 ask someone for advice / assistance (向某人尋求建議/協助)
+  - 📝 Candidates should always ask for clarification if they do not understand the exam instructions. (考生如果聽不懂考試說明，應隨時要求釐清。)
