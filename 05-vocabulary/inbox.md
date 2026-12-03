@@ -1136,3 +1136,6 @@
 - about a third of what it would cost
   - 💡 cost (n./v.) 費用，成本；花費。常用搭配如 reduce costs（降低成本）或 cost someone a fortune（使某人花大錢）。
   - 📝 Studying online can reduce tuition fees to about a third of what it would cost to live on campus. (線上學習可以將學費降至在校住宿費用的三分之一左右。)
+- moderate
+  - 💡 adj. 適度的、中等的，常作定語修飾數量或程度（如 moderate temperature）
+  - 📝 The government aims to achieve a moderate economic growth this year. (政府今年的目標是實現溫和的經濟成長。)
