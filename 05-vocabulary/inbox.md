@@ -1093,3 +1093,6 @@
 - breeder
   - 💡 n. 飼養員、繁殖者，指培育動物或植物以供販售或保留品種的人，常搭配 animal breeder。
   - 📝 The dog breeder ensured that all puppies were vaccinated before selling them. (這名犬隻繁殖者確保所有小狗在出售前都已接種疫苗。)
+- coal
+  - 💡 n. 煤炭，不可數名詞（常用搭配詞如 coal mine 煤礦、coal-fired power plant 燃煤發電廠）。
+  - 📝 Many countries are trying to phase out coal to reduce carbon emissions. (許多國家正試圖逐步淘汰煤炭以減少碳排放。)
