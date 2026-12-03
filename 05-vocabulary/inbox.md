@@ -1117,3 +1117,7 @@
 - aerial
   - 💡 adj. 空中的，航空的（通常置於名詞前，如 aerial photography 航空攝影）
   - 📝 Advances in aerial technology have greatly improved urban planning and environmental monitoring. (航空技術的進步大大改善了都市規劃與環境監測。)
+- on the tip of everybody's tongue
+  - ✏️ 原寫：on the tip of eveybody's tongue｜拼字錯誤，將 eveybody 修正為 everybody。
+  - 💡 ph. (片語) 人人談論的、快要想起來卻說不出口的（常用於表達某個熱門話題）。
+  - 📝 Artificial intelligence has been on the tip of everybody's tongue in recent years. (人工智慧近年來成為人人熱議的話題。)
