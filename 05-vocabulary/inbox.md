@@ -1173,3 +1173,6 @@
 - convert
   - 💡 v. 轉變，轉換（常與介詞 into 搭配使用）
   - 📝 Governments must convert renewable energy into a primary power source. (政府必須將可再生能源轉化為主要電力來源。)
+- pastureruse
+  - 💡 此組合詞非標準英文單字，推測考生可能想表達 pasture（名詞，牧場、草原）或 misuse（動詞/名詞，誤用）。
+  - 📝 Overgrazing can severely damage the fragile ecosystem of the local pasture. (過度放牧會嚴重破壞當地牧場脆弱的生態系統。)
