@@ -1218,3 +1218,6 @@
 - pond
   - 💡 n. 池塘，人工或天然的小型水域（常用搭配如：a garden pond 庭園池塘）
   - 📝 The university campus features a tranquil pond surrounded by willow trees. (這座大學校園有一個被柳樹環繞的寧靜池塘。)
+- left a lasting impression on me
+  - 💡 leave a lasting impression on sb. 留下深刻印象（動詞片語，常搭配介系詞 on）
+  - 📝 The professor's lecture on artificial intelligence left a lasting impression on me. (這位教授關於人工智慧的講課給我留下了深刻的印象。)
