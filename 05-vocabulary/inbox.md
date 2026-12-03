@@ -1228,3 +1228,6 @@
 - the daily grind
   - 💡 n. 日復一日的繁重乏味工作 (通常指為了生計而必須承受的苦差事)
   - 📝 Many employees look forward to the weekend to escape the daily grind of city life. (許多員工期待週末來逃避城市生活中日復一日的繁重工作。)
+- grind
+  - 💡 n. / v. 苦幹，繁重無趣的工作（常用作 daily grind，指日常枯燥繁重的工作）
+  - 📝 Many employees struggle to balance the daily grind with their personal lives. (許多員工努力在日常繁重的工作與個人生活之間取得平衡。)
