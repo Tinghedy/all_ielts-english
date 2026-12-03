@@ -1158,3 +1158,6 @@
 - recycling loop
   - 💡 n. 循環回收，指廢棄物被收集、處理並重新製成新產品的過程 (collocation: close the recycling loop)
   - 📝 Governments must work with industries to close the recycling loop and reduce plastic waste. (政府必須與產業界合作以閉合回收環節並減少塑膠垃圾。)
+- wire
+  - 💡 n. 金屬絲、電線；v. 裝設電線、匯款。常用於科技與基礎設施話題。
+  - 📝 The technician needs to replace the damaged wire before the network can function properly. (技術人員需要在網路正常運作之前更換受損的電線。)
