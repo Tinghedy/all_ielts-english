@@ -1139,3 +1139,6 @@
 - moderate
   - 💡 adj. 適度的、中等的，常作定語修飾數量或程度（如 moderate temperature）
   - 📝 The government aims to achieve a moderate economic growth this year. (政府今年的目標是實現溫和的經濟成長。)
+- moderate success
+  - 💡 moderate success (片語) 中度成功、取得不小的成功。moderate 作形容詞表「適度的、中等的」，常搭配 success、growth 等詞。
+  - 📝 The new recycling policy has achieved moderate success in reducing plastic waste. (這項新的回收政策在減少塑膠垃圾方面取得了適度的成功。)
