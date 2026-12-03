@@ -1231,3 +1231,6 @@
 - grind
   - 💡 n. / v. 苦幹，繁重無趣的工作（常用作 daily grind，指日常枯燥繁重的工作）
   - 📝 Many employees struggle to balance the daily grind with their personal lives. (許多員工努力在日常繁重的工作與個人生活之間取得平衡。)
+- vanish
+  - 💡 v. (vi.) 消失、絕跡。指人或物突然不見，常搭配 into thin air。
+  - 📝 Many traditional local businesses are at risk of vanishing due to the rapid growth of e-commerce. (許多傳統本地企業因電子商務的快速發展而面臨絕跡的風險。)
