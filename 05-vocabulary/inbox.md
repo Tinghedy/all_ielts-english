@@ -1105,3 +1105,6 @@
 - avant-garde
   - 💡 avant-garde (n. / adj.) 前衛的（藝術、思潮等），指突破傳統或具創新性的風格。
   - 📝 The museum is famous for its collection of avant-garde art from the 20th century. (這間美術館以其二十世紀的前衛藝術收藏而聞名。)
+- botanical
+  - 💡 adj. 植物學的，通常用來修飾與植物相關的科學研究或花園（如 botanical garden）。
+  - 📝 Researchers at the botanical garden are studying endangered plant species from the rainforest. (植物學研究人員正在研究來自雨林的瀕危植物物種。)
