@@ -1179,3 +1179,7 @@
 - pasteurise
   - 💡 vt. 殺菌，消毒（尤指加熱牛奶或酒類以殺死有害細菌）
   - 📝 The factory uses advanced technology to pasteurise the milk before packaging. (這家工廠在包裝前使用先進技術對牛奶進行殺菌。)
+- in favour of
+  - ✏️ 原寫：in favpur of｜拼字錯誤，favpur 應為 favour（或美式拼法 favor）。
+  - 💡 prep. 贊成、支持（常用於表態支持某方案或觀點）
+  - 📝 Many experts are in favour of implementing stricter environmental regulations to combat climate change. (許多專家贊成實施更嚴格的環保法規來對抗氣候變遷。)
