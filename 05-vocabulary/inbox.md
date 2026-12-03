@@ -1124,3 +1124,6 @@
 - stilt
   - 💡 n. 支柱、高蹺（常指建築物或房屋底下的支撐柱）
   - 📝 Many coastal houses are built on stilts to protect them from rising sea levels. (許多沿海房屋建在高地基支柱上，以保護它們免受海平面上升的影響。)
+- plus 名詞
+  - 💡 n. 優點、好處（通常用單數形，常用於 a major plus 搭配）
+  - 📝 Having flexible working hours is a major plus for modern employees. (擁有彈性工時對現代員工來說是一大優勢。)
