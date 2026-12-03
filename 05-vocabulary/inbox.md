@@ -1133,3 +1133,6 @@
 - ice caps
   - 💡 ice cap (n.) 冰帽、冰冠（指高山或極地覆蓋大面積陸地的冰層）。
   - 📝 Melting ice caps pose a severe threat to global sea levels. (融化的冰帽對全球海平面造成嚴重的威脅。)
+- about a third of what it would cost
+  - 💡 cost (n./v.) 費用，成本；花費。常用搭配如 reduce costs（降低成本）或 cost someone a fortune（使某人花大錢）。
+  - 📝 Studying online can reduce tuition fees to about a third of what it would cost to live on campus. (線上學習可以將學費降至在校住宿費用的三分之一左右。)
