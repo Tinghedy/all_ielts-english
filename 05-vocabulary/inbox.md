@@ -1069,3 +1069,7 @@
 - skin color
   - 💡 n. 皮膚顏色，指人的膚色（常用於探討種族與多元文化議題）
   - 📝 Diversity policies ensure that people of all skin colors are treated equally in the workplace. (多元政策確保所有膚色的人在職場上都受到平等的对待。)
+- manifold
+  - ✏️ 原寫：mainfold｜拼字錯誤，字母 i 與 f 的順序顛倒了，正確拼法為 manifold。
+  - 💡 adj. 種多樣的，繁多的（常修飾名词，如 manifold problems）。
+  - 📝 The government faces manifold challenges in implementing the new environmental policy. (政府在實施這項新的環境政策時面臨諸多挑戰。)
