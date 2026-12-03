@@ -1079,3 +1079,6 @@
 - hit or miss
   - 💡 adj. 品質不一的，時好時壞的（用作形容詞，常作表語）
   - 📝 Public transportation in this city can be hit or miss during rush hours. (這座城市的公共運輸在尖峰時段品質往往時好時壞。)
+- grab children's attention
+  - 💡 ph. 吸引注意力 (v. + n., 常搭配 grab/attract/draw one's attention)
+  - 📝 Teachers often use multimedia tools to grab children's attention during online classes. (老師們常在線上課程中利用多媒體工具來吸引孩子們的注意力。)
