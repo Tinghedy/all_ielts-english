@@ -1186,3 +1186,7 @@
 - indulge in fun
   - 💡 indulge in (phr. v.) 縱情於、沉溺於，後接名詞或動名詞，常搭配 leisure, luxury 等。
   - 📝 Many modern employees struggle to balance work and the time to indulge in leisure activities. (許多現代員工難以平衡工作與縱情於休閒活動的時間。)
+- favorable
+  - ✏️ 原寫：favaroble｜拼字錯誤，正確的拼法為 favorable。
+  - 💡 adj. 贊同的，有利的。常用搭配詞有 favorable condition（有利條件）、favorable review（好評論）。
+  - 📝 The new policy received favorable feedback from local businesses. (這項新政策得到了當地企業的正面回饋。)
