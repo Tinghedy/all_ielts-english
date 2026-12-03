@@ -1209,3 +1209,6 @@
 - request
   - 💡 n. / v. 請求、要求，常用搭配詞有 make a request（提出請求）、requesting permission（請求許可）。
   - 📝 Candidates must submit their application requests before the deadline. (考生必須在截止日期前提交他們的申請請求。)
+- magnificent
+  - 💡 adj. 壯麗的、宏偉的、極好的，常修飾建築、景色或表現，如 magnificent view
+  - 📝 The magnificent scenery of the national park left all the visitors in awe. (國家公園壯麗的景色讓所有訪客嘆為觀止。)
