@@ -1237,3 +1237,6 @@
 - favorable
   - 💡 favorable (adj.) 贊同的、有利的。常搭配 conditions 或 reviews 等。
   - 📝 The renewable energy sector received favorable reviews from environmental experts. (再生能源產業獲得了環境專家的好評。)
+- obesity
+  - 💡 n. 肥胖（指嚴重超重且危害健康的醫學狀態，常與疾病如糖尿病相關）
+  - 📝 Childhood obesity has become a major public health concern in many developed countries. (童年肥胖已成為許多開發中國家的一大公共衛生隱憂。)
