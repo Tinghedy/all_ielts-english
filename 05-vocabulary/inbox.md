@@ -1183,3 +1183,6 @@
   - ✏️ 原寫：in favpur of｜拼字錯誤，favpur 應為 favour（或美式拼法 favor）。
   - 💡 prep. 贊成、支持（常用於表態支持某方案或觀點）
   - 📝 Many experts are in favour of implementing stricter environmental regulations to combat climate change. (許多專家贊成實施更嚴格的環保法規來對抗氣候變遷。)
+- indulge in fun
+  - 💡 indulge in (phr. v.) 縱情於、沉溺於，後接名詞或動名詞，常搭配 leisure, luxury 等。
+  - 📝 Many modern employees struggle to balance work and the time to indulge in leisure activities. (許多現代員工難以平衡工作與縱情於休閒活動的時間。)
