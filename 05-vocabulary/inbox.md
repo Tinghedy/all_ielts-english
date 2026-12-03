@@ -1114,3 +1114,6 @@
 - reinvent
   - 💡 vt. 重新創造、徹底改造（常與 wheel 搭配成 reinvent the wheel，意指白費力氣重發明輪子）
   - 📝 Modern educational systems need to reinvent themselves to prepare students for the digital age. (現代教育體系需要徹底改造，以讓學生做好準備迎接數位時代。)
+- aerial
+  - 💡 adj. 空中的，航空的（通常置於名詞前，如 aerial photography 航空攝影）
+  - 📝 Advances in aerial technology have greatly improved urban planning and environmental monitoring. (航空技術的進步大大改善了都市規劃與環境監測。)
