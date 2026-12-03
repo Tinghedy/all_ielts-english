@@ -1221,3 +1221,6 @@
 - left a lasting impression on me
   - 💡 leave a lasting impression on sb. 留下深刻印象（動詞片語，常搭配介系詞 on）
   - 📝 The professor's lecture on artificial intelligence left a lasting impression on me. (這位教授關於人工智慧的講課給我留下了深刻的印象。)
+- monotonous
+  - 💡 adj. 單調的，乏味的；指聲音、動作或生活因毫無變化而令人厭煩，常搭配 routine、work、voice。
+  - 📝 Many office workers struggle to escape the monotonous daily routine. (許多上班族努力掙脫單調乏味的日常生活。)
