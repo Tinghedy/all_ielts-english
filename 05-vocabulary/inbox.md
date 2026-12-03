@@ -1215,3 +1215,6 @@
 - Kinkaku-ji
   - 💡 n. 金閣寺（專有名詞，指位於日本京都的著名佛教寺廟）
   - 📝 Kinkaku-ji is one of the most popular tourist attractions in Kyoto, attracting millions of visitors every year. (金閣寺是京都最受歡迎的旅遊景點之一，每年吸引數百万遊客。)
+- pond
+  - 💡 n. 池塘，人工或天然的小型水域（常用搭配如：a garden pond 庭園池塘）
+  - 📝 The university campus features a tranquil pond surrounded by willow trees. (這座大學校園有一個被柳樹環繞的寧靜池塘。)
