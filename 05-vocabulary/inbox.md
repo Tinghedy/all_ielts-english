@@ -1295,3 +1295,6 @@
 - stem
   - 💡 n. 幹、莖；v. 阻止、源自（常用於 stem from，意為「起因於、由...造成」）
   - 📝 Many environmental issues stem from excessive carbon emissions. (許多環境問題都源於過量的碳排放。)
+- gauge
+  - 💡 n. / v. 標準尺度，測量、評估（通常用於評估人的意見、態度或局勢）
+  - 📝 The university conducted a survey to gauge student satisfaction with the new online learning platform. (這所大學進行了一項調查，以評估學生對新線上學習平台的滿意度。)
