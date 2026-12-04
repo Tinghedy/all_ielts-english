@@ -1280,3 +1280,6 @@
 - tube
   - 💡 n. 地鐵（尤指倫敦地下鐵，常用複數或 the tube）；管子
   - 📝 Many Londoners prefer taking the tube to work to avoid traffic jams. (許多倫敦人喜歡搭乘地鐵上班以避免塞車。)
+- bring about
+  - 💡 phrv. 帶來、引起，通常指促成某種改變或結果（後面常接 change, reform 等名詞）。
+  - 📝 Advanced technology has brought about significant changes in our daily lives. (先進科技為我們的日常生活帶來了重大改變。)
