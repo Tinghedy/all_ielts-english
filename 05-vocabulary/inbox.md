@@ -1289,3 +1289,6 @@
 - stem from
   - 💡 phrv. 起因於、源自於（常接名詞，表事物的根源或原因）
   - 📝 Many environmental problems stem from human activities and industrial development. (許多環境問題源自於人類活動與工業發展。)
+- disperse
+  - 💡 v. 解散、分散，通常指人群或雲霧等散開。
+  - 📝 Police used tear gas to disperse the crowd after the protest turned violent. (抗議活動轉趨暴力後，警察使用催淚瓦斯驅散人群。)
