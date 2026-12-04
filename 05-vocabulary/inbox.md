@@ -1248,3 +1248,7 @@
 - hallucination
   - 💡 n. 幻覺、幻覺現象（常指AI產生錯誤或虛假資訊的現象）
   - 📝 AI models sometimes suffer from hallucination, presenting false information as facts. (人工智慧模型有時會產生幻覺，將錯誤資訊呈現為事實。)
+- sycophancy
+  - ✏️ 原寫：syconphancy｜拼字錯誤，正確拼法為 sycophancy。
+  - 💡 n. 阿諛奉承，諂媚（指為討好權威而說奉承話的行為）。
+  - 📝 Sycophancy in the workplace often hinders genuine feedback and innovation. (職場上的阿諛奉承往往會阻礙真誠的回饋與創新。)
