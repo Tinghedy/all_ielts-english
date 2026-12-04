@@ -1323,3 +1323,4 @@
 - have a significant influence on him
   - 💡 have an influence on (phr.) 對……有影響，常用於表達某人事物造成的顯著衝擊。
   - 📝 Technology has a significant influence on modern education. (科技對現代教育有顯著的影響。)
+- 處理問題 英文
