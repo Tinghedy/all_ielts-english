@@ -1320,3 +1320,6 @@
 - aspire
   - 💡 v. 渴望，追求（常與介詞 to 並用，後接名詞或原形動詞）
   - 📝 Many university graduates aspire to secure a stable job in a multinational corporation. (許多大學畢業生渴望在跨國公司獲得一份穩定的工作。)
+- have a significant influence on him
+  - 💡 have an influence on (phr.) 對……有影響，常用於表達某人事物造成的顯著衝擊。
+  - 📝 Technology has a significant influence on modern education. (科技對現代教育有顯著的影響。)
