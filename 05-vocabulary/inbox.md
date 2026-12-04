@@ -1262,3 +1262,6 @@
   - ✏️ 原寫：outageouly｜拼字錯誤，應為 outrageously。
   - 💡 outrageously (adv.) 駭人地、極端地，常修飾形容詞或動詞，如 outrageously expensive（貴得離譜）。
   - 📝 Tuition fees at some private universities have become outrageously high. (某些私立大學的學費已經高得離譜。)
+- humorous
+  - 💡 adj. 幽默的、滑稽的，常作定語或表語，用來形容人或事物具有令人發笑的特質。
+  - 📝 The professor used a humorous anecdote to start his lecture on environmental science. (那位教授用了一個幽默的軼事來開始他關於環境科學的講座。)
