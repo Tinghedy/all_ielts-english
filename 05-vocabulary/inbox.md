@@ -1283,3 +1283,6 @@
 - bring about
   - 💡 phrv. 帶來、引起，通常指促成某種改變或結果（後面常接 change, reform 等名詞）。
   - 📝 Advanced technology has brought about significant changes in our daily lives. (先進科技為我們的日常生活帶來了重大改變。)
+- derive
+  - 💡 v. 獲得、取得（常用於 derive something from something，指從某來源得到樂趣、滿足或利益）
+  - 📝 Students can derive immense benefits from participating in group discussions. (學生可以從參與小組討論中獲得巨大的好處。)
