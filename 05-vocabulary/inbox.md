@@ -1268,3 +1268,6 @@
 - wholeheartedly
   - 💡 adv. 全心全意地，毫無保留地（常與 support、agree、endorse 等動詞搭配）
   - 📝 I wholeheartedly support the new environmental policy implemented by the university. (我全心全意支持大學實施的新環境政策。)
+- nonetheless
+  - 💡 adv. 儘管如此、然而（表轉折，常置於句首或句中，與 nevertheless 同義）
+  - 📝 The initial research was inconclusive; nonetheless, the scientists decided to proceed with the clinical trials. (雖然初步研究沒有定論，然而科學家們仍決定繼續進行臨床試驗。)
