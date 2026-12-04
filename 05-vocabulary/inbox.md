@@ -1298,3 +1298,6 @@
 - gauge
   - 💡 n. / v. 標準尺度，測量、評估（通常用於評估人的意見、態度或局勢）
   - 📝 The university conducted a survey to gauge student satisfaction with the new online learning platform. (這所大學進行了一項調查，以評估學生對新線上學習平台的滿意度。)
+- consideration 原因
+  - 💡 n. 原因（常以介詞片語 in consideration of 或 out of consideration for 表現「出於...的考量」）
+  - 📝 Environmental consideration is becoming a top priority for modern business strategy. (環境考量正成為現代商業策略的首要任務。)
