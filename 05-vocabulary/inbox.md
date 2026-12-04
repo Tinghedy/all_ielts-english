@@ -1326,3 +1326,6 @@
 - 處理問題 英文
 - flatter
 - flatter
+- flatter
+  - 💡 v. 諂媚、奉承；使感到光榮 (常搭配 be flattered)
+  - 📝 I was flattered when the professor praised my research paper. (當教授稱讚我的研究論文時，我感到很受寵若驚。)
