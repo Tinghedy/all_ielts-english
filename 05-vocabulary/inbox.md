@@ -1304,3 +1304,6 @@
 - prevalent
   - 💡 adj. 流行的、普遍的，常作表語或定語，用來形容某種現象或觀點在特定範圍內極為常見 (collocation: prevalent among/in)。
   - 📝 Remote work is becoming increasingly prevalent in the modern tech industry. (遠距工作在現代科技產業中變得越來越普遍。)
+- spatial planning
+  - 💡 n. 空間規劃，指對土地利用與城市發展的安排（常搭配 urban 或 regional）。
+  - 📝 Effective spatial planning is crucial for sustainable urban development. (有效的空間規劃對永續城市發展至關重要。)
