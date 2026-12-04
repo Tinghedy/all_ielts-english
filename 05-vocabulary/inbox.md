@@ -1332,3 +1332,6 @@
 - conspiracy
   - 💡 n. 陰謀、密謀（可數或不可數名詞，常搭配動詞 plot / hatch 或形容詞 global / political）。
   - 📝 The government denied any involvement in the political conspiracy. (政府否認涉入該政治陰謀。)
+- insulting
+  - 💡 adj. 侮辱的、無禮的；常作定語或表語，用來形容言行（如 insulting remarks / behavior）。
+  - 📝 The politician made insulting comments about the opposing party during the debate. (這位政治人物在辯論期間對反對黨發表了侮辱性的言論。)
