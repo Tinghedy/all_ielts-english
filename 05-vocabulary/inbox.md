@@ -1310,3 +1310,6 @@
 - retain
   - 💡 v. 保留，保持；記得（常搭配 retain information/employees）
   - 📝 Regular revision helps students retain information more effectively. (定期複習有助於學生更有效地記住資訊。)
+- distribution
+  - 💡 n. 分發，分配；分布（常與 of 連用）
+  - 📝 The efficient distribution of resources is crucial for the success of any educational institution. (資源的有效分配對於任何教育機構的成功至關重要。)
