@@ -1252,3 +1252,6 @@
   - ✏️ 原寫：syconphancy｜拼字錯誤，正確拼法為 sycophancy。
   - 💡 n. 阿諛奉承，諂媚（指為討好權威而說奉承話的行為）。
   - 📝 Sycophancy in the workplace often hinders genuine feedback and innovation. (職場上的阿諛奉承往往會阻礙真誠的回饋與創新。)
+- examine
+  - 💡 v. 檢視、檢查；詳細審查（常搭配 examine data / issues）
+  - 📝 Researchers must examine the environmental impact before launching the new project. (研究人員在啟動新專案之前，必須詳細審查其環境影響。)
