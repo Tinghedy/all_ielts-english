@@ -1313,3 +1313,7 @@
 - distribution
   - 💡 n. 分發，分配；分布（常與 of 連用）
   - 📝 The efficient distribution of resources is crucial for the success of any educational institution. (資源的有效分配對於任何教育機構的成功至關重要。)
+- imitate
+  - ✏️ 原寫：inmitate｜拼字錯誤，應將首音節的 "nm" 改為 "m"。
+  - 💡 v. 模仿、仿效（常用搭配詞如 imitate someone's behavior）
+  - 📝 Children often imitate the behavior of their parents and teachers. (孩子們經常模仿父母和老師的行為。)
