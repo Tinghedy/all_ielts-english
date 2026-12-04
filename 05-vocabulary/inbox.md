@@ -1317,3 +1317,6 @@
   - ✏️ 原寫：inmitate｜拼字錯誤，應將首音節的 "nm" 改為 "m"。
   - 💡 v. 模仿、仿效（常用搭配詞如 imitate someone's behavior）
   - 📝 Children often imitate the behavior of their parents and teachers. (孩子們經常模仿父母和老師的行為。)
+- aspire
+  - 💡 v. 渴望，追求（常與介詞 to 並用，後接名詞或原形動詞）
+  - 📝 Many university graduates aspire to secure a stable job in a multinational corporation. (許多大學畢業生渴望在跨國公司獲得一份穩定的工作。)
