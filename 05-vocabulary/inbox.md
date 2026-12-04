@@ -1258,3 +1258,7 @@
 - take for granted
   - 💡 v. 視為理所當然（動詞片語，常接 名詞 或 代名詞 當受詞，也可寫作 take something for granted）
   - 📝 We should not take our access to clean water and education for granted. (我們不應該把享有乾淨的水和教育視為理所當然。)
+- outrageously
+  - ✏️ 原寫：outageouly｜拼字錯誤，應為 outrageously。
+  - 💡 outrageously (adv.) 駭人地、極端地，常修飾形容詞或動詞，如 outrageously expensive（貴得離譜）。
+  - 📝 Tuition fees at some private universities have become outrageously high. (某些私立大學的學費已經高得離譜。)
