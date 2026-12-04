@@ -1265,3 +1265,6 @@
 - humorous
   - 💡 adj. 幽默的、滑稽的，常作定語或表語，用來形容人或事物具有令人發笑的特質。
   - 📝 The professor used a humorous anecdote to start his lecture on environmental science. (那位教授用了一個幽默的軼事來開始他關於環境科學的講座。)
+- wholeheartedly
+  - 💡 adv. 全心全意地，毫無保留地（常與 support、agree、endorse 等動詞搭配）
+  - 📝 I wholeheartedly support the new environmental policy implemented by the university. (我全心全意支持大學實施的新環境政策。)
