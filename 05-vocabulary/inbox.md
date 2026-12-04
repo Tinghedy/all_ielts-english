@@ -1329,3 +1329,6 @@
 - flatter
   - 💡 v. 諂媚、奉承；使感到光榮 (常搭配 be flattered)
   - 📝 I was flattered when the professor praised my research paper. (當教授稱讚我的研究論文時，我感到很受寵若驚。)
+- conspiracy
+  - 💡 n. 陰謀、密謀（可數或不可數名詞，常搭配動詞 plot / hatch 或形容詞 global / political）。
+  - 📝 The government denied any involvement in the political conspiracy. (政府否認涉入該政治陰謀。)
