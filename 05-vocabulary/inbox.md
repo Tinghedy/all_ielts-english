@@ -1307,3 +1307,6 @@
 - spatial planning
   - 💡 n. 空間規劃，指對土地利用與城市發展的安排（常搭配 urban 或 regional）。
   - 📝 Effective spatial planning is crucial for sustainable urban development. (有效的空間規劃對永續城市發展至關重要。)
+- retain
+  - 💡 v. 保留，保持；記得（常搭配 retain information/employees）
+  - 📝 Regular revision helps students retain information more effectively. (定期複習有助於學生更有效地記住資訊。)
