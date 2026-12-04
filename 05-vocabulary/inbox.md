@@ -1271,3 +1271,6 @@
 - nonetheless
   - 💡 adv. 儘管如此、然而（表轉折，常置於句首或句中，與 nevertheless 同義）
   - 📝 The initial research was inconclusive; nonetheless, the scientists decided to proceed with the clinical trials. (雖然初步研究沒有定論，然而科學家們仍決定繼續進行臨床試驗。)
+- endearing
+  - 💡 adj. 討人喜歡的、引人愛憐的。常作定語用，如 endearing quality（討喜的特質）。
+  - 📝 Her endearing enthusiasm made a great impression during the job interview. (她討人喜歡的熱情在面試中留下了深刻的印象。)
