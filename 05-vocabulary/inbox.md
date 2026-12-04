@@ -1286,3 +1286,6 @@
 - derive
   - 💡 v. 獲得、取得（常用於 derive something from something，指從某來源得到樂趣、滿足或利益）
   - 📝 Students can derive immense benefits from participating in group discussions. (學生可以從參與小組討論中獲得巨大的好處。)
+- stem from
+  - 💡 phrv. 起因於、源自於（常接名詞，表事物的根源或原因）
+  - 📝 Many environmental problems stem from human activities and industrial development. (許多環境問題源自於人類活動與工業發展。)
