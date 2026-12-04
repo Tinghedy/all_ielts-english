@@ -1274,3 +1274,6 @@
 - endearing
   - 💡 adj. 討人喜歡的、引人愛憐的。常作定語用，如 endearing quality（討喜的特質）。
   - 📝 Her endearing enthusiasm made a great impression during the job interview. (她討人喜歡的熱情在面試中留下了深刻的印象。)
+- tub
+  - 💡 n. 浴缸、盆；常用於洗澡或容器（如 ice cream tub 冰淇淋桶）
+  - 📝 Many modern apartments in the city are equipped with a bathtub instead of a simple shower tub. (許多城市的現代公寓都配有浴缸，而不是簡單的淋浴盆。)
