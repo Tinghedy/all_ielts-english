@@ -1240,3 +1240,8 @@
 - obesity
   - 💡 n. 肥胖（指嚴重超重且危害健康的醫學狀態，常與疾病如糖尿病相關）
   - 📝 Childhood obesity has become a major public health concern in many developed countries. (童年肥胖已成為許多開發中國家的一大公共衛生隱憂。)
+
+## 2026-12-04
+- deception
+  - 💡 n. 欺騙、詭計（常指掩蓋真相的行為，動詞為 deceive）
+  - 📝 The company was involved in a massive financial deception. (這家公司涉及大規模的財務欺騙。)
