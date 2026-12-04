@@ -1245,3 +1245,6 @@
 - deception
   - 💡 n. 欺騙、詭計（常指掩蓋真相的行為，動詞為 deceive）
   - 📝 The company was involved in a massive financial deception. (這家公司涉及大規模的財務欺騙。)
+- hallucination
+  - 💡 n. 幻覺、幻覺現象（常指AI產生錯誤或虛假資訊的現象）
+  - 📝 AI models sometimes suffer from hallucination, presenting false information as facts. (人工智慧模型有時會產生幻覺，將錯誤資訊呈現為事實。)
