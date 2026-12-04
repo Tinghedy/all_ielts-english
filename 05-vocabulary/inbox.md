@@ -1292,3 +1292,6 @@
 - disperse
   - 💡 v. 解散、分散，通常指人群或雲霧等散開。
   - 📝 Police used tear gas to disperse the crowd after the protest turned violent. (抗議活動轉趨暴力後，警察使用催淚瓦斯驅散人群。)
+- stem
+  - 💡 n. 幹、莖；v. 阻止、源自（常用於 stem from，意為「起因於、由...造成」）
+  - 📝 Many environmental issues stem from excessive carbon emissions. (許多環境問題都源於過量的碳排放。)
