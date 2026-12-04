@@ -1255,3 +1255,6 @@
 - examine
   - 💡 v. 檢視、檢查；詳細審查（常搭配 examine data / issues）
   - 📝 Researchers must examine the environmental impact before launching the new project. (研究人員在啟動新專案之前，必須詳細審查其環境影響。)
+- take for granted
+  - 💡 v. 視為理所當然（動詞片語，常接 名詞 或 代名詞 當受詞，也可寫作 take something for granted）
+  - 📝 We should not take our access to clean water and education for granted. (我們不應該把享有乾淨的水和教育視為理所當然。)
