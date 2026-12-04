@@ -1301,3 +1301,6 @@
 - consideration 原因
   - 💡 n. 原因（常以介詞片語 in consideration of 或 out of consideration for 表現「出於...的考量」）
   - 📝 Environmental consideration is becoming a top priority for modern business strategy. (環境考量正成為現代商業策略的首要任務。)
+- prevalent
+  - 💡 adj. 流行的、普遍的，常作表語或定語，用來形容某種現象或觀點在特定範圍內極為常見 (collocation: prevalent among/in)。
+  - 📝 Remote work is becoming increasingly prevalent in the modern tech industry. (遠距工作在現代科技產業中變得越來越普遍。)
