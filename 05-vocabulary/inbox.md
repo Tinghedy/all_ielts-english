@@ -1277,3 +1277,6 @@
 - tub
   - 💡 n. 浴缸、盆；常用於洗澡或容器（如 ice cream tub 冰淇淋桶）
   - 📝 Many modern apartments in the city are equipped with a bathtub instead of a simple shower tub. (許多城市的現代公寓都配有浴缸，而不是簡單的淋浴盆。)
+- tube
+  - 💡 n. 地鐵（尤指倫敦地下鐵，常用複數或 the tube）；管子
+  - 📝 Many Londoners prefer taking the tube to work to avoid traffic jams. (許多倫敦人喜歡搭乘地鐵上班以避免塞車。)
