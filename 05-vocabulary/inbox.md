@@ -1360,3 +1360,6 @@
   - 💡 n. 疲勞駕駛（指駕駛人在精神不濟或想睡覺的情況下開車）
   - 📝 Strict regulations are needed to combat the rising number of accidents caused by drowsy driving. (需要制定嚴格的法規來打擊因疲勞駕駛而日益增加的事故。)
 - endearing
+- endearing
+  - 💡 adj. 討人喜歡的、令人疼愛的（常作定語，如 endearing quality / trait）
+  - 📝 Her endearing enthusiasm made her popular among her colleagues in the office. (她討人喜歡的熱情使她在辦公室的同事中很受欢迎。)
