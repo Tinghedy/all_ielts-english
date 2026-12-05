@@ -1340,3 +1340,6 @@
 - advance my career
   - 💡 動詞片語，促進我的職業發展，常搭配 career advancement 或 professional growth。
   - 📝 Pursuing a master's degree can help me advance my career in the tech industry. (追求碩士學位可以幫助我促進在科技業的職業發展。)
+- Well, I used to work as a UI/UX designer. I chose to study HCI to advance my career. After discussing it with a professor, I decided to pursue a degree there.
+  - 💡 advance one's career (片語) 促進某人的職涯發展，指透過進修、累積經驗等方式讓工作層級提升。
+  - 📝 Many professionals choose to pursue a master's degree to advance their careers. (許多專業人士選擇攻讀碩士學位來促進他們的職涯發展。)
