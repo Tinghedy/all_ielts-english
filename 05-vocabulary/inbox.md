@@ -1352,3 +1352,4 @@
 - cost and spacious
   - 💡 spacious (adj.) 寬敞的，常與 room、apartment 或 office 搭配使用
   - 📝 The company moved to a more spacious office to accommodate the growing team. (這家公司搬到了一間更寬敞的辦公室以容納不斷成長的團隊。)
+- stream in
