@@ -1343,3 +1343,6 @@
 - Well, I used to work as a UI/UX designer. I chose to study HCI to advance my career. After discussing it with a professor, I decided to pursue a degree there.
   - 💡 advance one's career (片語) 促進某人的職涯發展，指透過進修、累積經驗等方式讓工作層級提升。
   - 📝 Many professionals choose to pursue a master's degree to advance their careers. (許多專業人士選擇攻讀碩士學位來促進他們的職涯發展。)
+- over the next five years
+  - 💡 prep. 在未來五年內，常用於表達對未來一段時間內的預測或規劃。
+  - 📝 The government plans to invest heavily in renewable energy over the next five years. (政府計劃在未來五年內大量投資再生能源。)
