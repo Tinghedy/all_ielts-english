@@ -1359,3 +1359,4 @@
 - drowsy driving
   - 💡 n. 疲勞駕駛（指駕駛人在精神不濟或想睡覺的情況下開車）
   - 📝 Strict regulations are needed to combat the rising number of accidents caused by drowsy driving. (需要制定嚴格的法規來打擊因疲勞駕駛而日益增加的事故。)
+- endearing
