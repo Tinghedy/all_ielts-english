@@ -1356,3 +1356,6 @@
 - stream in
   - 💡 v. phr.（人或事物）源源不絕地湧入（常搭配人潮、資金、資訊等）。
   - 📝 Applications began to stream in as soon as the university announced the new scholarship program. (當大學宣布新的獎學金計畫時，申請案便源源不絕地湧入。)
+- drowsy driving
+  - 💡 n. 疲勞駕駛（指駕駛人在精神不濟或想睡覺的情況下開車）
+  - 📝 Strict regulations are needed to combat the rising number of accidents caused by drowsy driving. (需要制定嚴格的法規來打擊因疲勞駕駛而日益增加的事故。)
