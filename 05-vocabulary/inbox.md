@@ -1346,3 +1346,6 @@
 - over the next five years
   - 💡 prep. 在未來五年內，常用於表達對未來一段時間內的預測或規劃。
   - 📝 The government plans to invest heavily in renewable energy over the next five years. (政府計劃在未來五年內大量投資再生能源。)
+- keen on
+  - 💡 adj. 熱衷於、對...感興趣 (後接名詞或 V-ing)
+  - 📝 Many young people are keen on pursuing careers in the technology sector. (許多青年熱衷於在科技領域追求職涯。)
