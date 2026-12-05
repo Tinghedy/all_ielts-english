@@ -1353,3 +1353,6 @@
   - 💡 spacious (adj.) 寬敞的，常與 room、apartment 或 office 搭配使用
   - 📝 The company moved to a more spacious office to accommodate the growing team. (這家公司搬到了一間更寬敞的辦公室以容納不斷成長的團隊。)
 - stream in
+- stream in
+  - 💡 v. phr.（人或事物）源源不絕地湧入（常搭配人潮、資金、資訊等）。
+  - 📝 Applications began to stream in as soon as the university announced the new scholarship program. (當大學宣布新的獎學金計畫時，申請案便源源不絕地湧入。)
