@@ -1335,3 +1335,8 @@
 - insulting
   - 💡 adj. 侮辱的、無禮的；常作定語或表語，用來形容言行（如 insulting remarks / behavior）。
   - 📝 The politician made insulting comments about the opposing party during the debate. (這位政治人物在辯論期間對反對黨發表了侮辱性的言論。)
+
+## 2026-12-05
+- advance my career
+  - 💡 動詞片語，促進我的職業發展，常搭配 career advancement 或 professional growth。
+  - 📝 Pursuing a master's degree can help me advance my career in the tech industry. (追求碩士學位可以幫助我促進在科技業的職業發展。)
