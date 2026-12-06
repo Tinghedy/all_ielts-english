@@ -1382,3 +1382,7 @@
 - rust
   - 💡 n. 生鏽、鏽；v. 生鏽 (常用於環保、科技或材料耗損相關的 IELTS 主題)
   - 📝 Iron structures will rust quickly if exposed to moisture and air for too long. (鐵製結構若長期暴露在濕氣和空氣中會很快生鏽。)
+- reshape the job market
+  - ✏️ 原寫：reshape job market｜「job market」為可數名詞，前面缺少定冠詞「the」。
+  - 💡 v. 徹底改變，重塑。常用於科技或趨勢對產業、社會結構的影響。
+  - 📝 Artificial intelligence is expected to reshape the job market in the near future. (人工智慧預計在不久的將來會重塑就業市場。)
