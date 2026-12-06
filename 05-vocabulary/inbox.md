@@ -1376,3 +1376,6 @@
   - ✏️ 原寫：light house｜「light house」應寫成單字 lighthouse。
   - 💡 lighthouse (n.) 燈塔，通常建在海岸邊用來指引船隻方向。
   - 📝 The historic lighthouse guides ships safely through the treacherous rocky coastline. (這座歷史悠久的燈塔引導船隻安全通過危險的岩石海岸線。)
+- hungover
+  - 💡 adj. 宿醉的（指喝酒過量後隔天身體不適的狀態，常作敘述用法）
+  - 📝 He felt too hungover to attend the morning meeting and decided to work from home. (他宿醉得太嚴重，無法參加早上的會議，決定在家工作。)
