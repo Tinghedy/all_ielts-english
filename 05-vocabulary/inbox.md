@@ -1371,3 +1371,4 @@
 - 糖尿病 英文
   - 💡 diabetes (n.) 指糖尿病，常用搭配詞有 type 2 diabetes（第二型糖尿病）。
   - 📝 A sedentary lifestyle significantly increases the risk of developing type 2 diabetes. (久坐的生活方式會顯著增加罹患第二型糖尿病的風險。)
+- light house
