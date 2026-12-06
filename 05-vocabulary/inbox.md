@@ -1379,3 +1379,6 @@
 - hungover
   - 💡 adj. 宿醉的（指喝酒過量後隔天身體不適的狀態，常作敘述用法）
   - 📝 He felt too hungover to attend the morning meeting and decided to work from home. (他宿醉得太嚴重，無法參加早上的會議，決定在家工作。)
+- rust
+  - 💡 n. 生鏽、鏽；v. 生鏽 (常用於環保、科技或材料耗損相關的 IELTS 主題)
+  - 📝 Iron structures will rust quickly if exposed to moisture and air for too long. (鐵製結構若長期暴露在濕氣和空氣中會很快生鏽。)
