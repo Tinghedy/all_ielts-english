@@ -1372,3 +1372,7 @@
   - 💡 diabetes (n.) 指糖尿病，常用搭配詞有 type 2 diabetes（第二型糖尿病）。
   - 📝 A sedentary lifestyle significantly increases the risk of developing type 2 diabetes. (久坐的生活方式會顯著增加罹患第二型糖尿病的風險。)
 - light house
+- lighthouse
+  - ✏️ 原寫：light house｜「light house」應寫成單字 lighthouse。
+  - 💡 lighthouse (n.) 燈塔，通常建在海岸邊用來指引船隻方向。
+  - 📝 The historic lighthouse guides ships safely through the treacherous rocky coastline. (這座歷史悠久的燈塔引導船隻安全通過危險的岩石海岸線。)
