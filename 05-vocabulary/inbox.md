@@ -1363,3 +1363,8 @@
 - endearing
   - 💡 adj. 討人喜歡的、令人疼愛的（常作定語，如 endearing quality / trait）
   - 📝 Her endearing enthusiasm made her popular among her colleagues in the office. (她討人喜歡的熱情使她在辦公室的同事中很受欢迎。)
+
+## 2026-12-06
+- stiff and achy
+  - 💡 stiff and achy (adj. 片語) 僵硬且痠痛的，常用於描述運動過後、久坐或生病時身體肌肉的緊繃與不適感。
+  - 📝 After sitting at the desk for eight hours, my shoulders and neck felt stiff and achy. (在辦公桌前坐了八個小時後，我的肩膀和脖子感到僵硬且痠痛。)
