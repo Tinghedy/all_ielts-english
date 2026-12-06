@@ -1368,3 +1368,6 @@
 - stiff and achy
   - 💡 stiff and achy (adj. 片語) 僵硬且痠痛的，常用於描述運動過後、久坐或生病時身體肌肉的緊繃與不適感。
   - 📝 After sitting at the desk for eight hours, my shoulders and neck felt stiff and achy. (在辦公桌前坐了八個小時後，我的肩膀和脖子感到僵硬且痠痛。)
+- 糖尿病 英文
+  - 💡 diabetes (n.) 指糖尿病，常用搭配詞有 type 2 diabetes（第二型糖尿病）。
+  - 📝 A sedentary lifestyle significantly increases the risk of developing type 2 diabetes. (久坐的生活方式會顯著增加罹患第二型糖尿病的風險。)
