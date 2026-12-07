@@ -1438,3 +1438,4 @@
 - lack
   - 💡 n. / v. 缺乏、不足，通常作不可數名詞，動詞時常直接接受詞，常用搭配為 lack of + N。
   - 📝 Many developing countries suffer from a lack of educational resources. (許多開發中國家面臨教育資源缺乏的問題。)
+- what I particularly
