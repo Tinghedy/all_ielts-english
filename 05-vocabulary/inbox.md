@@ -1407,3 +1407,6 @@
   - 💡 n. 媒介，方法；adj. 中等的 (常用搭配: medium of communication 溝通媒介)
   - 📝 English serves as a global medium of communication in the modern workplace. (英語在現代職場中作為全球溝通的媒介。)
 - trap impurities
+- trap impurities
+  - 💡 v. 捕捉，收集（雜質、氣體等），常指過濾或阻擋不想要的物質
+  - 📝 The new air filtration system is designed to trap impurities effectively. (這套新空氣過濾系統旨在有效捕捉雜質。)
