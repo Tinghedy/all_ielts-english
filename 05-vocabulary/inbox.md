@@ -1449,3 +1449,4 @@
 - require sb to v
 - require sb to v
 - require sb to v
+- 曬衣服 英文
