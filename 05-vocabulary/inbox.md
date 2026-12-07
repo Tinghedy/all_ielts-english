@@ -1406,3 +1406,4 @@
 - medium
   - 💡 n. 媒介，方法；adj. 中等的 (常用搭配: medium of communication 溝通媒介)
   - 📝 English serves as a global medium of communication in the modern workplace. (英語在現代職場中作為全球溝通的媒介。)
+- trap impurities
