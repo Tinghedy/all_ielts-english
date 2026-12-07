@@ -1420,3 +1420,6 @@
 - decisions
   - 💡 n. 決定、決策；常用搭配詞有 make a decision（做決定）。
   - 📝 Making effective decisions is a crucial skill for modern leaders in the workplace. (做出有效的決策是現代職場領導者的一項關鍵技能。)
+- excessive
+  - 💡 adj. 過度的、過多的（修飾名詞，如 excessive consumption）
+  - 📝 Excessive screen time can have negative effects on children's development. (過多的螢幕時間會對兒童的發展產生負面影響。)
