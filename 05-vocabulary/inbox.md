@@ -1400,3 +1400,6 @@
 - treated untreated
   - 💡 adj. 經過處理的 / 未經處理的（常作對比形容詞，用於實驗組或廢水、疾病等情境）
   - 📝 The researchers compared the growth of plants treated with the new fertilizer to untreated ones. (研究人員將使用新肥料處理過的植物與未經處理的植物之生長情況進行了比較。)
+- be transferred through
+  - 💡 ph. 透過...傳遞或轉移（被動語態，常搭配 medium、air、water 等名詞）
+  - 📝 Information can be transferred through digital networks instantly in the modern workplace. (在現代職場中，資訊可以透過數位網路瞬間傳遞。)
