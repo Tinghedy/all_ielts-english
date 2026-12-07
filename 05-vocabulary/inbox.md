@@ -1417,3 +1417,6 @@
 - barrel
   - 💡 n. 桶（圓桶狀容器，常指木製或金屬製），也可作為計量單位（如石油一桶）。
   - 📝 The country produces millions of barrels of oil each day. (這個國家每天生產數百万桶石油。)
+- decisions
+  - 💡 n. 決定、決策；常用搭配詞有 make a decision（做決定）。
+  - 📝 Making effective decisions is a crucial skill for modern leaders in the workplace. (做出有效的決策是現代職場領導者的一項關鍵技能。)
