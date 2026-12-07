@@ -1386,3 +1386,8 @@
   - ✏️ 原寫：reshape job market｜「job market」為可數名詞，前面缺少定冠詞「the」。
   - 💡 v. 徹底改變，重塑。常用於科技或趨勢對產業、社會結構的影響。
   - 📝 Artificial intelligence is expected to reshape the job market in the near future. (人工智慧預計在不久的將來會重塑就業市場。)
+
+## 2026-12-07
+- offer a wide variety of
+  - 💡 offer a wide variety of 提供多種不同的（片語，常接複數名詞）
+  - 📝 Modern universities offer a wide variety of courses to meet students' diverse needs. (現代的大學提供多種不同的課程以滿足學生的多元需求。)
