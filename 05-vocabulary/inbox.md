@@ -1423,3 +1423,6 @@
 - excessive
   - 💡 adj. 過度的、過多的（修飾名詞，如 excessive consumption）
   - 📝 Excessive screen time can have negative effects on children's development. (過多的螢幕時間會對兒童的發展產生負面影響。)
+- extremely
+  - 💡 adv. 非常，極度（用來修飾形容詞或副詞，如 extremely difficult）
+  - 📝 The cost of living in major cities has become extremely high in recent years. (近年來大城市的 เอา生活成本變得極高。 / 近年來大城市的生活成本變得極高。)
