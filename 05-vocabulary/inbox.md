@@ -1397,3 +1397,6 @@
 - operation
   - 💡 n. 手術、運作、營業（常見搭配詞：carry out an operation 執行手術／進行運作）
   - 📝 The hospital successfully carried out a complex heart operation yesterday. (醫院昨天成功進行了一場複雜的心臟手術。)
+- treated untreated
+  - 💡 adj. 經過處理的 / 未經處理的（常作對比形容詞，用於實驗組或廢水、疾病等情境）
+  - 📝 The researchers compared the growth of plants treated with the new fertilizer to untreated ones. (研究人員將使用新肥料處理過的植物與未經處理的植物之生長情況進行了比較。)
