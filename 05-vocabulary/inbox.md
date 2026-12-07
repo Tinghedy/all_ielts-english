@@ -1403,3 +1403,6 @@
 - be transferred through
   - 💡 ph. 透過...傳遞或轉移（被動語態，常搭配 medium、air、water 等名詞）
   - 📝 Information can be transferred through digital networks instantly in the modern workplace. (在現代職場中，資訊可以透過數位網路瞬間傳遞。)
+- medium
+  - 💡 n. 媒介，方法；adj. 中等的 (常用搭配: medium of communication 溝通媒介)
+  - 📝 English serves as a global medium of communication in the modern workplace. (英語在現代職場中作為全球溝通的媒介。)
