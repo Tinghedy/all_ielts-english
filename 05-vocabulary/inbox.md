@@ -1439,3 +1439,6 @@
   - 💡 n. / v. 缺乏、不足，通常作不可數名詞，動詞時常直接接受詞，常用搭配為 lack of + N。
   - 📝 Many developing countries suffer from a lack of educational resources. (許多開發中國家面臨教育資源缺乏的問題。)
 - what I particularly
+- what I particularly
+  - 💡 particularly (adv.) 特別地、尤其，常用於副詞修飾動詞或形容詞，表強調。
+  - 📝 What I particularly like about this job is the flexible working hours. (我特別喜歡這份工作的地方是彈性的工作時間。)
