@@ -1410,3 +1410,7 @@
 - trap impurities
   - 💡 v. 捕捉，收集（雜質、氣體等），常指過濾或阻擋不想要的物質
   - 📝 The new air filtration system is designed to trap impurities effectively. (這套新空氣過濾系統旨在有效捕捉雜質。)
+- pass downward / upward
+  - ✏️ 原寫：pass downward/ upward
+  - 💡 (v. phr.) 向下/向上傳遞（常指權力、資訊、責任或知識的轉移）
+  - 📝 Senior management must pass down clear instructions to all department heads. (高階管理層必須將明確的指示向下傳達給所有部門主管。)
