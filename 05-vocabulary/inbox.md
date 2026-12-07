@@ -1414,3 +1414,6 @@
   - ✏️ 原寫：pass downward/ upward
   - 💡 (v. phr.) 向下/向上傳遞（常指權力、資訊、責任或知識的轉移）
   - 📝 Senior management must pass down clear instructions to all department heads. (高階管理層必須將明確的指示向下傳達給所有部門主管。)
+- barrel
+  - 💡 n. 桶（圓桶狀容器，常指木製或金屬製），也可作為計量單位（如石油一桶）。
+  - 📝 The country produces millions of barrels of oil each day. (這個國家每天生產數百万桶石油。)
