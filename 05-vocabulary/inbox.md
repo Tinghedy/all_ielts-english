@@ -1429,3 +1429,6 @@
 - exceedingly
   - 💡 adverb 非常、極度（用來修飾形容詞或副詞，程度比 very 更強）
   - 📝 Exceedingly high academic standards are maintained at this university. (這所大學維持著極高的學術標準。)
+- adequate
+  - 💡 adj. 足夠的、適當的（常與 to 搭配，指數量或品質符合要求）
+  - 📝 The current budget is not adequate to cover the cost of the new research project. (目前的預算不足以支付新研究專案的費用。)
