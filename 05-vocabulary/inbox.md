@@ -1391,3 +1391,6 @@
 - offer a wide variety of
   - 💡 offer a wide variety of 提供多種不同的（片語，常接複數名詞）
   - 📝 Modern universities offer a wide variety of courses to meet students' diverse needs. (現代的大學提供多種不同的課程以滿足學生的多元需求。)
+- conventional prestige
+  - 💡 n. 傳統聲望、固有威望，指源自傳統、社會規範或既定地位所帶來的尊榮感。
+  - 📝 Graduating from a traditional university still carries significant conventional prestige in this field. (在這個領域，從傳統大學畢業依然帶有顯著的傳統聲望。)
