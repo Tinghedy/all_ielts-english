@@ -1394,3 +1394,6 @@
 - conventional prestige
   - 💡 n. 傳統聲望、固有威望，指源自傳統、社會規範或既定地位所帶來的尊榮感。
   - 📝 Graduating from a traditional university still carries significant conventional prestige in this field. (在這個領域，從傳統大學畢業依然帶有顯著的傳統聲望。)
+- operation
+  - 💡 n. 手術、運作、營業（常見搭配詞：carry out an operation 執行手術／進行運作）
+  - 📝 The hospital successfully carried out a complex heart operation yesterday. (醫院昨天成功進行了一場複雜的心臟手術。)
