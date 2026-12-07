@@ -1447,3 +1447,4 @@
   - 📝 Many young professionals are naturally drawn to careers in the tech industry. (許多青年專業人士自然而被科技產業的職涯所吸引。)
 - require sb. toV
 - require sb to v
+- require sb to v
