@@ -1435,3 +1435,6 @@
 - blinking screen
   - 💡 n. 閃爍的螢幕（指電子設備螢幕因故障或訊號不良而不斷明滅）
   - 📝 Long exposure to a blinking screen can cause severe eye strain during remote work. (長時間暴露在閃爍的螢幕前會在遠距工作期間引起嚴重的眼睛疲勞。)
+- lack
+  - 💡 n. / v. 缺乏、不足，通常作不可數名詞，動詞時常直接接受詞，常用搭配為 lack of + N。
+  - 📝 Many developing countries suffer from a lack of educational resources. (許多開發中國家面臨教育資源缺乏的問題。)
