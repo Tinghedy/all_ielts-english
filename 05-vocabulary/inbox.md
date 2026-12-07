@@ -1426,3 +1426,6 @@
 - extremely
   - 💡 adv. 非常，極度（用來修飾形容詞或副詞，如 extremely difficult）
   - 📝 The cost of living in major cities has become extremely high in recent years. (近年來大城市的 เอา生活成本變得極高。 / 近年來大城市的生活成本變得極高。)
+- exceedingly
+  - 💡 adverb 非常、極度（用來修飾形容詞或副詞，程度比 very 更強）
+  - 📝 Exceedingly high academic standards are maintained at this university. (這所大學維持著極高的學術標準。)
