@@ -1481,3 +1481,6 @@
 - halt
   - 💡 v. 停止，暫停（指行程、活動或運作的停頓，較 formal，常作 come to a halt）
   - 📝 The construction project was forced to halt due to unexpected environmental concerns. (這項建設工程因未預期的環境考量而被迫暫停。)
+- excavate
+  - 💡 vt. 挖掘、開鑿（考古學或工程用語，常搭配 site 或 ruins 等受詞）
+  - 📝 Archaeologists will excavate the ancient site next month to uncover more historical artifacts. (考古學家將於下個月挖掘該古代遺址，以發掘更多歷史文物。)
