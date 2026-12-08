@@ -1600,3 +1600,6 @@
 - do the trick
   - 💡 ph. 奏效，達到預期效果（常用於口語或非正式書面）
   - 📝 Adding more visual aids to the presentation will definitely do the trick. (在簡報中增加更多視覺輔助工具絕對會奏效。)
+- a blessing in disguise
+  - 💡 名詞片語，因禍得福。常用於形容某事起初看似糟糕，最終卻帶來好結果。
+  - 📝 Missing my flight turned out to be a blessing in disguise because I avoided the traffic accident. (錯過班機結果反而是因禍得福，因為我避開了那場車禍。)
