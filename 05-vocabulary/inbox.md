@@ -1472,3 +1472,6 @@
 - upstairs
   - 💡 副詞/形容詞/名詞，意為「在樓上」或「往樓上」。可作副詞修飾動詞（go upstairs），或作形容詞修飾名詞（upstairs apartment）。
   - 📝 He went upstairs to grab his laptop before the online meeting started. (他上樓去拿筆記型電腦，然後線上會議就開始了。)
+- puzzled caption
+  - 💡 n. 令人費解的標題或說明文字（caption 可作動詞或名詞，常用於圖表或圖片下方）
+  - 📝 The puzzling caption beneath the graph left many researchers confused. (圖表下方令人費解的標題讓許多研究人員感到困惑。)
