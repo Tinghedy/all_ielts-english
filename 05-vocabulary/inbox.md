@@ -1581,3 +1581,6 @@
 - break down
   - 💡 phr. v. 故障、崩潰、分解（常用於描述機械故障或情緒失控）
   - 📝 The factory's production system began to break down frequently due to aging technology.（由於科技老舊，工廠的生產系統開始頻繁故障。）
+- plumber
+  - 💡 n. 水管工，負責安裝與維修水管系統的人員。
+  - 📝 We had to call a plumber to fix the leaking pipe in the kitchen. (我們不得不叫水管工來修理廚房裡漏水的管子。)
