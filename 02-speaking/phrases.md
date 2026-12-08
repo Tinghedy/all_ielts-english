@@ -12,3 +12,4 @@
 | 表達偏好／原因 | What I love most about ... is ... | 我最喜歡……的地方是……（自然強調偏好與原因） |
 | 自我性格／習慣 | I'd describe myself as someone who ... | 我會形容自己是個……的人（自我介紹個性的開場） |
 | 自我性格／習慣 | I tend to ... , especially when ... | 我通常傾向……，尤其是……的時候（描述習慣傾向） |
+| 自我性格／習慣 | More often than not, I ... | 大多數時候我都會……（比 usually 更自然的頻率說法） |
