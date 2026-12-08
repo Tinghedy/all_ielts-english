@@ -22,3 +22,4 @@
 | 自我性格／習慣 | As a rule, I try not to ... | 原則上我盡量不……（說明自己的生活原則） |
 | 節慶 | I participate in one family gathering | 我參加家族聚會 |
 | 節慶 | My graduation ceremony was a truely memorable occasion. | 難忘的場合／盛事 |
+| 節慶 | a once-in-a-lifetime | 千載難逢的 |
