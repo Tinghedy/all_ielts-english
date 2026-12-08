@@ -1475,3 +1475,6 @@
 - puzzled caption
   - 💡 n. 令人費解的標題或說明文字（caption 可作動詞或名詞，常用於圖表或圖片下方）
   - 📝 The puzzling caption beneath the graph left many researchers confused. (圖表下方令人費解的標題讓許多研究人員感到困惑。)
+- urge
+  - 💡 n. / v. 強烈的慾望、衝動；力勸、敦促（v. + sb to do sth）
+  - 📝 Governments must urge citizens to reduce carbon emissions to combat climate change. (政府必須敦促公民減少碳排放來對抗氣候變遷。)
