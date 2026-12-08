@@ -1518,3 +1518,6 @@
 - venue
   - 💡 n. 會場、場地，常用於舉辦活動、會議或音樂會等（搭配词：hold/book a venue）。
   - 📝 The university provided a modern venue for the international conference. (這所大學為國際會議提供了一個現代化的場地。)
+- crowded
+  - 💡 adj. 擁擠的，塞滿人的。常用於形容城市、街道或空間，如 crowded cities / streets。
+  - 📝 Living in crowded cities can cause significant stress for modern workers. (住在擁擠的城市裡會給現代工作者帶來巨大的壓力。)
