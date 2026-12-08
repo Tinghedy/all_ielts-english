@@ -31,3 +31,4 @@
 | 節慶 | Fireworks lit up the whole sky. | 煙火點亮夜空 |
 | 節慶 | sense of belonging | 歸屬感 |
 | 節慶 | Watching fireworks together created the shared experience | 看煙火打造共同回憶 |
+| 購物 | impulse buying | 過度消費 |
