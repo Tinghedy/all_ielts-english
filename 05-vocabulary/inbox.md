@@ -1641,3 +1641,6 @@
 - The batteries are dead
   - 💡 adj. 電池沒電的、耗盡的（常用於形容電池、電器或手機等電力耗盡）
   - 📝 My laptop battery went dead in the middle of an important presentation. (我筆記型電腦的電池在重要簡報進行到一半時沒電了。)
+- stop responding
+  - 💡 stop responding (片語 v.) 停止回應、沒有反應，常用於描述設備當機或某人不予理會。
+  - 📝 The computer suddenly started to stop responding during the online exam. (電腦在線上考試期間突然開始沒有回應。)
