@@ -1469,3 +1469,6 @@
   - 💡 adv. 拼命地、極度地；常修飾形容詞或動詞，如 desperately need / want。
   - 📝 Many developing countries desperately need financial support to improve their educational infrastructure. (許多開發中國家極需財務支援來改善其教育基礎設施。)
 - upspace
+- upstairs
+  - 💡 副詞/形容詞/名詞，意為「在樓上」或「往樓上」。可作副詞修飾動詞（go upstairs），或作形容詞修飾名詞（upstairs apartment）。
+  - 📝 He went upstairs to grab his laptop before the online meeting started. (他上樓去拿筆記型電腦，然後線上會議就開始了。)
