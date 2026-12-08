@@ -20,3 +20,4 @@
 | 自我性格／習慣 | People who know me well would probably say I'm ... | 熟悉我的人大概會說我很……（借他人角度描述個性） |
 | 自我性格／習慣 | I'm a bit of a ... , so I usually ... | 我算是有點……的人，所以通常會……（如 a bit of a perfectionist / night owl） |
 | 自我性格／習慣 | As a rule, I try not to ... | 原則上我盡量不……（說明自己的生活原則） |
+| 節慶 | I participate in one family gathering | 我參加家族聚會 |
