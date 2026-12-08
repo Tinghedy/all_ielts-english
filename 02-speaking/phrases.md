@@ -10,3 +10,4 @@
 | 對比過去與現在 | Back then, I used to ..., whereas nowadays I'm more into ... | 以前我常……，但現在我比較偏向……（自然做出時間對比） |
 | 給出正反評價 | On the one hand, ...; however, from another angle, ... | 一方面……；不過從另一個角度來看……（平衡正反觀點） |
 | 表達偏好／原因 | What I love most about ... is ... | 我最喜歡……的地方是……（自然強調偏好與原因） |
+| 自我性格／習慣 | I'd describe myself as someone who ... | 我會形容自己是個……的人（自我介紹個性的開場） |
