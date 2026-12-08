@@ -1563,3 +1563,6 @@
 - faulty
   - 💡 adj. 有缺陷的、有毛病的，常指機器、系統或推理（faulty equipment / reasoning）
   - 📝 The experiment failed due to faulty data collection methods. (由於資料收集方法有瑕疵，實驗失敗了。)
+- defective
+  - 💡 defective (adj.) 有缺陷的、有毛病的，常搭配 products 或 equipment。
+  - 📝 The company had to recall all defective smartphones due to safety concerns. (這家公司因安全考量，被迫召回所有有缺陷的智慧型手機。)
