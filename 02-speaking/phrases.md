@@ -25,3 +25,4 @@
 | 節慶 | a once-in-a-lifetime | 千載難逢的 |
 | 節慶 | public holiday event | 國定假日活動 |
 | 節慶 | festive atmosphere | 節慶氛圍 |
+| 節慶 | lively atmosphere | 熱鬧活潑的氣氛 |
