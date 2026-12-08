@@ -1536,3 +1536,6 @@
 - tactile
   - 💡 adj. 觸覺的，有觸覺的（常搭配 sensation, feedback 等字）
   - 📝 Virtual reality technology provides tactile feedback to enhance user immersion. (虛擬實境技術提供觸覺回饋以增強使用者的沉浸感。)
+- nostalgic
+  - 💡 adj. 懷舊的，念舊的。常用搭配詞為 feel nostalgic about / for...
+  - 📝 Looking at old photographs always makes me feel nostalgic about my childhood. (看著舊照片總讓我覺得對童年感到懷念。)
