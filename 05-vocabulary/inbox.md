@@ -1634,3 +1634,7 @@
   - ✏️ 原寫：be responsible to｜表示「對……負責任」時，應使用介系詞 for 而非 to。
   - 💡 phr. 對……負責任（形容詞片語，後接名詞或 V-ing，常搭配 sth/doing sth）
   - 📝 Governments must be responsible for reducing carbon emissions to combat climate change. (政府必須負起減少碳排放的責任以對抗氣候變遷。)
+- remote work
+  - ✏️ 原寫：remote control｜在雅思語境中，形容遠端工作應使用 remote work，remote control 通常指電視遙控器。
+  - 💡 remote work (n.) 遠距辦公、在家工作；常用搭配詞：do remote work, transition to remote work。
+  - 📝 Many companies have adopted remote work policies to increase employee flexibility. (許多公司已採用遠距辦公政策以提高員工的彈性。)
