@@ -1575,3 +1575,6 @@
 - malfunction
   - 💡 n. / v. 故障、機能失常（常指機械或系統出問題）
   - 📝 The traffic control system suffered a major malfunction during rush hour. (交通控制系統在尖峰時刻發生了嚴重故障。)
+- beyond repair
+  - 💡 ph. 毀壞到無法修復的程度（常作表語或後置定語）
+  - 📝 The old bridge has deteriorated beyond repair and must be replaced immediately. (那座舊橋已經嚴重毀損無法修復，必須立即拆除重建。)
