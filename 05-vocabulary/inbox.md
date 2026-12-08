@@ -1503,3 +1503,6 @@
 - scramble
   - 💡 v. 爭奪、倉促行動；n. 混亂、爭奪戰（常搭配 scramble for）
   - 📝 There was a fierce scramble for university places among the top students. (頂尖學生之間為了大學名額展開了激烈的爭奪。)
+- disregard
+  - 💡 vt. 忽視、不理會（同義字為 ignore，常搭配 rules、advice 等受詞）
+  - 📝 Candidates who disregard the instructions will be disqualified from the exam. (忽視指示的考生將被取消考試資格。)
