@@ -1548,3 +1548,6 @@
 - desk lamp
   - 💡 n. 檯燈，指放在書桌或辦公桌上供閱讀或工作照明的燈具。
   - 📝 Students often use a desk lamp to study late into the night for their exams. (學生們經常使用檯燈熬夜準備考試。)
+- lighting
+  - 💡 n. 照明，指房間、建築物或特定區域的光線設置與配置。
+  - 📝 The modern office features energy-efficient lighting to reduce electricity consumption. (這間現代辦公室採用節能照明以減少電力消耗。)
