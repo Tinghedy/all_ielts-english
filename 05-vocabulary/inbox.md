@@ -1455,3 +1455,4 @@
 - 曬衣服 英文
 - 曬衣服 英文
 - require sb. to v
+- account for
