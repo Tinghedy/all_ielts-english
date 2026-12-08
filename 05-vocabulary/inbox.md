@@ -1569,3 +1569,6 @@
 - irreparable
   - 💡 adj. 不可彌補的、無法挽回的（通常搭配 damage, harm, loss 等抽象名詞）
   - 📝 Climate change may cause irreparable damage to our natural ecosystems. (氣候變遷可能會對我們的自然生態系統造成無法挽回的損害。)
+- technician
+  - 💡 n. 技術員、技師，指具備某種專業技術或操作技能的人員（常搭配 IT technician / laboratory technician）。
+  - 📝 The IT technician resolved the network issue before the presentation started. (IT技術員在簡報開始前解決了網路問題。)
