@@ -1515,3 +1515,6 @@
 - once-in-a-lifetime
   - 💡 adj. 千載難逢的、一生僅有一次的（通常置於名詞前作定語，如 once-in-a-lifetime opportunity）
   - 📝 Studying abroad in Europe was a once-in-a-lifetime experience that changed my perspective on education. (在歐洲留學是一次千載難逢的經驗，改變了我對教育的看法。)
+- venue
+  - 💡 n. 會場、場地，常用於舉辦活動、會議或音樂會等（搭配词：hold/book a venue）。
+  - 📝 The university provided a modern venue for the international conference. (這所大學為國際會議提供了一個現代化的場地。)
