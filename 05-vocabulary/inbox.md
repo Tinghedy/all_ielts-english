@@ -1545,3 +1545,6 @@
 - grounded
   - 💡 adj. 務實的、腳踏實地的（指人理智且不輕浮，常與 stay 或 remain 搭配）
   - 📝 Despite her sudden fame, she remains remarkably grounded and focused on her research. (儘管突然成名，她依然非常務實且專注於研究。)
+- desk lamp
+  - 💡 n. 檯燈，指放在書桌或辦公桌上供閱讀或工作照明的燈具。
+  - 📝 Students often use a desk lamp to study late into the night for their exams. (學生們經常使用檯燈熬夜準備考試。)
