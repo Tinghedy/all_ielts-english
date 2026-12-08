@@ -1,0 +1,12 @@
+# 口語常用句型庫
+
+> 依溝通目的整理的雅思口說高頻句型骨架
+
+| 情境／功能標籤 | 英文句型 | 中文語意 |
+|---|---|---|
+| 自我性格／習慣 | I'm the kind of person who... | 我是那種……的人（自然引出個人習慣或個性） |
+| 表達偏好／原因 | What draws me to ... is that ... | 吸引我……的原因是……（比 because 更有層次地說明偏好） |
+| 爭取思考時間 | That's an interesting question — let me think for a second. | 這是個好問題——讓我想一秒（自然緩衝，避免冷場） |
+| 對比過去與現在 | Back then, I used to ..., whereas nowadays I'm more into ... | 以前我常……，但現在我比較偏向……（自然做出時間對比） |
+| 給出正反評價 | On the one hand, ...; however, from another angle, ... | 一方面……；不過從另一個角度來看……（平衡正反觀點） |
+| 表達偏好／原因 | What I love most about ... is ... | 我最喜歡……的地方是……（自然強調偏好與原因） |
