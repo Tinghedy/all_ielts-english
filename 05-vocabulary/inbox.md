@@ -1618,3 +1618,6 @@
 - TV remote
   - 💡 n. 電視遙控器（亦可說 remote control，常與 operate/use remote 搭配）
   - 📝 He grabbed the TV remote to switch the channel to the evening news broadcast. (他拿起電視遙控器把頻道切換到晚間新聞廣播。)
+- trivial thing
+  - 💡 trivial (adj.) 瑣碎的、微不足道的，常搭配 matters 或 details 使用。
+  - 📝 We should focus on the main objective rather than arguing about trivial matters. (我們應該聚焦於主要目標，而不是爭論瑣事。)
