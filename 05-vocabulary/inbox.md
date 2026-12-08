@@ -1650,3 +1650,6 @@
 - felt relieved
   - 💡 relieved (adj.) 感到寬慰的、放心的。常用於表達壓力解除後的輕鬆心情，常接介系詞 at 或 to V。
   - 📝 Candidates felt relieved after submitting their IELTS essays before the deadline. (考生在截止日期前交出雅思作文後，感到如釋重負。)
+- grounded
+  - 💡 adj. 腳踏實地的、理性成熟的（常形容人處事穩重、不浮誇）
+  - 📝 A good leader should remain grounded even when facing immense pressure. (一個好的領導者即使面對巨大的壓力，也應該保持腳踏實地。)
