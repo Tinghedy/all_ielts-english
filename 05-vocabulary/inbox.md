@@ -1524,3 +1524,6 @@
 - lively
   - 💡 adj. 精力充沛的、熱鬧的，常用於形容氣氛、討論或人物（如 a lively discussion 熱烈的討論）。
   - 📝 The seminar concluded with a lively debate on renewable energy sources. (研討會在關於再生能源來源的熱烈辯論中結束。)
+- filled with laughter and chatting
+  - 💡 fill with (phr. v.) 充滿……；使滿是……（常搭配 emotion, laughter 等抽象或具體名詞）
+  - 📝 The classroom was filled with laughter and chatting during the break. (下課期間教室裡充滿了笑聲與聊天聲。)
