@@ -1587,3 +1587,6 @@
 - carry out repairs
   - 💡 動詞片語，進行修理、修繕（repair 常用複數形 repairs）。
   - 📝 The university will carry out major repairs on the library roof during the summer break. (這所大學將在暑假期間對圖書館屋頂進行大修。)
+- fix a leak
+  - 💡 fix a leak (片語) 修理漏水、補漏洞 (v.)，常用於環境保育或居家維修相關情境。
+  - 📝 It is crucial for local governments to fix a leak in the aging water pipe system promptly. (地方政府至關重要的事情是迅速修復老化水管系統中的漏水問題。)
