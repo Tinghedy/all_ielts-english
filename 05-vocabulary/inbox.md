@@ -1509,3 +1509,6 @@
 - tap
   - 💡 動詞/名詞，意指「輕拍」、「開發利用 (tap into)」或「水龍頭」。
   - 📝 Governments must tap into renewable energy sources to combat climate change. (政府必須開發利用再生能源來對抗氣候變遷。)
+- spectator
+  - 💡 n. (體育活動或表演的) 觀眾，指在現場觀看比賽或表演的人（常搭配 watch, crowd）
+  - 📝 Thousands of spectators filled the stadium to watch the opening ceremony. (成千上萬的觀眾擠滿了體育場觀看開幕典禮。)
