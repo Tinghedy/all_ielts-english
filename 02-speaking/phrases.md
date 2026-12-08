@@ -17,3 +17,4 @@
 | 自我性格／習慣 | It's become a habit of mine to ... | ……已經變成我的習慣了（強調長期養成） |
 | 自我性格／習慣 | I make a point of ...ing every ... | 我每……都會刻意／堅持去……（表示有意識的習慣） |
 | 自我性格／習慣 | I can't help but ... whenever ... | 每次……我都忍不住……（描述改不掉的小習慣） |
+| 自我性格／習慣 | People who know me well would probably say I'm ... | 熟悉我的人大概會說我很……（借他人角度描述個性） |
