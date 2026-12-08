@@ -1456,3 +1456,6 @@
 - 曬衣服 英文
 - require sb. to v
 - account for
+- require sb. to v
+  - 💡 require sb. to do sth. (v.) 意指「要求某人做某事」，常用於被動語態 (be required to do sth.)，屬雅思高頻學術用字。
+  - 📝 The university requires all students to submit their research proposals by Friday. (這所大學要求所有學生在星期五前提交研究計畫書。)
