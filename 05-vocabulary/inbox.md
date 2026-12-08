@@ -1521,3 +1521,6 @@
 - crowded
   - 💡 adj. 擁擠的，塞滿人的。常用於形容城市、街道或空間，如 crowded cities / streets。
   - 📝 Living in crowded cities can cause significant stress for modern workers. (住在擁擠的城市裡會給現代工作者帶來巨大的壓力。)
+- lively
+  - 💡 adj. 精力充沛的、熱鬧的，常用於形容氣氛、討論或人物（如 a lively discussion 熱烈的討論）。
+  - 📝 The seminar concluded with a lively debate on renewable energy sources. (研討會在關於再生能源來源的熱烈辯論中結束。)
