@@ -34,3 +34,4 @@
 | 購物 | impulse buying | 過度消費 |
 | 購物 | mindful consumption | 有意識的消費 |
 | 購物 | restrained spending | 有限度的購買 |
+| 表達偏好／原因 | I think it would be | 我想這會是 |
