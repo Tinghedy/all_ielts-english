@@ -1594,3 +1594,6 @@
   - ✏️ 原寫：replace a faculty component｜「faculty」通常指教職員全體，若指單一個別教職員，應用 member 而非 component。
   - 💡 faculty member (n.) 教職員（常搭配 hire, replace, appoint 等動詞）
   - 📝 The university is currently looking to replace a faculty member who recently retired. (這所大學目前正在尋找人選來接替一位最近退休的教職員。)
+- go from bad to worse
+  - 💡 phr. 情況惡化、每況愈下（常用於描述事態發展越來越糟）
+  - 📝 Due to the economic downturn, the company's financial situation went from bad to worse. (由於經濟蕭條，該公司的財務狀況每況愈下。)
