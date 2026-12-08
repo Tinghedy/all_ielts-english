@@ -1560,3 +1560,6 @@
 - complicated problems
   - 💡 complicated (adj.) 複雜的、難懂的。常用於形容問題、情況或系統，常搭配 issue、situation 或 problem。
   - 📝 Governments must work together to address complicated problems like climate change. (政府必須合作以解決氣候變遷等複雜的問題。)
+- faulty
+  - 💡 adj. 有缺陷的、有毛病的，常指機器、系統或推理（faulty equipment / reasoning）
+  - 📝 The experiment failed due to faulty data collection methods. (由於資料收集方法有瑕疵，實驗失敗了。)
