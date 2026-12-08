@@ -1527,3 +1527,6 @@
 - filled with laughter and chatting
   - 💡 fill with (phr. v.) 充滿……；使滿是……（常搭配 emotion, laughter 等抽象或具體名詞）
   - 📝 The classroom was filled with laughter and chatting during the break. (下課期間教室裡充滿了笑聲與聊天聲。)
+- sense of belonging
+  - 💡 n. 歸屬感（常搭配 have a sense of belonging 或 develop a sense of belonging）
+  - 📝 Participating in group activities helps international students develop a sense of belonging. (參與群體活動有助於國際學生培養歸屬感。)
