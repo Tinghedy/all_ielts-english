@@ -1638,3 +1638,6 @@
   - ✏️ 原寫：remote control｜在雅思語境中，形容遠端工作應使用 remote work，remote control 通常指電視遙控器。
   - 💡 remote work (n.) 遠距辦公、在家工作；常用搭配詞：do remote work, transition to remote work。
   - 📝 Many companies have adopted remote work policies to increase employee flexibility. (許多公司已採用遠距辦公政策以提高員工的彈性。)
+- The batteries are dead
+  - 💡 adj. 電池沒電的、耗盡的（常用於形容電池、電器或手機等電力耗盡）
+  - 📝 My laptop battery went dead in the middle of an important presentation. (我筆記型電腦的電池在重要簡報進行到一半時沒電了。)
