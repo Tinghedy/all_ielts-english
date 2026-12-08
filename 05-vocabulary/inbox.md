@@ -1465,3 +1465,6 @@
 - underway
   - 💡 adj. 進行中的，正在發生的（通常作敘述形容詞，不置於名詞前，常與 get 或 be 動詞並用）
   - 📝 Construction of the new high-speed rail line is currently underway. (這條新高鐵路線的建設目前正在進行中。)
+- desperately
+  - 💡 adv. 拼命地、極度地；常修飾形容詞或動詞，如 desperately need / want。
+  - 📝 Many developing countries desperately need financial support to improve their educational infrastructure. (許多開發中國家極需財務支援來改善其教育基礎設施。)
