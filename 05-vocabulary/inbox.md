@@ -1572,3 +1572,6 @@
 - technician
   - 💡 n. 技術員、技師，指具備某種專業技術或操作技能的人員（常搭配 IT technician / laboratory technician）。
   - 📝 The IT technician resolved the network issue before the presentation started. (IT技術員在簡報開始前解決了網路問題。)
+- malfunction
+  - 💡 n. / v. 故障、機能失常（常指機械或系統出問題）
+  - 📝 The traffic control system suffered a major malfunction during rush hour. (交通控制系統在尖峰時刻發生了嚴重故障。)
