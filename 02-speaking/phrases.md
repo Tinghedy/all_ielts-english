@@ -27,3 +27,4 @@
 | 節慶 | festive atmosphere | 節慶氛圍 |
 | 節慶 | lively atmosphere | 熱鬧活潑的氣氛 |
 | 節慶 | crowded venue | 擁擠場地 |
+| 節慶 | The fireworks display | 煙火表演 |
