@@ -1497,3 +1497,6 @@
 - dump
   - 💡 v. 傾倒、丟棄（垃圾等），常用於環境或科技主題（如資料傾倒）
   - 📝 Industries are strictly prohibited from dumping toxic waste into the ocean. (工業被嚴格禁止將有毒廢棄物傾倒至海洋中。)
+- sediment
+  - 💡 名詞，沉積物、沉澱物。常與 accumulation 或 deposition 搭配使用。
+  - 📝 The accumulation of sediment in the river can cause severe flooding during the rainy season. (河川中沉積物的堆積可能會在雨季引發嚴重的洪災。)
