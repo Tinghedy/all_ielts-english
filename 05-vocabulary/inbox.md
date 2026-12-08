@@ -1530,3 +1530,6 @@
 - sense of belonging
   - 💡 n. 歸屬感（常搭配 have a sense of belonging 或 develop a sense of belonging）
   - 📝 Participating in group activities helps international students develop a sense of belonging. (參與群體活動有助於國際學生培養歸屬感。)
+- Exquisite
+  - 💡 adj. 精緻的、講究的，常形容工藝、設計或感受細緻優美（常用搭配詞：exquisite craftsmanship）。
+  - 📝 The museum exhibits exquisite sculptures from the Renaissance period. (這間美術館展出文藝復興時期的精緻雕塑。)
