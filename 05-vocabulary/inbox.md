@@ -1539,3 +1539,6 @@
 - nostalgic
   - 💡 adj. 懷舊的，念舊的。常用搭配詞為 feel nostalgic about / for...
   - 📝 Looking at old photographs always makes me feel nostalgic about my childhood. (看著舊照片總讓我覺得對童年感到懷念。)
+- upright
+  - 💡 adj. 直立的，正直的；adv. 筆直地。常用於描述姿勢或建築結構。
+  - 📝 Students need to maintain an upright posture while studying for long hours. (學生在長時間讀書時需要保持直立的姿勢。)
