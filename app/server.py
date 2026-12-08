@@ -42,12 +42,16 @@ def resolve(rel, want_md=True):
     return p
 
 
-def gemini(body):
+def gemini(data):
     load_env()
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         return 400, {"error": {"message": "未設定 GEMINI_API_KEY（.env）"}}
-    model = os.environ.get("GEMINI_MODEL", DEFAULT_MODEL)
+    # 頁面會傳 {model, body} 以便換備援模型；舊格式直接傳 body
+    body = data.get("body", data)
+    model = data.get("model") if "body" in data else None
+    if not model or not re.fullmatch(r"[\w.-]+", model):
+        model = os.environ.get("GEMINI_MODEL", DEFAULT_MODEL)
     req = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
         data=json.dumps(body).encode(),
@@ -58,6 +62,8 @@ def gemini(body):
             return 200, json.load(r)
     except urllib.error.HTTPError as e:
         return e.code, json.loads(e.read() or b"{}")
+    except (TimeoutError, OSError) as e:  # 逾時 / 連線失敗 → 504，讓頁面換下一個模型
+        return 504, {"error": {"message": f"{model} 連線失敗：{e}"}}
 
 
 class Handler(BaseHTTPRequestHandler):
