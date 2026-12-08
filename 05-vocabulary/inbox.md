@@ -1647,3 +1647,6 @@
 - pay for the damage
   - 💡 pay for (v. phr.) 賠償、付錢，常搭配 damage（損失）使用。
   - 📝 The company was forced to pay for the environmental damage caused by the factory. (這家工廠被迫賠償其造成的環境損害。)
+- felt relieved
+  - 💡 relieved (adj.) 感到寬慰的、放心的。常用於表達壓力解除後的輕鬆心情，常接介系詞 at 或 to V。
+  - 📝 Candidates felt relieved after submitting their IELTS essays before the deadline. (考生在截止日期前交出雅思作文後，感到如釋重負。)
