@@ -1609,3 +1609,6 @@
 - durable
   - 💡 adj. 耐用的，持久的（常搭配 materials, goods, equipment 等）
   - 📝 Governments should invest in durable infrastructure to support sustainable city development. (政府應該投資耐用的基礎設施，以支持永續城市發展。)
+- shelf
+  - 💡 n. 層架，架子（複數形為 shelves，常與 on 搭配使用，例如 on the shelf）
+  - 📝 Libraries usually arrange books on the shelf by genre. (圖書館通常按類別將書本排列在架子上。)
