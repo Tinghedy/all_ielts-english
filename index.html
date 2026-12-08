@@ -209,6 +209,9 @@
       <div class="full"><label>Gemini API key（校正用，可留空）</label><input name="gemini" type="password" autocomplete="off">
         <div class="hint"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> 申請。</div></div>
       <div><label>Gemini 模型</label><input name="model" placeholder="gemini-flash-lite-latest"></div>
+      <div class="full"><label>Groq API key（Gemini 失敗時備援，可留空）</label><input name="groq" type="password" autocomplete="off">
+        <div class="hint"><a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq Console</a> 免費申請，不用信用卡。</div></div>
+      <div><label>Groq 模型</label><input name="groqModel" placeholder="llama-3.3-70b-versatile"></div>
       <div><label>分支</label><input name="branch" placeholder="main"></div>
     </div>
     <div class="hint">這些只存在這台裝置的瀏覽器，不會上傳到 repo。換手機要再填一次。</div>
@@ -346,6 +349,60 @@ async function askGemini(text) {
     if (![404, 429, 500, 503, 504].includes(r.status)) throw lastErr;  // key 錯等問題，換模型也沒用
   }
   throw lastErr;
+}
+
+// ================= Groq（Gemini 全部失敗時的備援） =================
+
+const GROQ_FALLBACKS = ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "qwen/qwen3-32b"];
+
+async function askGroq(text) {
+  if (!CONFIG.groq) return null;
+  const first = CONFIG.groqModel || (MODE === "local" ? null : GROQ_FALLBACKS[0]);
+  const models = [...new Set([first, ...GROQ_FALLBACKS])];
+  const prompt = GEMINI_PROMPT.replace("請回傳 JSON：", "請只回傳一個 JSON 物件，欄位如下：") + text;
+  let lastErr;
+  for (const model of models) {
+    const body = { model, messages: [{ role: "user", content: prompt }], response_format: { type: "json_object" }, temperature: 0.3 };
+    let r, j;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      r = MODE === "local"
+        ? await fetch("/api/groq", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: ctrl.signal })
+        : await fetch("https://api.groq.com/openai/v1/chat/completions", {
+            method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + CONFIG.groq }, body: JSON.stringify(body), signal: ctrl.signal,
+          });
+      j = await r.json();
+    } catch (e) {
+      lastErr = new Error(`Groq ${model || "預設模型"} ${e.name === "AbortError" ? "逾時" : e.message}`);
+      continue;
+    } finally { clearTimeout(timer); }
+    if (r.ok) {
+      const out = JSON.parse(j.choices[0].message.content);
+      out.changed = out.changed === true || out.changed === "true";
+      for (const k of ["corrected", "explanation", "gloss", "example"]) out[k] = String(out[k] ?? "");
+      if (!out.corrected) out.corrected = text;
+      return out;
+    }
+    lastErr = new Error(`Groq ${r.status}（${model || "預設模型"}）：${j.error?.message || ""}`);
+    if ([401, 403].includes(r.status)) throw lastErr;  // key 錯
+  }
+  throw lastErr;
+}
+
+// 先 Gemini，失敗或沒設定再 Groq；回傳 { ai, by }
+async function askAI(text) {
+  let geminiErr;
+  try {
+    const ai = await askGemini(text);
+    if (ai) return { ai, by: "Gemini" };
+  } catch (e) { geminiErr = e; }
+  try {
+    const ai = await askGroq(text);
+    if (ai) return { ai, by: "Groq" };
+  } catch (e) { throw new Error((geminiErr ? geminiErr.message + "；" : "") + e.message); }
+  if (geminiErr) throw geminiErr;
+  return { ai: null };
 }
 
 // ================= Markdown 處理（格式與 CLAUDE.md 規則一致） =================
@@ -495,8 +552,8 @@ async function progressRows() {
 
 async function addNote(raw) {
   const text = raw.split(/\s+/).filter(Boolean).join(" ");
-  let ai = null, aiError = "";
-  try { ai = await askGemini(text); } catch (e) { aiError = e.message; }  // Gemini 失敗也照樣存原文
+  let ai = null, by = "", aiError = "";
+  try { ({ ai, by } = await askAI(text)); } catch (e) { aiError = e.message; }  // AI 失敗也照樣存原文
 
   let entry = [`- ${text}`];
   if (ai) {
@@ -515,7 +572,7 @@ async function addNote(raw) {
   if (!lines.includes(`## ${day}`)) lines.push(...(lines[lines.length - 1].trim() ? ["", `## ${day}`] : [`## ${day}`]));
   lines.push(...entry);
   await store.write(INBOX, save(lines), `隨手記：${text.slice(0, 50)}`);
-  return { ai: !!ai, aiError };
+  return { ai: !!ai, by, aiError };
 }
 
 async function notes() {
@@ -602,13 +659,13 @@ $("#quickIn").onkeydown = async e => {
   if (e.key !== "Enter" || e.isComposing) return;
   const text = e.target.value.trim();
   if (!text) return;
-  flash($("#quickMsg"), CONFIG.gemini ? "Gemini 校正中，存檔中…" : "存檔中…");
+  flash($("#quickMsg"), CONFIG.gemini || CONFIG.groq ? "AI 校正中，存檔中…" : "存檔中…");
   await busy(e.target, async () => {
     try {
       const r = await addNote(text);
       e.target.value = "";
-      if (r.aiError) flash($("#quickMsg"), "✓ 已存原文（Gemini 失敗：" + r.aiError + "）", true);
-      else flash($("#quickMsg"), r.ai ? "✓ 已存，Gemini 已校正" : "✓ 已存（未設定 Gemini key）");
+      if (r.aiError) flash($("#quickMsg"), "✓ 已存原文（AI 校正失敗：" + r.aiError + "）", true);
+      else flash($("#quickMsg"), r.ai ? `✓ 已存，${r.by} 已校正` : "✓ 已存（未設定 AI key）");
       loadNotes();
     } catch (err) { flash($("#quickMsg"), "沒存到：" + err.message, true); }
   });
@@ -774,7 +831,7 @@ function pagesConfig() {
   const repo = location.pathname.split("/")[1] || `${owner}.github.io`;
   let saved = {};
   try { saved = JSON.parse(recall("ghConfig") || "{}"); } catch {}
-  return { owner, repo, branch: "main", model: "", token: "", gemini: "", ...saved };
+  return { owner, repo, branch: "main", model: "", token: "", gemini: "", groq: "", groqModel: "", ...saved };
 }
 $("#settingsForm").onsubmit = e => {
   e.preventDefault();
@@ -799,7 +856,7 @@ async function start() {
     $("#settingsTab").hidden = false;
     $("#modeTag").textContent = `GitHub · ${CONFIG.owner}/${CONFIG.repo}`;
     const form = $("#settingsForm").elements;
-    ["owner", "repo", "branch", "model", "token", "gemini"].forEach(k => form[k].value = CONFIG[k] || "");
+    ["owner", "repo", "branch", "model", "token", "gemini", "groq", "groqModel"].forEach(k => form[k].value = CONFIG[k] || "");
     if (!CONFIG.token) {
       showTab("settings");
       return flash($("#settingsMsg"), "第一次使用：請填 GitHub token 才能存檔");

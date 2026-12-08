@@ -66,6 +66,28 @@ def gemini(data):
         return 504, {"error": {"message": f"{model} 連線失敗：{e}"}}
 
 
+def groq(body):
+    """Gemini 失敗時的備援：轉送到 Groq（OpenAI 相容格式）。"""
+    load_env()
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        return 400, {"error": {"message": "未設定 GROQ_API_KEY（.env）"}}
+    if not body.get("model"):
+        body["model"] = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+    req = urllib.request.Request(
+        "https://api.groq.com/openai/v1/chat/completions",
+        data=json.dumps(body).encode(),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": "ielts-notes"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return 200, json.load(r)
+    except urllib.error.HTTPError as e:
+        return e.code, json.loads(e.read() or b"{}")
+    except (TimeoutError, OSError) as e:
+        return 504, {"error": {"message": f"Groq 連線失敗：{e}"}}
+
+
 class Handler(BaseHTTPRequestHandler):
     def send(self, code, data, ctype="application/json; charset=utf-8"):
         body = data if isinstance(data, bytes) else json.dumps(data, ensure_ascii=False).encode()
@@ -84,7 +106,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200, (ROOT / "index.html").read_bytes(), "text/html; charset=utf-8")
             if u.path == "/api/config":
                 load_env()
-                return self.send(200, {"mode": "local", "gemini": bool(os.environ.get("GEMINI_API_KEY"))})
+                return self.send(200, {"mode": "local", "gemini": bool(os.environ.get("GEMINI_API_KEY")), "groq": bool(os.environ.get("GROQ_API_KEY"))})
             if u.path == "/api/fs":
                 p = resolve(q.get("path", ""))
                 if not p.exists():
@@ -114,6 +136,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200, {"ok": True})
             if self.path == "/api/gemini":
                 return self.send(*gemini(data))
+            if self.path == "/api/groq":
+                return self.send(*groq(data))
             self.send(404, {"error": "not found"})
         except ValueError as e:
             self.send(400, {"error": str(e)})
