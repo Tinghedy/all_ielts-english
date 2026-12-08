@@ -1624,3 +1624,6 @@
 - housekeeper
   - 💡 n. 管家，主理家務者（常搭配 hire a housekeeper 雇用管家）
   - 📝 Many busy professionals hire a housekeeper to maintain a clean and orderly living environment. (許多忙碌的專業人士會雇用管家來維持乾淨整潔的生活環境。)
+- landlord
+  - 💡 n.房東，指出租房屋或土地給房客的人（常搭配 tenant 房客）。
+  - 📝 The landlord agreed to lower the monthly rent after we signed a two-year lease. (房東在我們簽署兩年租約後，同意降低每月租金。)
