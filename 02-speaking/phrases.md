@@ -33,3 +33,4 @@
 | 節慶 | Watching fireworks together created the shared experience | 看煙火打造共同回憶 |
 | 購物 | impulse buying | 過度消費 |
 | 購物 | mindful consumption | 有意識的消費 |
+| 購物 | restrained spending | 有限度的購買 |
