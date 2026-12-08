@@ -1630,3 +1630,7 @@
 - technician
   - 💡 n. 技術員、技師，指具備專業技術操作能力的人員（常用搭配詞如 IT technician 資訊技師）。
   - 📝 The laboratory technician carefully analyzed the soil samples for heavy metals. (實驗室技術員仔細分析了土壤樣品中的重金屬。)
+- be responsible for
+  - ✏️ 原寫：be responsible to｜表示「對……負責任」時，應使用介系詞 for 而非 to。
+  - 💡 phr. 對……負責任（形容詞片語，後接名詞或 V-ing，常搭配 sth/doing sth）
+  - 📝 Governments must be responsible for reducing carbon emissions to combat climate change. (政府必須負起減少碳排放的責任以對抗氣候變遷。)
