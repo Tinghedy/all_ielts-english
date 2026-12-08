@@ -1533,3 +1533,6 @@
 - Exquisite
   - 💡 adj. 精緻的、講究的，常形容工藝、設計或感受細緻優美（常用搭配詞：exquisite craftsmanship）。
   - 📝 The museum exhibits exquisite sculptures from the Renaissance period. (這間美術館展出文藝復興時期的精緻雕塑。)
+- tactile
+  - 💡 adj. 觸覺的，有觸覺的（常搭配 sensation, feedback 等字）
+  - 📝 Virtual reality technology provides tactile feedback to enhance user immersion. (虛擬實境技術提供觸覺回饋以增強使用者的沉浸感。)
