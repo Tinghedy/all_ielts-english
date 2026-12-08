@@ -1554,3 +1554,6 @@
 - strain my eyes
   - 💡 動詞片語，意為「使眼睛疲勞、用眼過度」，常搭配 overuse 或 stare at screens 等情境。
   - 📝 Staring at the computer screen for too long can easily strain my eyes. (長時間盯著電腦螢幕很容易讓我的眼睛感到疲勞。)
+- minor issue
+  - 💡 minor issue (n.) 小問題、微不足道的狀況；常搭配 resolve 或 address 使用。
+  - 📝 The committee managed to resolve a minor issue before the conference started. (委員會在會議開始前設法解決了一個小問題。)
