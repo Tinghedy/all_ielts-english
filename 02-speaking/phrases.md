@@ -15,3 +15,4 @@
 | 自我性格／習慣 | More often than not, I ... | 大多數時候我都會……（比 usually 更自然的頻率說法） |
 | 自我性格／習慣 | To be honest, I'm not really a ... person. | 老實說，我不太算是……型的人（委婉否定自己） |
 | 自我性格／習慣 | It's become a habit of mine to ... | ……已經變成我的習慣了（強調長期養成） |
+| 自我性格／習慣 | I make a point of ...ing every ... | 我每……都會刻意／堅持去……（表示有意識的習慣） |
