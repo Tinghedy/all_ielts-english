@@ -1597,3 +1597,6 @@
 - go from bad to worse
   - 💡 phr. 情況惡化、每況愈下（常用於描述事態發展越來越糟）
   - 📝 Due to the economic downturn, the company's financial situation went from bad to worse. (由於經濟蕭條，該公司的財務狀況每況愈下。)
+- do the trick
+  - 💡 ph. 奏效，達到預期效果（常用於口語或非正式書面）
+  - 📝 Adding more visual aids to the presentation will definitely do the trick. (在簡報中增加更多視覺輔助工具絕對會奏效。)
