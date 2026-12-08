@@ -1660,3 +1660,6 @@
   - ✏️ 原寫：budget friendly｜複合形容詞應加上連字號（hyphen）連接。
   - 💡 adj. 平價的、預算友善的，常用於形容商品或服務價格實惠。
   - 📝 Finding budget-friendly accommodation is crucial for students studying abroad. (尋找平價的住宿對於留學生來說至關重要。)
+- climax
+  - 💡 n. 高潮、頂點，常用於事件、故事或活動的最高潮（搭配詞：reach a climax）。
+  - 📝 The global climate change conference reached its climax when countries signed the new agreement. (全球氣候變遷會議在各國簽署新協議時達到了最高潮。)
