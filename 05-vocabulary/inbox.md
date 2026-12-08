@@ -1462,3 +1462,6 @@
 - shortcut
   - 💡 n. 近路、捷徑；引申為快方法 (take a shortcut)
   - 📝 Students should not take shortcuts when conducting academic research. (學生在進行學術研究時不應該走捷徑。)
+- underway
+  - 💡 adj. 進行中的，正在發生的（通常作敘述形容詞，不置於名詞前，常與 get 或 be 動詞並用）
+  - 📝 Construction of the new high-speed rail line is currently underway. (這條新高鐵路線的建設目前正在進行中。)
