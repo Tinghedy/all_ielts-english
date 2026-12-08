@@ -1655,3 +1655,4 @@
   - 📝 A good leader should remain grounded even when facing immense pressure. (一個好的領導者即使面對巨大的壓力，也應該保持腳踏實地。)
 - bring the subject to life
 - climax
+- climax
