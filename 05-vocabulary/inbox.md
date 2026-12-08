@@ -1612,3 +1612,6 @@
 - shelf
   - 💡 n. 層架，架子（複數形為 shelves，常與 on 搭配使用，例如 on the shelf）
   - 📝 Libraries usually arrange books on the shelf by genre. (圖書館通常按類別將書本排列在架子上。)
+- by the time
+  - 💡 phr. 在...之前 / 到...時候，通常連接子句表示時間先後，常搭配過去式或過去完成式。
+  - 📝 By the time the new environmental policy was implemented, many local businesses had already adapted their processes. (在這項新的環保政策實施之前，許多當地企業已經調整了他們的流程。)
