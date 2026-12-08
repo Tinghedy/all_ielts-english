@@ -1621,3 +1621,6 @@
 - trivial thing
   - 💡 trivial (adj.) 瑣碎的、微不足道的，常搭配 matters 或 details 使用。
   - 📝 We should focus on the main objective rather than arguing about trivial matters. (我們應該聚焦於主要目標，而不是爭論瑣事。)
+- housekeeper
+  - 💡 n. 管家，主理家務者（常搭配 hire a housekeeper 雇用管家）
+  - 📝 Many busy professionals hire a housekeeper to maintain a clean and orderly living environment. (許多忙碌的專業人士會雇用管家來維持乾淨整潔的生活環境。)
