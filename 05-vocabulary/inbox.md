@@ -1551,3 +1551,6 @@
 - lighting
   - 💡 n. 照明，指房間、建築物或特定區域的光線設置與配置。
   - 📝 The modern office features energy-efficient lighting to reduce electricity consumption. (這間現代辦公室採用節能照明以減少電力消耗。)
+- strain my eyes
+  - 💡 動詞片語，意為「使眼睛疲勞、用眼過度」，常搭配 overuse 或 stare at screens 等情境。
+  - 📝 Staring at the computer screen for too long can easily strain my eyes. (長時間盯著電腦螢幕很容易讓我的眼睛感到疲勞。)
