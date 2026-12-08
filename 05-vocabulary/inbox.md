@@ -1506,3 +1506,6 @@
 - disregard
   - 💡 vt. 忽視、不理會（同義字為 ignore，常搭配 rules、advice 等受詞）
   - 📝 Candidates who disregard the instructions will be disqualified from the exam. (忽視指示的考生將被取消考試資格。)
+- tap
+  - 💡 動詞/名詞，意指「輕拍」、「開發利用 (tap into)」或「水龍頭」。
+  - 📝 Governments must tap into renewable energy sources to combat climate change. (政府必須開發利用再生能源來對抗氣候變遷。)
