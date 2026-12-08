@@ -1542,3 +1542,6 @@
 - upright
   - 💡 adj. 直立的，正直的；adv. 筆直地。常用於描述姿勢或建築結構。
   - 📝 Students need to maintain an upright posture while studying for long hours. (學生在長時間讀書時需要保持直立的姿勢。)
+- grounded
+  - 💡 adj. 務實的、腳踏實地的（指人理智且不輕浮，常與 stay 或 remain 搭配）
+  - 📝 Despite her sudden fame, she remains remarkably grounded and focused on her research. (儘管突然成名，她依然非常務實且專注於研究。)
