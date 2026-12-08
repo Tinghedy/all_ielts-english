@@ -21,3 +21,4 @@
 | 自我性格／習慣 | I'm a bit of a ... , so I usually ... | 我算是有點……的人，所以通常會……（如 a bit of a perfectionist / night owl） |
 | 自我性格／習慣 | As a rule, I try not to ... | 原則上我盡量不……（說明自己的生活原則） |
 | 節慶 | I participate in one family gathering | 我參加家族聚會 |
+| 節慶 | My graduation ceremony was a truely memorable occasion. | 難忘的場合／盛事 |
