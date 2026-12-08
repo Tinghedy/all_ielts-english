@@ -1557,3 +1557,6 @@
 - minor issue
   - 💡 minor issue (n.) 小問題、微不足道的狀況；常搭配 resolve 或 address 使用。
   - 📝 The committee managed to resolve a minor issue before the conference started. (委員會在會議開始前設法解決了一個小問題。)
+- complicated problems
+  - 💡 complicated (adj.) 複雜的、難懂的。常用於形容問題、情況或系統，常搭配 issue、situation 或 problem。
+  - 📝 Governments must work together to address complicated problems like climate change. (政府必須合作以解決氣候變遷等複雜的問題。)
