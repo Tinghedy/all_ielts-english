@@ -1615,3 +1615,6 @@
 - by the time
   - 💡 phr. 在...之前 / 到...時候，通常連接子句表示時間先後，常搭配過去式或過去完成式。
   - 📝 By the time the new environmental policy was implemented, many local businesses had already adapted their processes. (在這項新的環保政策實施之前，許多當地企業已經調整了他們的流程。)
+- TV remote
+  - 💡 n. 電視遙控器（亦可說 remote control，常與 operate/use remote 搭配）
+  - 📝 He grabbed the TV remote to switch the channel to the evening news broadcast. (他拿起電視遙控器把頻道切換到晚間新聞廣播。)
