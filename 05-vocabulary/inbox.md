@@ -1468,3 +1468,4 @@
 - desperately
   - 💡 adv. 拼命地、極度地；常修飾形容詞或動詞，如 desperately need / want。
   - 📝 Many developing countries desperately need financial support to improve their educational infrastructure. (許多開發中國家極需財務支援來改善其教育基礎設施。)
+- upspace
