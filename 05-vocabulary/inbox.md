@@ -1487,3 +1487,6 @@
 - yield
   - 💡 v. 產出、帶來（好結果）；屈服、讓步。常搭配 yield results/profits。
   - 📝 Investing in renewable energy can yield significant long-term benefits for the economy. (投資再生能源能為經濟帶來顯著的長期效益。)
+- terrestrial
+  - 💡 adj. 地球的、陸生的（常與 marine 海洋的相對，常用於環境與生物學話題）
+  - 📝 Deforestation poses a severe threat to numerous terrestrial species. (森林砍伐對許多陸生物種構成了嚴重的威脅。)
