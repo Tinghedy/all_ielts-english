@@ -1500,3 +1500,6 @@
 - sediment
   - 💡 名詞，沉積物、沉澱物。常與 accumulation 或 deposition 搭配使用。
   - 📝 The accumulation of sediment in the river can cause severe flooding during the rainy season. (河川中沉積物的堆積可能會在雨季引發嚴重的洪災。)
+- scramble
+  - 💡 v. 爭奪、倉促行動；n. 混亂、爭奪戰（常搭配 scramble for）
+  - 📝 There was a fierce scramble for university places among the top students. (頂尖學生之間為了大學名額展開了激烈的爭奪。)
