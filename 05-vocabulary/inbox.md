@@ -1484,3 +1484,6 @@
 - excavate
   - 💡 vt. 挖掘、開鑿（考古學或工程用語，常搭配 site 或 ruins 等受詞）
   - 📝 Archaeologists will excavate the ancient site next month to uncover more historical artifacts. (考古學家將於下個月挖掘該古代遺址，以發掘更多歷史文物。)
+- yield
+  - 💡 v. 產出、帶來（好結果）；屈服、讓步。常搭配 yield results/profits。
+  - 📝 Investing in renewable energy can yield significant long-term benefits for the economy. (投資再生能源能為經濟帶來顯著的長期效益。)
