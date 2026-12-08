@@ -1590,3 +1590,7 @@
 - fix a leak
   - 💡 fix a leak (片語) 修理漏水、補漏洞 (v.)，常用於環境保育或居家維修相關情境。
   - 📝 It is crucial for local governments to fix a leak in the aging water pipe system promptly. (地方政府至關重要的事情是迅速修復老化水管系統中的漏水問題。)
+- replace a faculty member
+  - ✏️ 原寫：replace a faculty component｜「faculty」通常指教職員全體，若指單一個別教職員，應用 member 而非 component。
+  - 💡 faculty member (n.) 教職員（常搭配 hire, replace, appoint 等動詞）
+  - 📝 The university is currently looking to replace a faculty member who recently retired. (這所大學目前正在尋找人選來接替一位最近退休的教職員。)
