@@ -28,3 +28,4 @@
 | 節慶 | lively atmosphere | 熱鬧活潑的氣氛 |
 | 節慶 | crowded venue | 擁擠場地 |
 | 節慶 | The fireworks display | 煙火表演 |
+| 節慶 | Fireworks lit up the whole sky. | 煙火點亮夜空 |
