@@ -1606,3 +1606,6 @@
 - hold up
   - 💡 (phrasal verb) 延誤、耽擱，或指支撐（結構等）。
   - 📝 The unexpected traffic accident will hold up our commute to the office. (突如其來的交通事故會耽誤我們去辦公室的通勤時間。)
+- durable
+  - 💡 adj. 耐用的，持久的（常搭配 materials, goods, equipment 等）
+  - 📝 Governments should invest in durable infrastructure to support sustainable city development. (政府應該投資耐用的基礎設施，以支持永續城市發展。)
