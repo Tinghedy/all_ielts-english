@@ -1490,3 +1490,7 @@
 - terrestrial
   - 💡 adj. 地球的、陸生的（常與 marine 海洋的相對，常用於環境與生物學話題）
   - 📝 Deforestation poses a severe threat to numerous terrestrial species. (森林砍伐對許多陸生物種構成了嚴重的威脅。)
+- slurry
+  - ✏️ 原寫：slury｜slury 拼字錯誤，正確拼法為 slurry（雙 r）。
+  - 💡 n. 泥漿，懸浮液（常與水混合的半流體物質，常見於環境科學或工業情境）。
+  - 📝 The factory was fined for illegally dumping industrial slurry into the river. (這家工廠因非法傾倒工業泥漿入河而被罰款。)
