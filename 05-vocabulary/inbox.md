@@ -1566,3 +1566,6 @@
 - defective
   - 💡 defective (adj.) 有缺陷的、有毛病的，常搭配 products 或 equipment。
   - 📝 The company had to recall all defective smartphones due to safety concerns. (這家公司因安全考量，被迫召回所有有缺陷的智慧型手機。)
+- irreparable
+  - 💡 adj. 不可彌補的、無法挽回的（通常搭配 damage, harm, loss 等抽象名詞）
+  - 📝 Climate change may cause irreparable damage to our natural ecosystems. (氣候變遷可能會對我們的自然生態系統造成無法挽回的損害。)
