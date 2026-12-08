@@ -1478,3 +1478,6 @@
 - urge
   - 💡 n. / v. 強烈的慾望、衝動；力勸、敦促（v. + sb to do sth）
   - 📝 Governments must urge citizens to reduce carbon emissions to combat climate change. (政府必須敦促公民減少碳排放來對抗氣候變遷。)
+- halt
+  - 💡 v. 停止，暫停（指行程、活動或運作的停頓，較 formal，常作 come to a halt）
+  - 📝 The construction project was forced to halt due to unexpected environmental concerns. (這項建設工程因未預期的環境考量而被迫暫停。)
