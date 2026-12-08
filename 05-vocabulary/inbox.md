@@ -1459,3 +1459,6 @@
 - require sb. to v
   - 💡 require sb. to do sth. (v.) 意指「要求某人做某事」，常用於被動語態 (be required to do sth.)，屬雅思高頻學術用字。
   - 📝 The university requires all students to submit their research proposals by Friday. (這所大學要求所有學生在星期五前提交研究計畫書。)
+- shortcut
+  - 💡 n. 近路、捷徑；引申為快方法 (take a shortcut)
+  - 📝 Students should not take shortcuts when conducting academic research. (學生在進行學術研究時不應該走捷徑。)
