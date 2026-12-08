@@ -36,3 +36,4 @@
 | 購物 | restrained spending | 有限度的購買 |
 | 表達偏好／原因 | I think it would be | 我想這會是 |
 | 政府 | Shoulder the financial burden | 承擔財務支出 |
+| 教育 | Rote memorization | 死背 |
