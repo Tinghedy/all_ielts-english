@@ -1578,3 +1578,6 @@
 - beyond repair
   - 💡 ph. 毀壞到無法修復的程度（常作表語或後置定語）
   - 📝 The old bridge has deteriorated beyond repair and must be replaced immediately. (那座舊橋已經嚴重毀損無法修復，必須立即拆除重建。)
+- break down
+  - 💡 phr. v. 故障、崩潰、分解（常用於描述機械故障或情緒失控）
+  - 📝 The factory's production system began to break down frequently due to aging technology.（由於科技老舊，工廠的生產系統開始頻繁故障。）
