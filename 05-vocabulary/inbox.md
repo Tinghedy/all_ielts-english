@@ -1603,3 +1603,6 @@
 - a blessing in disguise
   - 💡 名詞片語，因禍得福。常用於形容某事起初看似糟糕，最終卻帶來好結果。
   - 📝 Missing my flight turned out to be a blessing in disguise because I avoided the traffic accident. (錯過班機結果反而是因禍得福，因為我避開了那場車禍。)
+- hold up
+  - 💡 (phrasal verb) 延誤、耽擱，或指支撐（結構等）。
+  - 📝 The unexpected traffic accident will hold up our commute to the office. (突如其來的交通事故會耽誤我們去辦公室的通勤時間。)
