@@ -1494,3 +1494,6 @@
   - ✏️ 原寫：slury｜slury 拼字錯誤，正確拼法為 slurry（雙 r）。
   - 💡 n. 泥漿，懸浮液（常與水混合的半流體物質，常見於環境科學或工業情境）。
   - 📝 The factory was fined for illegally dumping industrial slurry into the river. (這家工廠因非法傾倒工業泥漿入河而被罰款。)
+- dump
+  - 💡 v. 傾倒、丟棄（垃圾等），常用於環境或科技主題（如資料傾倒）
+  - 📝 Industries are strictly prohibited from dumping toxic waste into the ocean. (工業被嚴格禁止將有毒廢棄物傾倒至海洋中。)
