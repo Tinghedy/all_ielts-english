@@ -1627,3 +1627,6 @@
 - landlord
   - 💡 n.房東，指出租房屋或土地給房客的人（常搭配 tenant 房客）。
   - 📝 The landlord agreed to lower the monthly rent after we signed a two-year lease. (房東在我們簽署兩年租約後，同意降低每月租金。)
+- technician
+  - 💡 n. 技術員、技師，指具備專業技術操作能力的人員（常用搭配詞如 IT technician 資訊技師）。
+  - 📝 The laboratory technician carefully analyzed the soil samples for heavy metals. (實驗室技術員仔細分析了土壤樣品中的重金屬。)
