@@ -37,3 +37,4 @@
 | 表達偏好／原因 | I think it would be | 我想這會是 |
 | 政府 | Shoulder the financial burden | 承擔財務支出 |
 | 教育 | Rote memorization | 死背 |
+| 教育 | love the 3D modeling class because it gives me plenty of hands-on experience | Hand on課程 |
