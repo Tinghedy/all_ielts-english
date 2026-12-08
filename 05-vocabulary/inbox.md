@@ -1512,3 +1512,6 @@
 - spectator
   - 💡 n. (體育活動或表演的) 觀眾，指在現場觀看比賽或表演的人（常搭配 watch, crowd）
   - 📝 Thousands of spectators filled the stadium to watch the opening ceremony. (成千上萬的觀眾擠滿了體育場觀看開幕典禮。)
+- once-in-a-lifetime
+  - 💡 adj. 千載難逢的、一生僅有一次的（通常置於名詞前作定語，如 once-in-a-lifetime opportunity）
+  - 📝 Studying abroad in Europe was a once-in-a-lifetime experience that changed my perspective on education. (在歐洲留學是一次千載難逢的經驗，改變了我對教育的看法。)
