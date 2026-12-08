@@ -1644,3 +1644,6 @@
 - stop responding
   - 💡 stop responding (片語 v.) 停止回應、沒有反應，常用於描述設備當機或某人不予理會。
   - 📝 The computer suddenly started to stop responding during the online exam. (電腦在線上考試期間突然開始沒有回應。)
+- pay for the damage
+  - 💡 pay for (v. phr.) 賠償、付錢，常搭配 damage（損失）使用。
+  - 📝 The company was forced to pay for the environmental damage caused by the factory. (這家工廠被迫賠償其造成的環境損害。)
