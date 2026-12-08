@@ -1584,3 +1584,6 @@
 - plumber
   - 💡 n. 水管工，負責安裝與維修水管系統的人員。
   - 📝 We had to call a plumber to fix the leaking pipe in the kitchen. (我們不得不叫水管工來修理廚房裡漏水的管子。)
+- carry out repairs
+  - 💡 動詞片語，進行修理、修繕（repair 常用複數形 repairs）。
+  - 📝 The university will carry out major repairs on the library roof during the summer break. (這所大學將在暑假期間對圖書館屋頂進行大修。)
