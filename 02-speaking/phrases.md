@@ -23,3 +23,4 @@
 | 節慶 | I participate in one family gathering | 我參加家族聚會 |
 | 節慶 | My graduation ceremony was a truely memorable occasion. | 難忘的場合／盛事 |
 | 節慶 | a once-in-a-lifetime | 千載難逢的 |
+| 節慶 | public holiday event | 國定假日活動 |
