@@ -1668,3 +1668,6 @@
 - perspiration
   - 💡 n. 汗水，出汗（正式用語，常與 heavy 或 excessive 搭配）
   - 📝 Intense physical exercise invariably leads to heavy perspiration. (激烈的體育運動總是會導致大量出汗。)
+- vessel
+  - 💡 n. 船隻、艦艇（通常指大型船隻）；血管
+  - 📝 Large cargo vessels transport goods across the ocean every day. (大型貨輪每天在海洋上運輸貨物。)
