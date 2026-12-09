@@ -1677,3 +1677,6 @@
 - rack
   - 💡 n. 架子、懸掛架，常作名詞用，也常作動詞用表示「使痛苦」或「折磨」（常見搭配詞有 rack one's brain 絞盡腦汁）。
   - 📝 He put his coat on the coat rack near the office entrance. (他把外套掛在辦公室入口處的衣帽架上。)
+- get furious
+  - 💡 ph. 變得非常憤怒（常用於描述情緒失控，搭配介系詞 about/at）
+  - 📝 The citizens got furious about the new tax policy. (市民對這項新稅收政策感到非常憤怒。)
