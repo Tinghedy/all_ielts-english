@@ -1674,3 +1674,6 @@
 - uprising
   - 💡 n. 起義，暴動；通常指大規模的民眾反抗行動（常搭配 spark an uprising）。
   - 📝 The government's new economic policies sparked a massive public uprising. (政府的新經濟政策引發了大規模的民眾起義。)
+- rack
+  - 💡 n. 架子、懸掛架，常作名詞用，也常作動詞用表示「使痛苦」或「折磨」（常見搭配詞有 rack one's brain 絞盡腦汁）。
+  - 📝 He put his coat on the coat rack near the office entrance. (他把外套掛在辦公室入口處的衣帽架上。)
