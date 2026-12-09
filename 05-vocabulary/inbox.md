@@ -1663,3 +1663,8 @@
 - climax
   - 💡 n. 高潮、頂點，常用於事件、故事或活動的最高潮（搭配詞：reach a climax）。
   - 📝 The global climate change conference reached its climax when countries signed the new agreement. (全球氣候變遷會議在各國簽署新協議時達到了最高潮。)
+
+## 2026-12-09
+- perspiration
+  - 💡 n. 汗水，出汗（正式用語，常與 heavy 或 excessive 搭配）
+  - 📝 Intense physical exercise invariably leads to heavy perspiration. (激烈的體育運動總是會導致大量出汗。)
