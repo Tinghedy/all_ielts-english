@@ -1671,3 +1671,6 @@
 - vessel
   - 💡 n. 船隻、艦艇（通常指大型船隻）；血管
   - 📝 Large cargo vessels transport goods across the ocean every day. (大型貨輪每天在海洋上運輸貨物。)
+- uprising
+  - 💡 n. 起義，暴動；通常指大規模的民眾反抗行動（常搭配 spark an uprising）。
+  - 📝 The government's new economic policies sparked a massive public uprising. (政府的新經濟政策引發了大規模的民眾起義。)
