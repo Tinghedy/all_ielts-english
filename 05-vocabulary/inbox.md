@@ -1692,3 +1692,7 @@
 - In terms of
   - 💡 prep. 就……而言、在……方面，常置於句首引出討論的主題。
   - 📝 In terms of education, online learning has brought significant changes to students. (就教育而言，線上學習為學生帶來了顯著的改變。)
+- From the aspect of N.
+  - 🔤 /frɒm ði ˈæspɛkt ɒv/
+  - 💡 n. 片語「從...的角度來看」（正式用語，常寫作 from the aspect of sth. 或 from the perspective of sth.）
+  - 📝 From the aspect of education, online learning offers unprecedented flexibility for students. (從教育的角度來看，線上學習為學生提供了前所未有的靈活性。)
