@@ -38,3 +38,4 @@
 | 政府 | Shoulder the financial burden | 承擔財務支出 |
 | 教育 | Rote memorization | 死背 |
 | 教育 | love the 3D modeling class because it gives me plenty of hands-on experience | Hand on課程 |
+| 整潔 | Forster a peaceful atmosphere | 營造平靜氛圍 |
