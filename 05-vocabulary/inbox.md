@@ -1721,3 +1721,8 @@
   - 🔤 /ˌselfˈsen.təd/
   - 💡 adj. 自私的、以自我為中心的（常作表語，如 remain/appear self-centered）
   - 📝 In a collaborative work environment, being too self-centered can hinder team success. (在協作的工作環境中，過於以自我為中心會阻礙團隊的成功。)
+- incline to V
+  - ✏️ 原寫：incline to v
+  - 🔤 /ɪnˈklaɪn tuː/
+  - 💡 動詞片語，意為「傾向於……」，常作 be inclined to do sth。
+  - 📝 University students often incline to procrastination when faced with complex assignments. (大學生在面對複雜的作業時，往往傾向於拖延。)
