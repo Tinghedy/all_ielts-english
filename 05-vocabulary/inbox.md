@@ -1712,3 +1712,7 @@
   - 🔤 /ˈpɑː.səz.baɪ/
   - 💡 n. 行人，過路人（通常指偶爾路過的人，複數形為 passersby）
   - 📝 The historic building attracted the attention of many passersby. (這棟歷史建築吸引了許多過路人的目光。)
+- step in
+  - 🔤 /stɛp ɪn/
+  - 💡 v. 介入、調解（phrv.），通常用於危機或紛爭發生時主動參與以解決問題。
+  - 📝 The government needs to step in to address the escalating housing crisis. (政府需要介入以解決日益嚴重的住房危機。)
