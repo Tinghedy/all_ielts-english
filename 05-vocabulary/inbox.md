@@ -1700,3 +1700,7 @@
   - 🔤 /ræŋk ˈsek.ənd ɪn/
   - 💡 v. phr. 名列第二，用於排名或競爭中（後接領域或指標）
   - 📝 Renewable energy must rank second in our national strategy to reduce emissions. (可再生能源在我們減少排放的國家戰略中必須名列第二。)
+- both A and B
+  - 🔤 /boʊθ ənd ˈbiː/
+  - 💡 conj. 兩者都（用於連接兩個對等的名詞、形容詞或動詞，後接複數動詞）
+  - 📝 Both technology and education play crucial roles in modern society. (科技與教育在現代社會中都扮演著關鍵角色。)
