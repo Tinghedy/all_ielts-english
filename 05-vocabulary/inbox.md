@@ -1696,3 +1696,7 @@
   - 🔤 /frɒm ði ˈæspɛkt ɒv/
   - 💡 n. 片語「從...的角度來看」（正式用語，常寫作 from the aspect of sth. 或 from the perspective of sth.）
   - 📝 From the aspect of education, online learning offers unprecedented flexibility for students. (從教育的角度來看，線上學習為學生提供了前所未有的靈活性。)
+- rank second in___
+  - 🔤 /ræŋk ˈsek.ənd ɪn/
+  - 💡 v. phr. 名列第二，用於排名或競爭中（後接領域或指標）
+  - 📝 Renewable energy must rank second in our national strategy to reduce emissions. (可再生能源在我們減少排放的國家戰略中必須名列第二。)
