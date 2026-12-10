@@ -1738,3 +1738,7 @@
   - 🔤 /ˈhɪn.dər/
   - 💡 v. 阻礙，妨礙（常與 progress, development 等搭配）
   - 📝 Excessive bureaucracy can hinder the progress of scientific research. (過度的官僚主義可能會阻礙科學研究的進展。)
+- forbade
+  - 🔤 /fəˈbæd/
+  - 💡 v. 禁止，不准（forbid 的過去式；常搭配 forbid someone to do something）
+  - 📝 The local government forbade the construction of factories near the natural reserve. (當地政府禁止在自然保護區附近建設工廠。)
