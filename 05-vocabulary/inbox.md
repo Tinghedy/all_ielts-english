@@ -1680,3 +1680,9 @@
 - get furious
   - 💡 ph. 變得非常憤怒（常用於描述情緒失控，搭配介系詞 about/at）
   - 📝 The citizens got furious about the new tax policy. (市民對這項新稅收政策感到非常憤怒。)
+
+## 2026-12-10
+- switch careers
+  - ✏️ 原寫：switch career｜「轉職」的英文慣用語通常使用複數名詞 careers。
+  - 💡 switch careers (v. phrs.) 轉職，指改變職業跑道（常搭配 make a career switch）。
+  - 📝 Many professionals choose to switch careers in pursuit of better work-life balance. (許多專業人士選擇轉職以追求更好的工作與生活平衡。)
