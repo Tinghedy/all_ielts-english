@@ -1708,3 +1708,7 @@
   - 🔤 /ɒn ˈæv.ər.ɪdʒ/
   - 💡 片語，平均而言。常置於句首或句中，用以描述統計數據或一般趨勢。
   - 📝 On average, employees spend about eight hours a day working at their desks. (平均而言，員工每天花大約八時間在辦公桌前工作。)
+- passersby
+  - 🔤 /ˈpɑː.səz.baɪ/
+  - 💡 n. 行人，過路人（通常指偶爾路過的人，複數形為 passersby）
+  - 📝 The historic building attracted the attention of many passersby. (這棟歷史建築吸引了許多過路人的目光。)
