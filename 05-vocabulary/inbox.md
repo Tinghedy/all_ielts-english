@@ -1716,3 +1716,8 @@
   - 🔤 /stɛp ɪn/
   - 💡 v. 介入、調解（phrv.），通常用於危機或紛爭發生時主動參與以解決問題。
   - 📝 The government needs to step in to address the escalating housing crisis. (政府需要介入以解決日益嚴重的住房危機。)
+- self-centered
+  - ✏️ 原寫：self centered｜「self-centered」是由 self 和 centered 組成的複合形容詞，中間應加上連字號。
+  - 🔤 /ˌselfˈsen.təd/
+  - 💡 adj. 自私的、以自我為中心的（常作表語，如 remain/appear self-centered）
+  - 📝 In a collaborative work environment, being too self-centered can hinder team success. (在協作的工作環境中，過於以自我為中心會阻礙團隊的成功。)
