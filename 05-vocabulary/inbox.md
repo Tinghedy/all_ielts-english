@@ -1754,3 +1754,7 @@
   - 🔤 /laʊndʒ/
   - 💡 休息室、候機室（n.）；慵懶地度過（v.）
   - 📝 Passengers can relax in the airport lounge before their flight. (旅客們可以在登機前的機場休息室放鬆。)
+- bib gourmand
+  - 🔤 /bɪb ˈɡʊə.mænd/
+  - 💡 n. 必比登推介（米其林指南中用以表彰提供高性價比美食的餐廳）
+  - 📝 The local restaurant was recently awarded a bib gourmand for its affordable and delicious noodles. (這家當地餐廳最近因其平價美味的麵食而獲頒必比登推介。)
