@@ -1734,3 +1734,7 @@
   - 🔤 /dɪˈstɪŋ.ɡwɪʃt/
   - 💡 adj. 著名的，卓越的（用於形容人成就非凡或受人尊敬）
   - 📝 The university invited a distinguished professor to deliver a keynote speech on climate change. (這所大學邀請了一位傑出的教授就氣候變遷發表主題演講。)
+- hinder
+  - 🔤 /ˈhɪn.dər/
+  - 💡 v. 阻礙，妨礙（常與 progress, development 等搭配）
+  - 📝 Excessive bureaucracy can hinder the progress of scientific research. (過度的官僚主義可能會阻礙科學研究的進展。)
