@@ -70,6 +70,15 @@
   .notes li { padding: 7px 2px; border-bottom: 1px solid var(--line); }
   .notes .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
   .notes .fix { color: var(--warn); }
+  .say { background: none; border: 0; padding: 0 4px; cursor: pointer; font-size: 14px; opacity: .55; vertical-align: baseline; }
+  .say:hover { opacity: 1; }
+  .say.playing { opacity: 1; animation: pulse .8s infinite alternate; }
+  @keyframes pulse { to { opacity: .35; } }
+  .ipa { font-family: "Lucida Sans Unicode", "Arial Unicode MS", sans-serif; color: var(--muted); font-size: 14px; margin-left: 4px; }
+  .voicebar { display: flex; gap: 6px; align-items: center; margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+  .voicebar button { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
+    padding: 3px 10px; font: inherit; font-size: 12px; cursor: pointer; }
+  .voicebar button.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .filters { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 6px; }
   .filters button { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
     padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
@@ -94,6 +103,11 @@
 <section id="quick" class="on">
   <input id="quickIn" autofocus enterkeyhint="send" autocapitalize="off" placeholder="看到什麼就打，按 Enter 存（例：account for 佔）">
   <span class="msg" id="quickMsg"></span>
+  <div class="voicebar">發音
+    <button type="button" data-accent="en-GB">🇬🇧 英音</button><button type="button" data-accent="en-US">🇺🇸 美音</button>
+    <span style="width:8px"></span>
+    <button type="button" data-rate="1">正常</button><button type="button" data-rate="0.7">慢速</button>
+  </div>
   <div id="quickList"></div>
 </section>
 
@@ -298,6 +312,7 @@ const GEMINI_PROMPT = `你是台灣 IELTS 考生的英文助教。考生隨手�
 - changed：有沒有修改（true / false）。
 - explanation：若有修改，用繁體中文一句話說明錯在哪；沒修改則空字串。
 - gloss：用繁體中文一行說明重點字 / 片語的意思與用法（含詞性，必要時附搭配詞），精簡。
+- ipa：重點英文字 / 片語的英式 IPA 音標，用斜線包住（例：/ˈʌp.raɪ.zɪŋ/）；片語就整串標，沒有英文則空字串。
 - example：一句自然的英文例句，用到重點字 / 片語，貼近 IELTS 常見情境（教育、工作、環境、科技等），句尾括號附繁體中文翻譯。
 
 考生的筆記：
@@ -313,8 +328,8 @@ async function askGemini(text) {
       responseMimeType: "application/json",
       responseSchema: {
         type: "OBJECT",
-        properties: { corrected: { type: "STRING" }, changed: { type: "BOOLEAN" }, explanation: { type: "STRING" }, gloss: { type: "STRING" }, example: { type: "STRING" } },
-        required: ["corrected", "changed", "explanation", "gloss", "example"],
+        properties: { corrected: { type: "STRING" }, changed: { type: "BOOLEAN" }, explanation: { type: "STRING" }, gloss: { type: "STRING" }, ipa: { type: "STRING" }, example: { type: "STRING" } },
+        required: ["corrected", "changed", "explanation", "gloss", "ipa", "example"],
       },
     },
   };
@@ -380,7 +395,7 @@ async function askGroq(text) {
     if (r.ok) {
       const out = JSON.parse(j.choices[0].message.content);
       out.changed = out.changed === true || out.changed === "true";
-      for (const k of ["corrected", "explanation", "gloss", "example"]) out[k] = String(out[k] ?? "");
+      for (const k of ["corrected", "explanation", "gloss", "ipa", "example"]) out[k] = String(out[k] ?? "");
       if (!out.corrected) out.corrected = text;
       return out;
     }
@@ -562,6 +577,7 @@ async function addNote(raw) {
       const why = cell(ai.explanation);
       entry = [`- ${corrected}`, `  - ✏️ 原寫：${text}` + (why ? `｜${why}` : "")];
     }
+    if (ai.ipa) entry.push(`  - 🔤 ${cell(ai.ipa)}`);
     if (ai.gloss) entry.push(`  - 💡 ${cell(ai.gloss)}`);
     if (ai.example) entry.push(`  - 📝 ${cell(ai.example)}`);
   }
@@ -582,8 +598,9 @@ async function notes() {
   let day = "";
   for (const l of text.split("\n")) {
     if (l.startsWith("## ")) day = l.slice(3).trim();
-    else if (l.startsWith("- ")) out.push({ date: day, text: l.slice(2), fix: "", gloss: "", example: "" });
+    else if (l.startsWith("- ")) out.push({ date: day, text: l.slice(2), fix: "", ipa: "", gloss: "", example: "" });
     else if (out.length && l.startsWith("  - ✏️ ")) out[out.length - 1].fix = l.slice(7);
+    else if (out.length && l.startsWith("  - 🔤 ")) out[out.length - 1].ipa = l.slice(7);
     else if (out.length && l.startsWith("  - 💡 ")) out[out.length - 1].gloss = l.slice(7);
     else if (out.length && l.startsWith("  - 📝 ")) out[out.length - 1].example = l.slice(7);
   }
@@ -621,6 +638,96 @@ async function addSpeakingPhrase(d) {
   return { tag, pattern, meaning };
 }
 
+// ================= 發音 =================
+// 單字先用 Free Dictionary 真人錄音，查不到（片語、句子）改用瀏覽器 TTS
+
+const voicePref = { accent: recall("accent") || "en-GB", rate: Number(recall("rate")) || 1 };
+const audioCache = new Map();  // word -> { "en-GB": url, "en-US": url } 或 null
+let nowPlaying = null;
+
+// 去掉中文、全形 / 半形括號裡的中文翻譯、placeholder 符號，只留要唸的英文
+function speakable(s) {
+  return String(s || "")
+    .replace(/[（(][^（）()]*[㐀-鿿][^（）()]*[）)]/g, " ")
+    .replace(/[　-〿㐀-鿿＀-￯]+/g, " ")
+    .replace(/[\[\]{}|／_…]+/g, " ")
+    .replace(/\s+/g, " ").trim();
+}
+const sayBtn = s => speakable(s) ? `<button type="button" class="say" title="播放發音" data-say="${esc(speakable(s))}">🔊</button>` : "";
+
+async function dictAudio(word) {
+  if (audioCache.has(word)) return audioCache.get(word);
+  let found = null;
+  try {
+    const r = await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/" + encodeURIComponent(word));
+    if (r.ok) {
+      const urls = (await r.json()).flatMap(e => e.phonetics || []).map(p => p.audio).filter(Boolean);
+      const pick = re => urls.find(u => re.test(u));
+      found = { "en-GB": pick(/-uk\.mp3$/), "en-US": pick(/-us\.mp3$/), any: urls[0] };
+    }
+  } catch {}
+  audioCache.set(word, found);
+  return found;
+}
+
+function pickVoice(lang) {
+  const vs = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-") === lang);
+  const good = ["Daniel", "Serena", "Kate", "Google UK English", "Samantha", "Ava", "Google US English"];
+  return vs.find(v => good.some(g => v.name.startsWith(g))) || vs.find(v => v.localService) || vs[0];
+}
+
+function stopSay() {
+  if (nowPlaying) { nowPlaying.btn?.classList.remove("playing"); nowPlaying.audio?.pause(); nowPlaying = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
+
+async function say(text, btn) {
+  stopSay();
+  if (!text) return;
+  const done = () => { btn?.classList.remove("playing"); if (nowPlaying?.btn === btn) nowPlaying = null; };
+  btn?.classList.add("playing");
+  nowPlaying = { btn };
+  const { accent, rate } = voicePref;
+  if (/^[a-z][a-z'-]*$/i.test(text)) {
+    const a = await dictAudio(text.toLowerCase());
+    const url = a?.[accent];  // 沒有該口音的真人錄音就改用該口音的 TTS，不混用
+    if (url && nowPlaying?.btn === btn) {
+      const audio = new Audio(url);
+      audio.playbackRate = rate;
+      nowPlaying.audio = audio;
+      audio.onended = audio.onerror = done;
+      try { await audio.play(); return; } catch {}
+    }
+  }
+  if (!("speechSynthesis" in window)) return done();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = accent;
+  u.voice = pickVoice(accent) || null;
+  u.rate = rate;
+  u.onend = u.onerror = done;
+  speechSynthesis.speak(u);
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest(".say");
+  if (!b) return;
+  e.preventDefault();
+  if (b.classList.contains("playing")) return stopSay();
+  say(b.dataset.say, b);
+});
+
+function renderVoicebar() {
+  document.querySelectorAll(".voicebar [data-accent]").forEach(b => b.classList.toggle("on", b.dataset.accent === voicePref.accent));
+  document.querySelectorAll(".voicebar [data-rate]").forEach(b => b.classList.toggle("on", Number(b.dataset.rate) === voicePref.rate));
+}
+document.querySelectorAll(".voicebar button").forEach(b => b.onclick = () => {
+  if (b.dataset.accent) remember("accent", voicePref.accent = b.dataset.accent);
+  if (b.dataset.rate) remember("rate", voicePref.rate = Number(b.dataset.rate));
+  renderVoicebar();
+});
+renderVoicebar();
+if ("speechSynthesis" in window) speechSynthesis.getVoices();  // 預先載入語音清單
+
 // ================= 介面 =================
 
 let MODE, CONFIG, store;
@@ -650,10 +757,10 @@ async function loadNotes() {
   const byDay = {};
   (await notes()).forEach(n => (byDay[n.date] ||= []).push(n));
   $("#quickList").innerHTML = Object.entries(byDay).map(([d, items]) =>
-    `<div class="day">${esc(d)}</div><ul class="notes">${items.map(n => `<li>${esc(n.text)}
+    `<div class="day">${esc(d)}</div><ul class="notes">${items.map(n => `<li>${esc(n.text)}${sayBtn(n.text)}${n.ipa ? `<span class="ipa">${esc(n.ipa)}</span>` : ""}
       ${n.fix ? `<div class="sub fix">✏️ ${esc(n.fix)}</div>` : ""}
       ${n.gloss ? `<div class="sub">💡 ${esc(n.gloss)}</div>` : ""}
-      ${n.example ? `<div class="sub">📝 ${esc(n.example)}</div>` : ""}</li>`).join("")}</ul>`).join("");
+      ${n.example ? `<div class="sub">📝 ${esc(n.example)}${sayBtn(n.example)}</div>` : ""}</li>`).join("")}</ul>`).join("");
 }
 $("#quickIn").onkeydown = async e => {
   if (e.key !== "Enter" || e.isComposing) return;
@@ -752,8 +859,8 @@ function renderVocab() {
   const rows = allVocab.filter(v => !q || [v.word, v.zh, v.example].join(" ").toLowerCase().includes(q));
   $("#count").textContent = `${rows.length} / ${allVocab.length} 筆`;
   $("#vocabRows").innerHTML = rows.map(v => `<tr>
-    <td><b>${esc(v.word)}</b></td><td>${esc(v.zh)}</td><td class="freq-${esc(v.freq)}">${esc(v.freq)}</td>
-    <td>${esc(v.example)}</td><td><span class="chip">${esc(v.file.replace(".md", ""))} › ${esc(v.section)}</span></td></tr>`).join("");
+    <td><b>${esc(v.word)}</b>${sayBtn(v.word)}</td><td>${esc(v.zh)}</td><td class="freq-${esc(v.freq)}">${esc(v.freq)}</td>
+    <td>${esc(v.example)}${v.example ? sayBtn(v.example) : ""}</td><td><span class="chip">${esc(v.file.replace(".md", ""))} › ${esc(v.section)}</span></td></tr>`).join("");
 }
 $("#q").oninput = renderVocab;
 
@@ -803,7 +910,7 @@ function renderSpeaking() {
   );
   $("#speakingCount").textContent = `${rows.length} / ${speakingPhrases.length} 筆`;
   $("#speakingRows").innerHTML = rows.length ? rows.map(p => `<tr>
-    <td><b>${esc(p.pattern)}</b></td><td>${esc(p.meaning)}</td><td><span class="chip">${esc(p.tag)}</span></td></tr>`).join("")
+    <td><b>${esc(p.pattern)}</b>${sayBtn(p.pattern)}</td><td>${esc(p.meaning)}</td><td><span class="chip">${esc(p.tag)}</span></td></tr>`).join("")
     : `<tr><td colspan="3" class="hint">這個篩選條件下還沒有句型</td></tr>`;
 }
 
