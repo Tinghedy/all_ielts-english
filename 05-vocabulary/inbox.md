@@ -1704,3 +1704,7 @@
   - 🔤 /boʊθ ənd ˈbiː/
   - 💡 conj. 兩者都（用於連接兩個對等的名詞、形容詞或動詞，後接複數動詞）
   - 📝 Both technology and education play crucial roles in modern society. (科技與教育在現代社會中都扮演著關鍵角色。)
+- on average
+  - 🔤 /ɒn ˈæv.ər.ɪdʒ/
+  - 💡 片語，平均而言。常置於句首或句中，用以描述統計數據或一般趨勢。
+  - 📝 On average, employees spend about eight hours a day working at their desks. (平均而言，員工每天花大約八時間在辦公桌前工作。)
