@@ -1686,3 +1686,6 @@
   - ✏️ 原寫：switch career｜「轉職」的英文慣用語通常使用複數名詞 careers。
   - 💡 switch careers (v. phrs.) 轉職，指改變職業跑道（常搭配 make a career switch）。
   - 📝 Many professionals choose to switch careers in pursuit of better work-life balance. (許多專業人士選擇轉職以追求更好的工作與生活平衡。)
+- fulfilling
+  - 💡 adj. 令人滿足的、具成就感的（常修飾 work, career, job 等工作或經驗相關的名詞）
+  - 📝 Pursuing a career in education can be highly fulfilling. (從事教育事業可以非常有成就感。)
