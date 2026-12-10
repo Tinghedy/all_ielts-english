@@ -1730,3 +1730,7 @@
   - 🔤 /dɪˈstɪŋ.ɡwɪʃ/
   - 💡 v. 區分，辨別（常與 between 或 from 搭配使用）
   - 📝 It is important for university students to distinguish between reliable sources and fake news. (大學生區分可靠來源與假新聞是很重要的。)
+- distinguished
+  - 🔤 /dɪˈstɪŋ.ɡwɪʃt/
+  - 💡 adj. 著名的，卓越的（用於形容人成就非凡或受人尊敬）
+  - 📝 The university invited a distinguished professor to deliver a keynote speech on climate change. (這所大學邀請了一位傑出的教授就氣候變遷發表主題演講。)
