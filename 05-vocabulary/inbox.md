@@ -1746,3 +1746,7 @@
   - 🔤 /striːm/
   - 💡 n./v. 串流，流動（常用於 stream online content 或 data stream）
   - 📝 Many universities now stream their lectures online to accommodate remote students. (許多大學現在將講座線上串流，以容納遠距學生。)
+- flock
+  - 🔤 /flɒk/
+  - 💡 n. / v. 群（羊、鳥等）；聚集，蜂擁（常搭配 flock to）
+  - 📝 Crowds of tourists flock to the historical city center every summer. (每年夏天成群的遊客蜂擁至歷史悠久 市中心。)
