@@ -1742,3 +1742,7 @@
   - 🔤 /fəˈbæd/
   - 💡 v. 禁止，不准（forbid 的過去式；常搭配 forbid someone to do something）
   - 📝 The local government forbade the construction of factories near the natural reserve. (當地政府禁止在自然保護區附近建設工廠。)
+- stream
+  - 🔤 /striːm/
+  - 💡 n./v. 串流，流動（常用於 stream online content 或 data stream）
+  - 📝 Many universities now stream their lectures online to accommodate remote students. (許多大學現在將講座線上串流，以容納遠距學生。)
