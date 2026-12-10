@@ -1689,3 +1689,6 @@
 - fulfilling
   - 💡 adj. 令人滿足的、具成就感的（常修飾 work, career, job 等工作或經驗相關的名詞）
   - 📝 Pursuing a career in education can be highly fulfilling. (從事教育事業可以非常有成就感。)
+- In terms of
+  - 💡 prep. 就……而言、在……方面，常置於句首引出討論的主題。
+  - 📝 In terms of education, online learning has brought significant changes to students. (就教育而言，線上學習為學生帶來了顯著的改變。)
