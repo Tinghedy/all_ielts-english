@@ -1750,3 +1750,7 @@
   - 🔤 /flɒk/
   - 💡 n. / v. 群（羊、鳥等）；聚集，蜂擁（常搭配 flock to）
   - 📝 Crowds of tourists flock to the historical city center every summer. (每年夏天成群的遊客蜂擁至歷史悠久 市中心。)
+- lounge
+  - 🔤 /laʊndʒ/
+  - 💡 休息室、候機室（n.）；慵懶地度過（v.）
+  - 📝 Passengers can relax in the airport lounge before their flight. (旅客們可以在登機前的機場休息室放鬆。)
