@@ -1726,3 +1726,7 @@
   - 🔤 /ɪnˈklaɪn tuː/
   - 💡 動詞片語，意為「傾向於……」，常作 be inclined to do sth。
   - 📝 University students often incline to procrastination when faced with complex assignments. (大學生在面對複雜的作業時，往往傾向於拖延。)
+- distinguish
+  - 🔤 /dɪˈstɪŋ.ɡwɪʃ/
+  - 💡 v. 區分，辨別（常與 between 或 from 搭配使用）
+  - 📝 It is important for university students to distinguish between reliable sources and fake news. (大學生區分可靠來源與假新聞是很重要的。)
