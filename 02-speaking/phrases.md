@@ -57,3 +57,4 @@
 | 團隊領導 | run the show | 主導一切 |
 | 團隊領導 | pull one's weight | 盡本分、做好自己那份 |
 | 團隊領導 | step up to the plate | 挺身而出、勇於承擔 |
+| 團隊領導 | take a backseat | 退居幕後 |
