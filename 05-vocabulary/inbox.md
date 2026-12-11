@@ -1801,3 +1801,7 @@
   - 🔤 /ˈdɪl.ɪ.dʒənt/
   - 💡 勤奮的、用功的（形容詞，常搭配 work 或 study）
   - 📝 Diligent students usually achieve higher scores in their academic studies. (勤奮的學生通常在學業上能取得更高的分數。)
+- humble and modest
+  - 🔤 /ˈhʌm.bəl ənd ˈmɒd.ɪst/
+  - 💡 adj. 謙虛的，指不傲慢、對自己的成就保持低調。常作屬性或表語。
+  - 📝 Despite her great academic success, she remains humble and modest. (儘管她在學術上取得了巨大的成功，她依然謙虛謹慎。)
