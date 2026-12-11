@@ -1758,3 +1758,9 @@
   - 🔤 /bɪb ˈɡʊə.mænd/
   - 💡 n. 必比登推介（米其林指南中用以表彰提供高性價比美食的餐廳）
   - 📝 The local restaurant was recently awarded a bib gourmand for its affordable and delicious noodles. (這家當地餐廳最近因其平價美味的麵食而獲頒必比登推介。)
+
+## 2026-12-11
+- axis
+  - 🔤 /ˈæk.sɪs/
+  - 💡 n. 軸、中心線（常用於圖表、地理或旋轉物體，如 x-axis、Earth's axis）
+  - 📝 The x-axis on the graph represents the time elapsed during the experiment. (圖表上的橫軸代表實驗過程中經過的時間。)
