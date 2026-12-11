@@ -46,3 +46,4 @@
 | 團隊領導 | navigate through challenging situations | 應對充滿挑戰的情況 |
 | 團隊領導 | alienate team members | 讓團隊成員反感、疏遠 |
 | 團隊領導 | voice their concerns constructively | 建設性地表達擔憂 |
+| 團隊領導 | without causing friction | 不引起摩擦、不得罪人 |
