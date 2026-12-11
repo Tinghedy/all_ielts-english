@@ -1797,3 +1797,7 @@
   - 🔤 /præɡˈmæt.ɪk/
   - 💡 adj. 務實的，重實效的（常搭配 approach、solution 等詞）
   - 📝 The government needs to adopt a pragmatic approach to solve the environmental crisis. (政府需要採取務實的方法來解決環境危機。)
+- diligent
+  - 🔤 /ˈdɪl.ɪ.dʒənt/
+  - 💡 勤奮的、用功的（形容詞，常搭配 work 或 study）
+  - 📝 Diligent students usually achieve higher scores in their academic studies. (勤奮的學生通常在學業上能取得更高的分數。)
