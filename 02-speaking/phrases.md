@@ -62,3 +62,4 @@
 | 團隊領導 | rally the team | 凝聚團隊向心力 |
 | 團隊領導 | flatten the hierarchy | 扁平化組織層級 |
 | 團隊領導 | strike a balance between control and freedom | 在掌控與自由之間取得平衡 |
+| 團隊領導 | micromanage | 事事干涉、微觀管理 |
