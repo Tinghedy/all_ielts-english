@@ -1839,3 +1839,7 @@
   - 🔤 /eɪ ˈaɪ buːm/
   - 💡 n. 人工智慧熱潮（指 AI 技術迅速發展與普及的時期，常搭配 experience、witness 等動詞）
   - 📝 The rapid AI boom has drastically transformed the modern job market. (人工智慧的快速熱潮已經徹底改變了現代就業市場。)
+- mitigate
+  - 🔤 /ˈmɪt.ɪ.ɡeɪt/
+  - 💡 vt. 緩解，減輕（常搭配 risk、impact、damage 等負面事物）
+  - 📝 Governments must take immediate action to mitigate the severe effects of climate change. (政府必須採取立即行動來減輕氣候變遷的嚴重影響。)
