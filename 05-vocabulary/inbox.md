@@ -1851,3 +1851,7 @@
   - 🔤 /ˈmaɪ.nər ˈkwɒr.əl/
   - 💡 n. 小爭吵，口角（可數名詞，常搭配 have/get 等動詞）
   - 📝 The colleagues had a minor quarrel over the project deadline. (同事們為了專案期限有過一次小爭執。)
+- road trip
+  - 🔤 /ˈrəʊd trɪp/
+  - 💡 n. 公路旅行，開車遠行（常用搭配詞：go on a road trip）
+  - 📝 Going on a road trip across the country is a great way to experience different cultures. (進行一場跨國的公路旅行是體驗不同文化的好方法。)
