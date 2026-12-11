@@ -53,3 +53,4 @@
 | 團隊領導 | keep everyone on the same page | 讓大家保持共識 |
 | 團隊領導 | communication is key | 溝通是關鍵 |
 | 團隊領導 | lead by example | 以身作則 |
+| 團隊領導 | heavy-handed | 高壓的、強硬的 |
