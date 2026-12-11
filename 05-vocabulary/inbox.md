@@ -1777,3 +1777,7 @@
   - 🔤 /ˌselfˈsen.təd/
   - 💡 adj. 自我中心的，只考慮自己感受的（常搭配 person, attitude 等）
   - 📝 A successful team leader must avoid being self-centered when listening to different opinions. (一個成功的團隊領導者在聆聽不同意見時，必須避免以自我為中心。)
+- portrait
+  - 🔤 /ˈpɔː.trɪt/
+  - 💡 n. 肖像、畫像、半身照（常指繪畫、攝影或文學描寫）
+  - 📝 The museum recently acquired a rare 17th-century portrait of the queen. (博物館最近收購了一幅罕見的十七世紀女王肖像畫。)
