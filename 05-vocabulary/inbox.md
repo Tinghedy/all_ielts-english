@@ -1768,3 +1768,7 @@
   - 🔤 /ˈæɡ.rɪ.ɡeɪt/
   - 💡 v. 聚集，總計；adj. 總計的，合共的（常見搭配詞：aggregate data 總計數據）
   - 📝 The study aims to aggregate data from various sources to analyze global temperature trends. (這項研究旨在整合來自各來源的數據以分析全球氣溫趨勢。)
+- arrogant
+  - 🔤 /ˈær.ə.ɡənt/
+  - 💡 adj. 傲慢的、自大的（常作 be arrogant about / toward）
+  - 📝 An arrogant leader can easily alienate team members and ruin the project. (一個傲慢的領導者很容易疏遠團隊成員並毀了這個專案。)
