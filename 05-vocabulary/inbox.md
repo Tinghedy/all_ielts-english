@@ -1772,3 +1772,8 @@
   - 🔤 /ˈær.ə.ɡənt/
   - 💡 adj. 傲慢的、自大的（常作 be arrogant about / toward）
   - 📝 An arrogant leader can easily alienate team members and ruin the project. (一個傲慢的領導者很容易疏遠團隊成員並毀了這個專案。)
+- self-centered
+  - ✏️ 原寫：self centered｜「self-centered」是由 self 和 centered 組成的複合形容詞，中間應加上連字號。
+  - 🔤 /ˌselfˈsen.təd/
+  - 💡 adj. 自我中心的，只考慮自己感受的（常搭配 person, attitude 等）
+  - 📝 A successful team leader must avoid being self-centered when listening to different opinions. (一個成功的團隊領導者在聆聽不同意見時，必須避免以自我為中心。)
