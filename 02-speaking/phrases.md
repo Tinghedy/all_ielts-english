@@ -40,3 +40,4 @@
 | 教育 | love the 3D modeling class because it gives me plenty of hands-on experience | Hand on課程 |
 | 整潔 | Forster a peaceful atmosphere | 營造平靜氛圍 |
 | 團隊領導 | delegate tasks | 分配任務 |
+| 團隊領導 | take everyone's perspectives into consideration | 把大家的觀點納入考量 |
