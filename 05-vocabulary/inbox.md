@@ -1847,3 +1847,7 @@
   - 🔤 /iːz ˈtræf.ɪk kənˈdʒes.tʃən/
   - 💡 動詞片語，意指「緩解交通擁塞」，常用於 IELTS 寫作 Task 2 討論交通問題與解決方案。
   - 📝 Developing an efficient public transport system is essential to ease traffic congestion in major cities. (建立高效的大眾運輸系統對於緩解大城市中的交通擁塞至關重要。)
+- had a minor quarrel
+  - 🔤 /ˈmaɪ.nər ˈkwɒr.əl/
+  - 💡 n. 小爭吵，口角（可數名詞，常搭配 have/get 等動詞）
+  - 📝 The colleagues had a minor quarrel over the project deadline. (同事們為了專案期限有過一次小爭執。)
