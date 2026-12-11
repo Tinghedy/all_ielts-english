@@ -1805,3 +1805,7 @@
   - 🔤 /ˈhʌm.bəl ənd ˈmɒd.ɪst/
   - 💡 adj. 謙虛的，指不傲慢、對自己的成就保持低調。常作屬性或表語。
   - 📝 Despite her great academic success, she remains humble and modest. (儘管她在學術上取得了巨大的成功，她依然謙虛謹慎。)
+- delegate tasks 分配任務
+  - 🔤 /ˈdel.ɪ.ɡeɪt tɑːsks/
+  - 💡 v. 分派，委任（指將權力或任務交給他人執行，常用搭配為 delegate tasks / authority to someone）
+  - 📝 Managers must learn how to delegate tasks effectively to avoid burnout. (經理們必須學會如何有效地分配任務以免過勞。)
