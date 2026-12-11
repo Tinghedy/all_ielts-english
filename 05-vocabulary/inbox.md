@@ -1789,3 +1789,7 @@
   - 🔤 /ˈpɔː.trɪt ænd ˈlænd.skeɪp/
   - 💡 n. 橫向與直向（指螢幕顯示方向或紙張版面配置，常用於設計與攝影）
   - 📝 The document can be viewed in both portrait and landscape modes. (文件可以直向或橫向兩種模式檢視。)
+- benchmark
+  - 🔤 /ˈbentʃ.mɑːk/
+  - 💡 n. 基準，標準（常用搭配：set a benchmark 樹立標準）
+  - 📝 This university sets a high benchmark for academic excellence. (這所大學為學術卓越樹立了高標準。)
