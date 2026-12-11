@@ -63,3 +63,4 @@
 | 團隊領導 | flatten the hierarchy | 扁平化組織層級 |
 | 團隊領導 | strike a balance between control and freedom | 在掌控與自由之間取得平衡 |
 | 團隊領導 | micromanage | 事事干涉、微觀管理 |
+| 團隊領導 | foster a sense of belonging | 培養歸屬感 |
