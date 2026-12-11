@@ -50,3 +50,4 @@
 | 團隊領導 | shoulder all the workload alone | 獨自扛下所有工作量 |
 | 團隊領導 | lead to chaos and inefficiency | 導致混亂與低效 |
 | 團隊領導 | adapt to changing circumstances on the fly | 隨機應變 |
+| 團隊領導 | keep everyone on the same page | 讓大家保持共識 |
