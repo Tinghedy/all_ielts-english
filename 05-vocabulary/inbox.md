@@ -1793,3 +1793,7 @@
   - 🔤 /ˈbentʃ.mɑːk/
   - 💡 n. 基準，標準（常用搭配：set a benchmark 樹立標準）
   - 📝 This university sets a high benchmark for academic excellence. (這所大學為學術卓越樹立了高標準。)
+- pragmatic
+  - 🔤 /præɡˈmæt.ɪk/
+  - 💡 adj. 務實的，重實效的（常搭配 approach、solution 等詞）
+  - 📝 The government needs to adopt a pragmatic approach to solve the environmental crisis. (政府需要採取務實的方法來解決環境危機。)
