@@ -1817,3 +1817,7 @@
   - 🔤 /spɑːk ˈkɒn.flɪkts/
   - 💡 v. 引發、觸發衝突（常用於意見分歧、爭端或社會問題的開端，搭配詞如 spark a debate/controversy）
   - 📝 Changes to the company policy sparked conflicts among employees. (公司政策的改變在員工之間引發了衝突。)
+- forward-looking vision 前瞻性的願景
+  - 🔤 /ˌfɔː.wədˈlʊk.ɪŋ ˈvɪʒ.ən/
+  - 💡 forward-looking (adj.) 具有前瞻性的、具遠見的，常與 vision 或 strategy 搭配使用。
+  - 📝 A successful business requires a forward-looking vision to navigate future market uncertainties. (一個成功的企業需要前瞻性的願景來應對未來市場的不確定性。)
