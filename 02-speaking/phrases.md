@@ -43,3 +43,4 @@
 | 團隊領導 | take everyone's perspectives into consideration | 把大家的觀點納入考量 |
 | 團隊領導 | spark conflicts within the team | 在團隊中引發衝突 |
 | 團隊領導 | take everyone's perspectives into consideration | 把大家的觀點納入考量 |
+| 團隊領導 | navigate through challenging situations | 應對充滿挑戰的情況 |
