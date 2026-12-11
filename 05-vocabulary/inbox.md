@@ -1764,3 +1764,7 @@
   - 🔤 /ˈæk.sɪs/
   - 💡 n. 軸、中心線（常用於圖表、地理或旋轉物體，如 x-axis、Earth's axis）
   - 📝 The x-axis on the graph represents the time elapsed during the experiment. (圖表上的橫軸代表實驗過程中經過的時間。)
+- aggregate
+  - 🔤 /ˈæɡ.rɪ.ɡeɪt/
+  - 💡 v. 聚集，總計；adj. 總計的，合共的（常見搭配詞：aggregate data 總計數據）
+  - 📝 The study aims to aggregate data from various sources to analyze global temperature trends. (這項研究旨在整合來自各來源的數據以分析全球氣溫趨勢。)
