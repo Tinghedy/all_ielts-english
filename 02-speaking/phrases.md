@@ -54,3 +54,4 @@
 | 團隊領導 | communication is key | 溝通是關鍵 |
 | 團隊領導 | lead by example | 以身作則 |
 | 團隊領導 | heavy-handed | 高壓的、強硬的 |
+| 團隊領導 | run the show | 主導一切 |
