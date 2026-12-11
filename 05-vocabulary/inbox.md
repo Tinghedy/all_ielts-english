@@ -1829,3 +1829,8 @@
   - 🔤 /ˈflæt.ən ðə ˈhaɪə.rɑː.ki/
   - 💡 動詞片語，指「扁平化層級」，常用於商業管理，指減少組織內的中間管理層以提高效率。
   - 📝 Many modern companies try to flatten the hierarchy to improve internal communication. (許多現代公司試圖扁平化組織層級以改善內部溝通。)
+- gymnasium
+  - ✏️ 原寫：gymsasium｜原單字拼字錯誤，正確拼法為 gymnasium。
+  - 🔤 /dʒɪmˈneɪ.zi.əm/
+  - 💡 n. 體育館，健身房（通常指室內運動場地）
+  - 📝 The university plans to build a new gymnasium for students to stay healthy. (這所大學計畫建造一座新的體育館供學生保持健康。)
