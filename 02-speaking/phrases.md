@@ -49,3 +49,4 @@
 | 團隊領導 | without causing friction | 不引起摩擦、不得罪人 |
 | 團隊領導 | shoulder all the workload alone | 獨自扛下所有工作量 |
 | 團隊領導 | lead to chaos and inefficiency | 導致混亂與低效 |
+| 團隊領導 | adapt to changing circumstances on the fly | 隨機應變 |
