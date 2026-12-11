@@ -61,3 +61,4 @@
 | 團隊領導 | bounce ideas off someone | 和某人交換想法 |
 | 團隊領導 | rally the team | 凝聚團隊向心力 |
 | 團隊領導 | flatten the hierarchy | 扁平化組織層級 |
+| 團隊領導 | strike a balance between control and freedom | 在掌控與自由之間取得平衡 |
