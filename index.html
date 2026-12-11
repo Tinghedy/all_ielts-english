@@ -115,14 +115,7 @@
   <form class="card" id="speakingForm">
     <div class="grid">
       <div class="full"><label>情境／功能標籤</label>
-        <div class="seg" id="speakingTagSeg">
-          <label><input type="radio" name="tag" value="自我性格／習慣" checked>自我性格／習慣</label>
-          <label><input type="radio" name="tag" value="表達偏好／原因">表達偏好／原因</label>
-          <label><input type="radio" name="tag" value="爭取思考時間">爭取思考時間</label>
-          <label><input type="radio" name="tag" value="對比過去與現在">對比過去與現在</label>
-          <label><input type="radio" name="tag" value="給出正反評價">給出正反評價</label>
-          <label><input type="radio" name="tag" value="__custom">＋ 自訂</label>
-        </div></div>
+        <div class="seg" id="speakingTagSeg"></div></div>
       <div class="full" id="customSpeakingTagBox" hidden><label>自訂標籤</label><input name="customTag" placeholder="例如：舉例說明、提出假設"></div>
       <div class="full"><label>英文句型</label><input name="pattern" required placeholder="e.g. I'm the kind of person who..."></div>
       <div class="full"><label>中文語意</label><input name="meaning" required placeholder="對應的中文口語含義與語氣（例如：我是那種……的人）"></div>
@@ -881,12 +874,28 @@ $("#speakingTagSeg").onchange = () => {
 
 async function loadSpeaking() {
   speakingPhrases = parseSpeakingPhrases(await store.read(SPEAKING_PHRASES)).reverse();
+  renderSpeakingTagSeg();
   renderSpeakingFilters();
   renderSpeaking();
 }
 
+function speakingTagList() {
+  return [...new Set([...SPEAKING_TAGS, ...speakingPhrases.map(p => p.tag).filter(Boolean)])];
+}
+
+function renderSpeakingTagSeg(selected) {
+  const form = $("#speakingForm");
+  const cur = selected ?? (form.elements.tag ? form.elements.tag.value : SPEAKING_TAGS[0]);
+  const tags = speakingTagList();
+  const pick = cur === "__custom" || tags.includes(cur) ? cur : tags[0];
+  $("#speakingTagSeg").innerHTML = [...tags.map(t => [t, t]), ["__custom", "＋ 自訂"]].map(([val, label]) =>
+    `<label><input type="radio" name="tag" value="${esc(val)}"${val === pick ? " checked" : ""}>${esc(label)}</label>`
+  ).join("");
+  $("#customSpeakingTagBox").hidden = pick !== "__custom";
+}
+
 function renderSpeakingFilters() {
-  const tags = [...new Set([...SPEAKING_TAGS, ...speakingPhrases.map(p => p.tag).filter(Boolean)])];
+  const tags = speakingTagList();
   if (speakingFilter !== "ALL" && !tags.includes(speakingFilter)) speakingFilter = "ALL";
   const items = [["ALL", "全部"], ...tags.map(t => [t, t])];
   $("#speakingFilters").innerHTML = items.map(([val, label]) =>
@@ -926,8 +935,10 @@ $("#speakingForm").onsubmit = async e => {
       flash($("#speakingMsg"), `✓ 已加入「${r.tag}」：${r.pattern}`);
       e.target.elements.pattern.value = "";
       e.target.elements.meaning.value = "";
-      e.target.elements.pattern.focus();
+      e.target.elements.customTag.value = "";
       await loadSpeaking();
+      renderSpeakingTagSeg(r.tag);
+      e.target.elements.pattern.focus();
     } catch (err) { flash($("#speakingMsg"), err.message, true); }
   });
 };
