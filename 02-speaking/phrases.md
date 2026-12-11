@@ -52,3 +52,4 @@
 | 團隊領導 | adapt to changing circumstances on the fly | 隨機應變 |
 | 團隊領導 | keep everyone on the same page | 讓大家保持共識 |
 | 團隊領導 | communication is key | 溝通是關鍵 |
+| 團隊領導 | lead by example | 以身作則 |
