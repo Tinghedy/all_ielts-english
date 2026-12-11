@@ -1834,3 +1834,8 @@
   - 🔤 /dʒɪmˈneɪ.zi.əm/
   - 💡 n. 體育館，健身房（通常指室內運動場地）
   - 📝 The university plans to build a new gymnasium for students to stay healthy. (這所大學計畫建造一座新的體育館供學生保持健康。)
+- AI boom
+  - ✏️ 原寫：Ai boom｜AI（人工智慧）的縮寫通常需全大寫。
+  - 🔤 /eɪ ˈaɪ buːm/
+  - 💡 n. 人工智慧熱潮（指 AI 技術迅速發展與普及的時期，常搭配 experience、witness 等動詞）
+  - 📝 The rapid AI boom has drastically transformed the modern job market. (人工智慧的快速熱潮已經徹底改變了現代就業市場。)
