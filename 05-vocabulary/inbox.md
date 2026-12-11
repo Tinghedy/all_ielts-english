@@ -1843,3 +1843,7 @@
   - 🔤 /ˈmɪt.ɪ.ɡeɪt/
   - 💡 vt. 緩解，減輕（常搭配 risk、impact、damage 等負面事物）
   - 📝 Governments must take immediate action to mitigate the severe effects of climate change. (政府必須採取立即行動來減輕氣候變遷的嚴重影響。)
+- ease traffic congestion
+  - 🔤 /iːz ˈtræf.ɪk kənˈdʒes.tʃən/
+  - 💡 動詞片語，意指「緩解交通擁塞」，常用於 IELTS 寫作 Task 2 討論交通問題與解決方案。
+  - 📝 Developing an efficient public transport system is essential to ease traffic congestion in major cities. (建立高效的大眾運輸系統對於緩解大城市中的交通擁塞至關重要。)
