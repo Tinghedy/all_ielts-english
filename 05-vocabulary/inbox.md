@@ -1785,3 +1785,7 @@
   - 🔤 /ˈlæn(d).skeɪp/
   - 💡 n. 風景、地景；（尤指政治或經濟等）形勢、領域（常搭配 economic/political landscape）
   - 📝 Rapid technological advancements are reshaping the modern economic landscape. (科技的快速進步正在重塑現代經濟格局。)
+- portrait and landscape
+  - 🔤 /ˈpɔː.trɪt ænd ˈlænd.skeɪp/
+  - 💡 n. 橫向與直向（指螢幕顯示方向或紙張版面配置，常用於設計與攝影）
+  - 📝 The document can be viewed in both portrait and landscape modes. (文件可以直向或橫向兩種模式檢視。)
