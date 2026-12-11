@@ -1809,3 +1809,7 @@
   - 🔤 /ˈdel.ɪ.ɡeɪt tɑːsks/
   - 💡 v. 分派，委任（指將權力或任務交給他人執行，常用搭配為 delegate tasks / authority to someone）
   - 📝 Managers must learn how to delegate tasks effectively to avoid burnout. (經理們必須學會如何有效地分配任務以免過勞。)
+- take sth into consideration 將…納入考量
+  - 🔤 /teɪk ˈsʌm.θɪŋ ˈɪn.tu kənˌsɪd.əˈreɪ.ʃən/
+  - 💡 phr. 將……納入考量 (consider sth)
+  - 📝 When designing the new curriculum, the university must take students' feedback into consideration. (當設計新課程時，大學必須將學生的回饋納入考量。)
