@@ -1781,3 +1781,7 @@
   - 🔤 /ˈpɔː.trɪt/
   - 💡 n. 肖像、畫像、半身照（常指繪畫、攝影或文學描寫）
   - 📝 The museum recently acquired a rare 17th-century portrait of the queen. (博物館最近收購了一幅罕見的十七世紀女王肖像畫。)
+- landscape
+  - 🔤 /ˈlæn(d).skeɪp/
+  - 💡 n. 風景、地景；（尤指政治或經濟等）形勢、領域（常搭配 economic/political landscape）
+  - 📝 Rapid technological advancements are reshaping the modern economic landscape. (科技的快速進步正在重塑現代經濟格局。)
