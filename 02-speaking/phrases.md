@@ -59,3 +59,4 @@
 | 團隊領導 | step up to the plate | 挺身而出、勇於承擔 |
 | 團隊領導 | take a backseat | 退居幕後 |
 | 團隊領導 | bounce ideas off someone | 和某人交換想法 |
+| 團隊領導 | rally the team | 凝聚團隊向心力 |
