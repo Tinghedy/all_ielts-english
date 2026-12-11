@@ -1821,3 +1821,7 @@
   - 🔤 /ˌfɔː.wədˈlʊk.ɪŋ ˈvɪʒ.ən/
   - 💡 forward-looking (adj.) 具有前瞻性的、具遠見的，常與 vision 或 strategy 搭配使用。
   - 📝 A successful business requires a forward-looking vision to navigate future market uncertainties. (一個成功的企業需要前瞻性的願景來應對未來市場的不確定性。)
+- alienate team members
+  - 🔤 /ˈeɪ.li.ə.neɪt ˈtiːm ˈmem.bəz/
+  - 💡 v. 使疏遠，離間（常與 from 搭配，指讓某人變得不友善或疏離）
+  - 📝 Managers who fail to listen to their staff often alienate team members. (未能傾聽員工心聲的管理者經常會使團隊成員疏離。)
