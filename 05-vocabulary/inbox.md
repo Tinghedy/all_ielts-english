@@ -1813,3 +1813,7 @@
   - 🔤 /teɪk ˈsʌm.θɪŋ ˈɪn.tu kənˌsɪd.əˈreɪ.ʃən/
   - 💡 phr. 將……納入考量 (consider sth)
   - 📝 When designing the new curriculum, the university must take students' feedback into consideration. (當設計新課程時，大學必須將學生的回饋納入考量。)
+- spark conflicts 引發衝突
+  - 🔤 /spɑːk ˈkɒn.flɪkts/
+  - 💡 v. 引發、觸發衝突（常用於意見分歧、爭端或社會問題的開端，搭配詞如 spark a debate/controversy）
+  - 📝 Changes to the company policy sparked conflicts among employees. (公司政策的改變在員工之間引發了衝突。)
