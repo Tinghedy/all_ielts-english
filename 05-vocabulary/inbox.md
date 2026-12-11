@@ -1825,3 +1825,7 @@
   - 🔤 /ˈeɪ.li.ə.neɪt ˈtiːm ˈmem.bəz/
   - 💡 v. 使疏遠，離間（常與 from 搭配，指讓某人變得不友善或疏離）
   - 📝 Managers who fail to listen to their staff often alienate team members. (未能傾聽員工心聲的管理者經常會使團隊成員疏離。)
+- flatten the hierarchy
+  - 🔤 /ˈflæt.ən ðə ˈhaɪə.rɑː.ki/
+  - 💡 動詞片語，指「扁平化層級」，常用於商業管理，指減少組織內的中間管理層以提高效率。
+  - 📝 Many modern companies try to flatten the hierarchy to improve internal communication. (許多現代公司試圖扁平化組織層級以改善內部溝通。)
