@@ -71,3 +71,4 @@
 | 購物 | Hold their value | 保值 |
 | 對比過去與現在 | Over time | 隨著時間流逝 |
 | 習慣 | Relive stress | 放鬆 |
+| 習慣 | Take my mind off sth. | 忘卻事情 |
