@@ -1875,3 +1875,8 @@
   - 🔤 /təˈwɔːdz ðə ˌend əv ðə ˈmʌnθ/
   - 💡 n. 月底（固定片語，通常用 the end of the month）
   - 📝 Employees usually submit their monthly reports towards the end of the month. (員工通常在月底前提交月度報告。)
+- swap out towards the end of the month
+  - ✏️ 原寫：swap outtowards the end of month｜片語缺少了定冠詞 the，應修正為 towards the end of the month。
+  - 🔤 /swɒp aʊt/
+  - 💡 v. ph. (phrasal verb) 置換、替換，指用一個東西換掉另一個舊的或不需要的東西（常用搭配：swap out A for B）。
+  - 📝 The company decided to swap out the outdated computer systems towards the end of the month. (公司決定在月底前汰換過時的電腦系統。)
