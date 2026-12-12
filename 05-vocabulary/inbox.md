@@ -1880,3 +1880,7 @@
   - 🔤 /swɒp aʊt/
   - 💡 v. ph. (phrasal verb) 置換、替換，指用一個東西換掉另一個舊的或不需要的東西（常用搭配：swap out A for B）。
   - 📝 The company decided to swap out the outdated computer systems towards the end of the month. (公司決定在月底前汰換過時的電腦系統。)
+- swap out
+  - 🔤 /swɒp aʊt/
+  - 💡 phrv. 更換，替換（指用新或不同的東西替換舊物，常搭配具體物品）
+  - 📝 The company decided to swap out its old servers for more energy-efficient models. (這家公司決定將舊伺服器更換為更節能的型號。)
