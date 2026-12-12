@@ -1902,3 +1902,7 @@
   - 🔤 /əˈtrɛn ˈraɪd/
   - 💡 train ride (n.) 火車行程，指搭乘火車的一段旅程。
   - 📝 The daily train ride gives me time to read before I reach the office. (每天搭火車的通勤時間讓我在抵達辦公室前有時間閱讀。)
+- the color +顏色名稱
+  - 🔤 /ˈkʌl.ər/
+  - 💡 n. 物體的色彩或顏料，常用於描述視覺外觀 (搭配詞: bright color, color scheme)
+  - 📝 The color of the new learning management system interface can be customized to reduce eye strain. (新學習管理系統介面的顏色可以自定義以減少眼睛疲勞。)
