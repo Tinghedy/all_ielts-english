@@ -1870,3 +1870,8 @@
   - 🔤 /ɒn ə taɪt ˈbʌdʒɪt/
   - 💡 ph. 經費拮据的、預算吃緊的（常用於形容詞片語，be on a tight budget）
   - 📝 Many university students have to live on a tight budget while studying abroad. (許多大學生在國外求學期間必須過著預算吃緊的生活。)
+- towards the end of the month
+  - ✏️ 原寫：towards the end of month｜表示「在...月底」時，end 後面通常需要加定冠詞 the。
+  - 🔤 /təˈwɔːdz ðə ˌend əv ðə ˈmʌnθ/
+  - 💡 n. 月底（固定片語，通常用 the end of the month）
+  - 📝 Employees usually submit their monthly reports towards the end of the month. (員工通常在月底前提交月度報告。)
