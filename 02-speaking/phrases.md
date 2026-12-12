@@ -67,3 +67,4 @@
 | 表達偏好／原因 | Lean towards 名詞 | 比較偏好 |
 | 物品形容詞 | Timeless | 不退流行 |
 | 物品形容詞 | Represent a Status symbol | 身份象徵 |
+| 購物 | High-end | 高級 |
