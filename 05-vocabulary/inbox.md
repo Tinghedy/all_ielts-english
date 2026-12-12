@@ -1897,3 +1897,8 @@
   - 🔤 /ˈteɪk ən treɪn/
   - 💡 take a train (phr.) 搭火車，常用於日常通勤或旅行情境。
   - 📝 Many commuters prefer taking a train to avoid heavy traffic congestion during rush hour. (許多通勤族偏好搭火車，以避開尖峰時刻嚴重的交通堵塞。)
+- on a train ride
+  - ✏️ 原寫：on a riding train｜「騎乘」火車不符合英文習慣，通常會說搭火車的旅程 train ride 或直接說 on a train。
+  - 🔤 /əˈtrɛn ˈraɪd/
+  - 💡 train ride (n.) 火車行程，指搭乘火車的一段旅程。
+  - 📝 The daily train ride gives me time to read before I reach the office. (每天搭火車的通勤時間讓我在抵達辦公室前有時間閱讀。)
