@@ -1906,3 +1906,7 @@
   - 🔤 /ˈkʌl.ər/
   - 💡 n. 物體的色彩或顏料，常用於描述視覺外觀 (搭配詞: bright color, color scheme)
   - 📝 The color of the new learning management system interface can be customized to reduce eye strain. (新學習管理系統介面的顏色可以自定義以減少眼睛疲勞。)
+- constraints
+  - 🔤 /kənˈstreɪnts/
+  - 💡 n. 限制，約束；常搭配 financial constraints (財務限制) 或 time constraints (時間限制) 使用。
+  - 📝 Researchers often face financial constraints when conducting large-scale studies. (研究人員在進行大規模研究時，經常面臨資金限制。)
