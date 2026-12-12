@@ -1888,3 +1888,7 @@
   - 🔤 /hoʊld ðɛər ˈvæl.juː/
   - 💡 phr. 保值，指資產、物品等隨時間推移不貶值（常搭配 property, luxury goods 等）
   - 📝 Investing in high-quality real estate is a smart choice because these properties tend to hold their value over time. (投資高品質的不動產是個明智的選擇，因為這些房產往往能隨著時間保值。)
+- ticking sound
+  - 🔤 /ˈtɪk.ɪŋ saʊnd/
+  - 💡 n. 滴答聲（指時鐘或機械運作發出的規律聲音）
+  - 📝 The ticking sound of the old clock in the quiet library helped me focus on my studies. (安靜圖書館裡舊時鐘的滴答聲幫助我專注於學業。)
