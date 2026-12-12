@@ -1892,3 +1892,8 @@
   - 🔤 /ˈtɪk.ɪŋ saʊnd/
   - 💡 n. 滴答聲（指時鐘或機械運作發出的規律聲音）
   - 📝 The ticking sound of the old clock in the quiet library helped me focus on my studies. (安靜圖書館裡舊時鐘的滴答聲幫助我專注於學業。)
+- taking a train
+  - ✏️ 原寫：riding train｜搭乘大眾運輸工具通常使用動詞 take，且 train 為可數名詞，需加上冠詞 a。
+  - 🔤 /ˈteɪk ən treɪn/
+  - 💡 take a train (phr.) 搭火車，常用於日常通勤或旅行情境。
+  - 📝 Many commuters prefer taking a train to avoid heavy traffic congestion during rush hour. (許多通勤族偏好搭火車，以避開尖峰時刻嚴重的交通堵塞。)
