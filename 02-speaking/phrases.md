@@ -72,3 +72,4 @@
 | 對比過去與現在 | Over time | 隨著時間流逝 |
 | 習慣 | Relive stress | 放鬆 |
 | 習慣 | Take my mind off sth. | 忘卻事情 |
+| 習慣 | Leave my worries behind | 不去擔憂 |
