@@ -1865,3 +1865,8 @@
   - 🔤 /steɪ ɒn tɒp ɒv/
   - 💡 (phr.) 掌握、隨時了解（形勢、資訊等），常搭配 sth. 使用。
   - 📝 University students need to stay on top of their assignments to avoid falling behind. (大學生需要隨時掌握作業進度，以免落後。)
+- on a tight budget
+  - ✏️ 原寫：on a tight budgets｜「budget」在此處為可數名詞單數，前面有「a」修飾，所以不可加複數字尾「s」。
+  - 🔤 /ɒn ə taɪt ˈbʌdʒɪt/
+  - 💡 ph. 經費拮据的、預算吃緊的（常用於形容詞片語，be on a tight budget）
+  - 📝 Many university students have to live on a tight budget while studying abroad. (許多大學生在國外求學期間必須過著預算吃緊的生活。)
