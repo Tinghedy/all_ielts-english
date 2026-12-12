@@ -1884,3 +1884,7 @@
   - 🔤 /swɒp aʊt/
   - 💡 phrv. 更換，替換（指用新或不同的東西替換舊物，常搭配具體物品）
   - 📝 The company decided to swap out its old servers for more energy-efficient models. (這家公司決定將舊伺服器更換為更節能的型號。)
+- hold their value
+  - 🔤 /hoʊld ðɛər ˈvæl.juː/
+  - 💡 phr. 保值，指資產、物品等隨時間推移不貶值（常搭配 property, luxury goods 等）
+  - 📝 Investing in high-quality real estate is a smart choice because these properties tend to hold their value over time. (投資高品質的不動產是個明智的選擇，因為這些房產往往能隨著時間保值。)
