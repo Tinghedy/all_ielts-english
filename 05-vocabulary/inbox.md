@@ -1859,3 +1859,9 @@
   - 🔤 /teɪk ðə ˈbʊl.ɪt treɪn/
   - 💡 phr. 搭乘子彈列車（高鐵），常與 catch 或 ride 替換使用。
   - 📝 Many commuters take the bullet train to work every day to save time. (許多通勤族每天搭乘高鐵上班以節省時間。)
+
+## 2026-12-12
+- stay on top of
+  - 🔤 /steɪ ɒn tɒp ɒv/
+  - 💡 (phr.) 掌握、隨時了解（形勢、資訊等），常搭配 sth. 使用。
+  - 📝 University students need to stay on top of their assignments to avoid falling behind. (大學生需要隨時掌握作業進度，以免落後。)
