@@ -84,3 +84,4 @@
 | 習慣 | break the habit of ... | 改掉……的習慣 |
 | 習慣 | get accustomed to ... | 習慣於某事 |
 | 習慣 | remodel my lifestyle | 重塑生活方式 |
+| 習慣 | phase something out | 逐步淘汰某物 |
