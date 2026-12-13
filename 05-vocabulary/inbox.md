@@ -1916,3 +1916,7 @@
   - 🔤 /bæk ðen/
   - 💡 ph. (片語) 那時候、當時，常指過去某一特定時期
   - 📝 Back then, people relied heavily on traditional libraries for research. (那時候，人們做研究非常依賴傳統圖書館。)
+- social setting
+  - 🔤 /ˈsəʊ.ʃəl ˈset.ɪŋ/
+  - 💡 名詞，社交場合，指人們聚在一起互動的環境或情況（常用搭配：in a social setting）。
+  - 📝 Many people find it difficult to start a conversation in a formal social setting. (許多人發現在正式的社交場合中很難展開對話。)
