@@ -89,3 +89,4 @@
 | 習慣 | reap the benefits | 收穫好處，獲得回報 |
 | 習慣 | a smooth transition | 平穩過渡 |
 | 習慣 | give ... a complete overhaul | 徹底改造…… |
+| 習慣 | a watershed moment | 分水嶺，轉折點 |
