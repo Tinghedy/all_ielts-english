@@ -76,3 +76,4 @@
 | 職業 | My career path has shifted. | 職業道路改變 |
 | 職業 | interact with people from all walks of life | 與各行各業的人互動 |
 | 職業 | I'm adaptable to different social settings. | 我很能適應不同的社交場合。 |
+| 習慣 | turn over a new leaf | 改過自新，重新開始 |
