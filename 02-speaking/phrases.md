@@ -91,3 +91,4 @@
 | 習慣 | give ... a complete overhaul | 徹底改造…… |
 | 習慣 | a watershed moment | 分水嶺，轉折點 |
 | 犯罪 | Young offenders shouldn't receive the same punishment as adults. | 年輕罪犯不應該受到與成年人相同的懲罰。 |
+| 犯罪 | How the government deal with juvenile crime is a controversial issue. | 政府如何處理青少年犯罪是一個具爭議性的問題 |
