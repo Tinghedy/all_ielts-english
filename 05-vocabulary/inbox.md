@@ -1937,3 +1937,7 @@
   - 🔤 /ˈdʒuː.vən.aɪl/
   - 💡 adj. 青少年的；幼稚的；n. 青少年 (尤指未成年犯罪者)
   - 📝 Juvenile delinquency is a growing concern in many urban areas. (青少年犯罪在許多都市地區是日益嚴重的問題。)
+- hazardous
+  - 🔤 /ˈhæz.ə.dəs/
+  - 💡 adj. 有害的、危險的，常指對健康或環境造成潛在威脅（搭配詞：hazardous waste / materials）。
+  - 📝 Rapid industrialization has led to the illegal dumping of hazardous waste into local rivers. (工業化的迅速發展導致有害廢棄物被非法傾倒進當地河流中。)
