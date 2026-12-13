@@ -87,3 +87,4 @@
 | 習慣 | phase something out | 逐步淘汰某物 |
 | 習慣 | adopt a new approach to ... | 採納新方法 |
 | 習慣 | reap the benefits | 收穫好處，獲得回報 |
+| 習慣 | a smooth transition | 平穩過渡 |
