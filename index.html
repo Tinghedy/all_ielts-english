@@ -47,7 +47,7 @@
   button.primary { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 6px;
     padding: 9px 18px; font: inherit; font-weight: 600; cursor: pointer; }
   button.primary:disabled { opacity: .5; cursor: wait; }
-  .msg { font-size: 14px; margin-right: auto; }
+  .msg { font-size: 14px; margin-right: auto; white-space: pre-line; }
   .msg.err { color: var(--warn); }
   .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
   .hint a { color: var(--accent); }
@@ -325,6 +325,22 @@ const NOTE_SCHEMA = {
 };
 const TRANSLATE_SCHEMA = { type: "OBJECT", properties: { meaning: { type: "STRING" } }, required: ["meaning"] };
 
+// 口語常用：送出前校正英文句型
+const CORRECT_PROMPT = `你是台灣 IELTS 考生的英文助教。考生輸入一個雅思口說常用的英文句型 / 片語 / 句子，可能有拼字或文法錯誤。
+規則：只修正真正的拼字、文法、用字錯誤，不要改寫風格、不要換同義字；保留 ...、sth、sb、/ 等空位符號與原本的標點風格；沒錯就原樣回傳。
+請回傳 JSON：
+- corrected：修正後的英文句型。
+- changed：有沒有修改（true / false）。
+- explanation：若有修改，用繁體中文一句話說明錯在哪；沒修改則空字串。
+
+英文句型：
+`;
+const CORRECT_SCHEMA = {
+  type: "OBJECT",
+  properties: { corrected: { type: "STRING" }, changed: { type: "BOOLEAN" }, explanation: { type: "STRING" } },
+  required: ["corrected", "changed", "explanation"],
+};
+
 // 主模型失敗時依序改用（gemini-2.5-* 已下架，2026-12 確認以下可用）
 const GEMINI_FALLBACKS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-latest"];
 
@@ -421,17 +437,31 @@ async function askAI(text) {
   return { ai: null };
 }
 
-// 英文句型 → 中文語意；沒設定 AI 回傳空字串
-async function translatePattern(text) {
+// 先 Gemini 再 Groq，回傳 JSON 物件；沒設定 AI 回傳 null
+async function askJSON(text, prompt, schema) {
   let geminiErr;
   try {
-    const ai = await askGemini(text, TRANSLATE_PROMPT, TRANSLATE_SCHEMA);
-    if (ai) return String(ai.meaning || "").trim();
+    const ai = await askGemini(text, prompt, schema);
+    if (ai) return ai;
   } catch (e) { geminiErr = e; }
-  const ai = await askGroq(text, TRANSLATE_PROMPT);
-  if (ai) return String(ai.meaning || "").trim();
+  const ai = await askGroq(text, prompt);
+  if (ai) return ai;
   if (geminiErr) throw geminiErr;
-  return "";
+  return null;
+}
+
+// 英文句型 → 中文語意；沒設定 AI 回傳空字串
+async function translatePattern(text) {
+  const ai = await askJSON(text, TRANSLATE_PROMPT, TRANSLATE_SCHEMA);
+  return ai ? String(ai.meaning || "").trim() : "";
+}
+
+// 校正英文句型；回傳 { text, why }，沒改就 text 等於原文
+async function correctPattern(text) {
+  const ai = await askJSON(text, CORRECT_PROMPT, CORRECT_SCHEMA);
+  const fixed = cell(String(ai?.corrected || "").split(/\s+/).filter(Boolean).join(" "));
+  if (!fixed || fixed === text) return { text, why: "" };
+  return { text: fixed, why: cell(String(ai.explanation || "")) };
 }
 
 // ================= Markdown 處理（格式與 CLAUDE.md 規則一致） =================
@@ -632,11 +662,13 @@ function parseSpeakingPhrases(text) {
 
 async function addSpeakingPhrase(d) {
   const tag = cell(d.tag === "__custom" ? d.customTag : d.tag);
-  const pattern = cell(d.pattern);
+  const original = cell(d.pattern);
   const meaning = cell(d.meaning);
   if (!tag) throw new Error("請選擇或輸入情境／功能標籤");
-  if (!pattern) throw new Error("請輸入英文句型");
+  if (!original) throw new Error("請輸入英文句型");
   if (!meaning) throw new Error("請輸入中文語意");
+  let pattern = original, why = "", aiError = "";
+  try { ({ text: pattern, why } = await correctPattern(original)); } catch (e) { aiError = e.message; }  // AI 失敗照原文存
   const row = "| " + [tag, pattern, meaning].join(" | ") + " |";
   const existing = await store.read(SPEAKING_PHRASES);
   let lines;
@@ -649,7 +681,7 @@ async function addSpeakingPhrase(d) {
     lines = ["# 口語常用句型庫", "", "> 依溝通目的整理的雅思口說高頻句型骨架", "", SPEAKING_HEADER, "|---|---|---|", row];
   }
   await store.write(SPEAKING_PHRASES, save(lines), `口語常用：${pattern.slice(0, 40)}`);
-  return { tag, pattern, meaning };
+  return { tag, pattern, meaning, original, why, aiError };
 }
 
 // ================= 發音 =================
@@ -973,11 +1005,14 @@ $("#speakingQ").oninput = renderSpeaking;
 $("#speakingForm").onsubmit = async e => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(e.target));
-  flash($("#speakingMsg"), "存檔中…");
+  flash($("#speakingMsg"), "校正並存檔中…");
   await busy(e.target.querySelector("button"), async () => {
     try {
       const r = await addSpeakingPhrase(f);
-      flash($("#speakingMsg"), `✓ 已加入「${r.tag}」：${r.pattern}`);
+      let msg = `✓ 已加入「${r.tag}」：${r.pattern}`;
+      if (r.pattern !== r.original) msg += `\n✏️ 已校正，原寫：${r.original}` + (r.why ? `｜${r.why}` : "");
+      else if (r.aiError) msg += `（自動校正失敗，照原文存：${r.aiError}）`;
+      flash($("#speakingMsg"), msg);
       e.target.elements.pattern.value = "";
       e.target.elements.meaning.value = "";
       e.target.elements.meaning.dataset.auto = "";
