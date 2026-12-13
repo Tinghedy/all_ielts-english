@@ -1933,3 +1933,7 @@
   - 🔤 /plʌndʒ/
   - 💡 v. 暴跌，急降（指數量或價格等急速下降，常搭配 into）
   - 📝 Stock prices experienced a sharp plunge following the unexpected economic report. (由於突如其來的經濟報告，股價經歷了急劇暴跌。)
+- juvenile
+  - 🔤 /ˈdʒuː.vən.aɪl/
+  - 💡 adj. 青少年的；幼稚的；n. 青少年 (尤指未成年犯罪者)
+  - 📝 Juvenile delinquency is a growing concern in many urban areas. (青少年犯罪在許多都市地區是日益嚴重的問題。)
