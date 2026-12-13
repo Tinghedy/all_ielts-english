@@ -1945,3 +1945,7 @@
   - 🔤 /ˈʌpˌbrɪŋ.ɪŋ/
   - 💡 n. 養育、教養（指父母或家庭環境對小孩的培育過程）
   - 📝 A strict upbringing can sometimes make children more resilient when facing challenges. (嚴格的教養有時能讓孩子在面對挑戰時更有韌性。)
+- overhaul
+  - 🔤 /ˈəʊ.və.hɔːl/
+  - 💡 n. / v. 徹底檢修、大修、改革（動詞常指對系統或機器進行全面改造）
+  - 📝 The government plans to implement a major overhaul of the educational system next year. (政府計劃明年對教育體系進行重大改革。)
