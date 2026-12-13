@@ -85,3 +85,4 @@
 | 習慣 | get accustomed to ... | 習慣於某事 |
 | 習慣 | remodel my lifestyle | 重塑生活方式 |
 | 習慣 | phase something out | 逐步淘汰某物 |
+| 習慣 | adopt a new approach to ... | 採納新方法 |
