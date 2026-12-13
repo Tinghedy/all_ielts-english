@@ -1929,3 +1929,7 @@
   - 🔤 /ɒn ə taɪt ˈbʌdʒ.ɪt/
   - 💡 phr. 預算吃緊，經費有限（形容詞片語，常搭配動詞 live on 或 be on）
   - 📝 Many university students live on a tight budget while studying away from home. (許多大學生離家求學時過着預算吃緊的生活。)
+- plunge
+  - 🔤 /plʌndʒ/
+  - 💡 v. 暴跌，急降（指數量或價格等急速下降，常搭配 into）
+  - 📝 Stock prices experienced a sharp plunge following the unexpected economic report. (由於突如其來的經濟報告，股價經歷了急劇暴跌。)
