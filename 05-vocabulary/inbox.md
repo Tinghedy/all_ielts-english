@@ -1941,3 +1941,7 @@
   - 🔤 /ˈhæz.ə.dəs/
   - 💡 adj. 有害的、危險的，常指對健康或環境造成潛在威脅（搭配詞：hazardous waste / materials）。
   - 📝 Rapid industrialization has led to the illegal dumping of hazardous waste into local rivers. (工業化的迅速發展導致有害廢棄物被非法傾倒進當地河流中。)
+- upbringing
+  - 🔤 /ˈʌpˌbrɪŋ.ɪŋ/
+  - 💡 n. 養育、教養（指父母或家庭環境對小孩的培育過程）
+  - 📝 A strict upbringing can sometimes make children more resilient when facing challenges. (嚴格的教養有時能讓孩子在面對挑戰時更有韌性。)
