@@ -1925,3 +1925,7 @@
   - 🔤 /stræpt fɔːr kæʃ/
   - 💡 phr. 手頭緊的、缺現金的（常作表語，形容財務拮据）
   - 📝 Many university students find themselves strapped for cash due to rising living costs. (許多大學生發現由於生活費上漲而手頭緊迫。)
+- on a tight budget
+  - 🔤 /ɒn ə taɪt ˈbʌdʒ.ɪt/
+  - 💡 phr. 預算吃緊，經費有限（形容詞片語，常搭配動詞 live on 或 be on）
+  - 📝 Many university students live on a tight budget while studying away from home. (許多大學生離家求學時過着預算吃緊的生活。)
