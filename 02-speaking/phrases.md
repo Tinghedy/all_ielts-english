@@ -80,3 +80,4 @@
 | 習慣 | make a conscious effort to ... | 有意識地努力去…… |
 | 習慣 | take the plunge | 果斷採取行動 |
 | 習慣 | step out of my comfort zone | 走出舒適圈 |
+| 習慣 | wipe the slate clean | 重新開始，一筆勾銷 |
