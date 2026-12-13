@@ -1910,3 +1910,9 @@
   - 🔤 /kənˈstreɪnts/
   - 💡 n. 限制，約束；常搭配 financial constraints (財務限制) 或 time constraints (時間限制) 使用。
   - 📝 Researchers often face financial constraints when conducting large-scale studies. (研究人員在進行大規模研究時，經常面臨資金限制。)
+
+## 2026-12-13
+- back then
+  - 🔤 /bæk ðen/
+  - 💡 ph. (片語) 那時候、當時，常指過去某一特定時期
+  - 📝 Back then, people relied heavily on traditional libraries for research. (那時候，人們做研究非常依賴傳統圖書館。)
