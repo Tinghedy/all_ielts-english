@@ -1920,3 +1920,8 @@
   - 🔤 /ˈsəʊ.ʃəl ˈset.ɪŋ/
   - 💡 名詞，社交場合，指人們聚在一起互動的環境或情況（常用搭配：in a social setting）。
   - 📝 Many people find it difficult to start a conversation in a formal social setting. (許多人發現在正式的社交場合中很難展開對話。)
+- strapped for cash
+  - ✏️ 原寫：strap for cash｜形容詞片語固定搭配應為 strapped for cash，過去分詞表處於缺錢的狀態。
+  - 🔤 /stræpt fɔːr kæʃ/
+  - 💡 phr. 手頭緊的、缺現金的（常作表語，形容財務拮据）
+  - 📝 Many university students find themselves strapped for cash due to rising living costs. (許多大學生發現由於生活費上漲而手頭緊迫。)
