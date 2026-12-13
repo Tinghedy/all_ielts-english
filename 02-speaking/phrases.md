@@ -82,3 +82,4 @@
 | 習慣 | step out of my comfort zone | 走出舒適圈 |
 | 習慣 | wipe the slate clean | 重新開始，一筆勾銷 |
 | 習慣 | break the habit of ... | 改掉……的習慣 |
+| 習慣 | get accustomed to ... | 習慣於某事 |
