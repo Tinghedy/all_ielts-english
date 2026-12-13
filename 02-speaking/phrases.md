@@ -74,3 +74,4 @@
 | 習慣 | Take my mind off sth. | 忘卻事情 |
 | 習慣 | Leave my worries behind | 不去擔憂 |
 | 職業 | My career path has shifted. | 職業道路改變 |
+| 職業 | interact with people from all walks of life | 與各行各業的人互動 |
