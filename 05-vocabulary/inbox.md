@@ -1949,3 +1949,7 @@
   - 🔤 /ˈəʊ.və.hɔːl/
   - 💡 n. / v. 徹底檢修、大修、改革（動詞常指對系統或機器進行全面改造）
   - 📝 The government plans to implement a major overhaul of the educational system next year. (政府計劃明年對教育體系進行重大改革。)
+- 禮儀 禮貌 英文
+  - 🔤 /ˈet.ɪ.ket/
+  - 💡 禮貌/禮儀 (n.) 指社會交往中的禮節與得體舉止，常用複數形 manners 或可數名詞 etiquette。
+  - 📝 Good table manners and business etiquette are essential for international students and professionals. (良好的餐桌禮儀與商務禮節對國際學生和專業人士來說至關重要。)
