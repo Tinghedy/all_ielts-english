@@ -311,20 +311,27 @@ const GEMINI_PROMPT = `你是台灣 IELTS 考生的英文助教。考生隨手�
 考生的筆記：
 `;
 
+// 口語常用：英文句型 → 中文語意
+const TRANSLATE_PROMPT = `你是台灣 IELTS 考生的英文助教。請把下面這個雅思口說常用的英文句型 / 片語，翻成自然的台灣繁體中文口語，保留語氣；句型裡的 ... 或 sth / sb 等空位用「……」表示。
+請回傳 JSON：
+- meaning：中文語意，一行、精簡，不要加解釋或引號。
+
+英文句型：
+`;
+const NOTE_SCHEMA = {
+  type: "OBJECT",
+  properties: { corrected: { type: "STRING" }, changed: { type: "BOOLEAN" }, explanation: { type: "STRING" }, gloss: { type: "STRING" }, ipa: { type: "STRING" }, example: { type: "STRING" } },
+  required: ["corrected", "changed", "explanation", "gloss", "ipa", "example"],
+};
+const TRANSLATE_SCHEMA = { type: "OBJECT", properties: { meaning: { type: "STRING" } }, required: ["meaning"] };
+
 // 主模型失敗時依序改用（gemini-2.5-* 已下架，2026-12 確認以下可用）
 const GEMINI_FALLBACKS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-latest"];
 
-async function askGemini(text) {
+async function askGemini(text, prompt = GEMINI_PROMPT, schema = NOTE_SCHEMA) {
   const body = {
-    contents: [{ parts: [{ text: GEMINI_PROMPT + text }] }],
-    generationConfig: {
-      responseMimeType: "application/json",
-      responseSchema: {
-        type: "OBJECT",
-        properties: { corrected: { type: "STRING" }, changed: { type: "BOOLEAN" }, explanation: { type: "STRING" }, gloss: { type: "STRING" }, ipa: { type: "STRING" }, example: { type: "STRING" } },
-        required: ["corrected", "changed", "explanation", "gloss", "ipa", "example"],
-      },
-    },
+    contents: [{ parts: [{ text: prompt + text }] }],
+    generationConfig: { responseMimeType: "application/json", responseSchema: schema },
   };
   if (!CONFIG.gemini) return null;
   // 模型過載（503）、限流（429）、找不到（404）時自動換下一個模型
@@ -363,11 +370,11 @@ async function askGemini(text) {
 
 const GROQ_FALLBACKS = ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "qwen/qwen3-32b"];
 
-async function askGroq(text) {
+async function askGroq(text, prompt0 = GEMINI_PROMPT) {
   if (!CONFIG.groq) return null;
   const first = CONFIG.groqModel || (MODE === "local" ? null : GROQ_FALLBACKS[0]);
   const models = [...new Set([first, ...GROQ_FALLBACKS])];
-  const prompt = GEMINI_PROMPT.replace("請回傳 JSON：", "請只回傳一個 JSON 物件，欄位如下：") + text;
+  const prompt = prompt0.replace("請回傳 JSON：", "請只回傳一個 JSON 物件，欄位如下：") + text;
   let lastErr;
   for (const model of models) {
     const body = { model, messages: [{ role: "user", content: prompt }], response_format: { type: "json_object" }, temperature: 0.3 };
@@ -387,6 +394,7 @@ async function askGroq(text) {
     } finally { clearTimeout(timer); }
     if (r.ok) {
       const out = JSON.parse(j.choices[0].message.content);
+      if (prompt0 !== GEMINI_PROMPT) return out;
       out.changed = out.changed === true || out.changed === "true";
       for (const k of ["corrected", "explanation", "gloss", "ipa", "example"]) out[k] = String(out[k] ?? "");
       if (!out.corrected) out.corrected = text;
@@ -411,6 +419,19 @@ async function askAI(text) {
   } catch (e) { throw new Error((geminiErr ? geminiErr.message + "；" : "") + e.message); }
   if (geminiErr) throw geminiErr;
   return { ai: null };
+}
+
+// 英文句型 → 中文語意；沒設定 AI 回傳空字串
+async function translatePattern(text) {
+  let geminiErr;
+  try {
+    const ai = await askGemini(text, TRANSLATE_PROMPT, TRANSLATE_SCHEMA);
+    if (ai) return String(ai.meaning || "").trim();
+  } catch (e) { geminiErr = e; }
+  const ai = await askGroq(text, TRANSLATE_PROMPT);
+  if (ai) return String(ai.meaning || "").trim();
+  if (geminiErr) throw geminiErr;
+  return "";
 }
 
 // ================= Markdown 處理（格式與 CLAUDE.md 規則一致） =================
@@ -925,6 +946,30 @@ function renderSpeaking() {
 
 $("#speakingQ").oninput = renderSpeaking;
 
+// 英文句型打完（停頓 0.8 秒或離開欄位）自動翻中文語意；使用者自己改過的中文不覆蓋
+{
+  const form = $("#speakingForm");
+  const { pattern, meaning } = form.elements;
+  let timer, lastAsked = "";
+  meaning.oninput = () => { meaning.dataset.auto = ""; };
+  const run = async () => {
+    clearTimeout(timer);
+    const text = pattern.value.trim();
+    if (!text || text === lastAsked) return;
+    if (meaning.value.trim() && !meaning.dataset.auto) return;
+    lastAsked = text;
+    meaning.placeholder = "翻譯中…";
+    try {
+      const zh = await translatePattern(text);
+      if (pattern.value.trim() !== text) return;  // 期間又改了英文，丟掉舊結果
+      if (zh && (!meaning.value.trim() || meaning.dataset.auto)) { meaning.value = zh; meaning.dataset.auto = "1"; }
+    } catch (e) { lastAsked = ""; flash($("#speakingMsg"), "自動翻譯失敗：" + e.message, true); }
+    finally { meaning.placeholder = "對應的中文口語含義與語氣（例如：我是那種……的人）"; }
+  };
+  pattern.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 800); });
+  pattern.addEventListener("blur", run);
+}
+
 $("#speakingForm").onsubmit = async e => {
   e.preventDefault();
   const f = Object.fromEntries(new FormData(e.target));
@@ -935,6 +980,7 @@ $("#speakingForm").onsubmit = async e => {
       flash($("#speakingMsg"), `✓ 已加入「${r.tag}」：${r.pattern}`);
       e.target.elements.pattern.value = "";
       e.target.elements.meaning.value = "";
+      e.target.elements.meaning.dataset.auto = "";
       e.target.elements.customTag.value = "";
       await loadSpeaking();
       renderSpeakingTagSeg(r.tag);
