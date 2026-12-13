@@ -73,3 +73,4 @@
 | 習慣 | Relive stress | 放鬆 |
 | 習慣 | Take my mind off sth. | 忘卻事情 |
 | 習慣 | Leave my worries behind | 不去擔憂 |
+| 職業 | My career path has shifted. | 職業道路改變 |
