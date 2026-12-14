@@ -183,3 +183,4 @@
 | 職業 | work remotely | 遠距工作 |
 | 職業 | a lucrative career | 很賺錢的職業 |
 | 職業 | stifle creativity | 扼殺創造力 |
+| 職業 | a collaborative work environment | 協作型的工作環境 |
