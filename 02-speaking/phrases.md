@@ -123,3 +123,4 @@
 | 環保 | I firmly believe that | 我堅信……（取代 I think） |
 | 環保 | single-use plastic bottles | 一次性塑膠瓶 |
 | 環保 | allocate substantial funding to | 撥出大筆資金給…… |
+| 環保 | pour financial resources into | 把大筆資金投入…… |
