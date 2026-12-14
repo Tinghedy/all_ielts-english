@@ -148,3 +148,4 @@
 | 職業 | climb the career ladder | 在職場上往上爬、升遷 |
 | 職業 | take on more responsibilities | 承擔更多責任 |
 | 職業 | I'm snowed under with work these days. | 我最近工作忙到不行。 |
+| 職業 | I'm thinking about switching careers. | 我在考慮轉換跑道。 |
