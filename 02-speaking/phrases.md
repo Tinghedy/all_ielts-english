@@ -102,3 +102,4 @@
 | 城市 | laid-back lifestyle | 步調緩慢的生活方式 |
 | 城市 | The district I live is a residential area dominated by university students | 我住的地區是一個以大學生為主的住宅區 |
 | 城市 | It has transformed drastically because the massive department store was built nearby last month. | 這裡有了巨大的轉變，因為上個月附近開了一間大型百貨公司。 |
+| 城市 | I'm a master's student. | 我是……研究所的學生 |
