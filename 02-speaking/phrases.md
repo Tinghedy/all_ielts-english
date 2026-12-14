@@ -138,3 +138,4 @@
 | 職業 | My job mainly involves... | 我的工作主要包含…… |
 | 職業 | I'm in charge of... | 我負責…… |
 | 職業 | The best part of my job is that... | 我工作最棒的地方是…… |
+| 職業 | I'm passionate about what I do. | 我很熱愛我的工作。 |
