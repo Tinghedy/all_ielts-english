@@ -114,3 +114,4 @@
 | 環保 | phase out | 逐步淘汰 |
 | 環保 | enforce regulations | 執行法規 |
 | 環保 | raise awareness | 提高（大眾的）意識 |
+| 環保 | greenhouse gas emissions | 溫室氣體排放 |
