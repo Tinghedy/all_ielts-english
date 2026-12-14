@@ -164,3 +164,4 @@
 | 職業 | handle work-related matters | 處理工作相關的事 |
 | 職業 | handle work tasks flexibly | 彈性地處理工作任務 |
 | 職業 | have in-person meetings | 開實體會議 |
+| 職業 | organize face-to-face gatherings every few months | 每幾個月辦一次面對面聚會 |
