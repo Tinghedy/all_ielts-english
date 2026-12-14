@@ -134,3 +134,4 @@
 | 政府 | mandate sb. to do sth. | 授權某人去做…… |
 | 環保 | eco-friendly tableware | 環保餐具 |
 | 環保 | enforce regulations | 執行規定 |
+| 職業 | What I do for a living is... | 我的工作是…… |
