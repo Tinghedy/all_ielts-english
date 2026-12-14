@@ -169,3 +169,4 @@
 | 職業 | rapid advancements in technology | 科技快速進步 |
 | 職業 | anywhere at any time with great flexibility | 隨時隨地、很有彈性 |
 | 職業 | It's a logistical nightmare to coordinate meetings. | 要協調會議時間簡直是夢魘。 |
+| 職業 | I would argue that while salary is undeniably a top priority, flexibility is equally crucial. | 我會說雖然薪水無疑是首要考量，但彈性同樣關鍵。 |
