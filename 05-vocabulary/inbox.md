@@ -1975,3 +1975,7 @@
   - 🔤 /ˈfriː.kwənt/
   - 💡 (v.) 常去，時常出入（常作及物動詞，後直接接地點）。
   - 📝 Local residents often frequent the newly opened library to study and do research. (當地居民經常光顧這間新開的圖書館來讀書和做研究。)
+- miss out
+  - 🔤 /mɪs aʊt/
+  - 💡 phrv. 錯失、遺漏（指錯過參與活動或獲得好處的機會，常與 on 搭配）
+  - 📝 Students should not miss out on opportunities to participate in extracurricular activities. (學生不應該錯過參與課外活動的機會。)
