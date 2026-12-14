@@ -162,3 +162,4 @@
 | 職業 | blur the lines between work and personal life | 模糊工作與私人生活的界線 |
 | 職業 | be constantly on call | 隨時待命 |
 | 職業 | handle work-related matters | 處理工作相關的事 |
+| 職業 | handle work tasks flexibly | 彈性地處理工作任務 |
