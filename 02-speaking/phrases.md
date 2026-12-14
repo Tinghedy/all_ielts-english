@@ -156,3 +156,4 @@
 | 職業 | The downside is that it can be quite demanding. | 缺點是工作有時候蠻吃重的。 |
 | 職業 | have a high degree of autonomy | 擁有高度自主權 |
 | 職業 | push back project deadlines | 延後專案死線 |
+| 職業 | work across different time zones | 跨時區工作 |
