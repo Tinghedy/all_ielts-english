@@ -135,3 +135,4 @@
 | 環保 | eco-friendly tableware | 環保餐具 |
 | 環保 | enforce regulations | 執行規定 |
 | 職業 | What I do for a living is... | 我的工作是…… |
+| 職業 | My job mainly involves... | 我的工作主要包含…… |
