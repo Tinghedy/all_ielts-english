@@ -119,3 +119,4 @@
 | 環保 | throwaway culture | 用完即丟的文化 |
 | 環保 | impose fines | 課徵罰款 |
 | 環保 | turn a blind eye to | 對……視而不見 |
+| 環保 | From my perspective, | 從我的角度來看（取代 I think） |
