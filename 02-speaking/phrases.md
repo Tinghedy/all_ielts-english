@@ -160,3 +160,4 @@
 | 職業 | miss out on non-verbal cues | 錯失非語言線索（表情、肢體語言） |
 | 職業 | work on the go | 隨時隨地辦公 |
 | 職業 | blur the lines between work and personal life | 模糊工作與私人生活的界線 |
+| 職業 | be constantly on call | 隨時待命 |
