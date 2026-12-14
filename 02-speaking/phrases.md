@@ -96,3 +96,4 @@
 | 家庭/教養 | A strict upbringing can sometimes make children more resilient when facing challenges. | 嚴格的教養有時能讓孩子在面對挑戰時更有韌性。 |
 | 政府 | draw international attention | 吸引國際關注 |
 | 政府 | phase out petrol cars | 逐步淘汰汽油車 |
+| 犯罪 | serve as a detterant to | 起嚇阻作用 |
