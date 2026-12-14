@@ -145,3 +145,4 @@
 | 職業 | job satisfaction | 工作成就感／滿意度 |
 | 職業 | a steady income | 穩定的收入 |
 | 職業 | gain hands-on experience | 累積實務經驗 |
+| 職業 | climb the career ladder | 在職場上往上爬、升遷 |
