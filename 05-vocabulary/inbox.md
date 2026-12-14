@@ -1959,3 +1959,7 @@
   - 🔤 /ˈpet.rəl/
   - 💡 n. 汽油（英式用法，美式為 gasoline），常用搭配詞如 petrol price（汽油價格）。
   - 📝 Rising petrol prices have forced many commuters to switch to public transport. (不斷攀升的汽油價格迫使許多通勤族改搭大眾運輸工具。)
+- spark a heated debate
+  - 🔤 /spɑːk ə ˈhiː.tɪd dɪˈbeɪt/
+  - 💡 (phr.) 引發激烈的辯論（常用於表達爭議性議題引起的強烈反應）
+  - 📝 The new government policy is expected to spark a heated debate among citizens. (這項新的政府政策預計會在公民之間引發激烈的辯論。)
