@@ -94,3 +94,4 @@
 | 犯罪 | How the government deal with juvenile crime is a controversial issue. | 政府如何處理青少年犯罪是一個具爭議性的問題 |
 | 犯罪 | Judge should consider age before sentencing a teenager. | 法官在對青少年判刑前應該考慮其年齡。 |
 | 家庭/教養 | A strict upbringing can sometimes make children more resilient when facing challenges. | 嚴格的教養有時能讓孩子在面對挑戰時更有韌性。 |
+| 政府 | draw international attention | 吸引國際關注 |
