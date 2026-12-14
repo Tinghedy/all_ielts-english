@@ -141,3 +141,4 @@
 | 職業 | I'm passionate about what I do. | 我很熱愛我的工作。 |
 | 職業 | a nine-to-five job | 朝九晚五的工作 |
 | 職業 | work flexible hours | 工作時間彈性 |
+| 職業 | strike a good work-life balance | 在工作與生活之間取得平衡 |
