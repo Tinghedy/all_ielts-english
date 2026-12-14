@@ -1971,3 +1971,7 @@
   - 🔤 /ˈmæn.deɪt/
   - 💡 動詞，意指授權、強制執行或命令（常搭配 government mandate 或 mandate sb. to do sth.）。
   - 📝 The local government decided to mandate the use of renewable energy in all new buildings. (當地政府決定強制在所有新建築物中使用可再生能源。)
+- frequent 動詞
+  - 🔤 /ˈfriː.kwənt/
+  - 💡 (v.) 常去，時常出入（常作及物動詞，後直接接地點）。
+  - 📝 Local residents often frequent the newly opened library to study and do research. (當地居民經常光顧這間新開的圖書館來讀書和做研究。)
