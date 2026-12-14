@@ -112,3 +112,4 @@
 | 環保 | deterrent | 嚇阻作用、威懾力量 |
 | 環保 | sustainability | 永續性 |
 | 環保 | phase out | 逐步淘汰 |
+| 環保 | enforce regulations | 執行法規 |
