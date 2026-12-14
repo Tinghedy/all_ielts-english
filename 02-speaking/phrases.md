@@ -125,3 +125,4 @@
 | 環保 | allocate substantial funding to | 撥出大筆資金給…… |
 | 環保 | pour financial resources into | 把大筆資金投入…… |
 | 環保 | biodegradable alternatives | 可生物分解的替代品 |
+| 環保 | frequent convenience stores and purchase beverages in single-use plastic bottles | 常去超商買一次性塑膠瓶裝飲料 |
