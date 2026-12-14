@@ -154,3 +154,4 @@
 | 職業 | In the long run, I see myself working as a product manager. | 長遠來看，我希望自己成為產品經理。 |
 | 職業 | suffer from burnout | 過勞、工作倦怠 |
 | 職業 | The downside is that it can be quite demanding. | 缺點是工作有時候蠻吃重的。 |
+| 職業 | have a high degree of autonomy | 擁有高度自主權 |
