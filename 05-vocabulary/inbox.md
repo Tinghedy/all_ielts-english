@@ -1967,3 +1967,7 @@
   - 🔤 /ˈmæn.deɪt/
   - 💡 n. / v. 指令、授權、強制執行（常用於政策、法律或官方規定）。
   - 📝 The government issued a mandate requiring all citizens to reduce energy consumption. (政府發布了一項指令，要求所有公民減少能源消耗。)
+- mandate 動詞
+  - 🔤 /ˈmæn.deɪt/
+  - 💡 動詞，意指授權、強制執行或命令（常搭配 government mandate 或 mandate sb. to do sth.）。
+  - 📝 The local government decided to mandate the use of renewable energy in all new buildings. (當地政府決定強制在所有新建築物中使用可再生能源。)
