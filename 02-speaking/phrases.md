@@ -133,3 +133,4 @@
 | 政府 | spark a heated debate | 引發激烈的辯論 |
 | 政府 | mandate sb. to do sth. | 授權某人去做…… |
 | 環保 | eco-friendly tableware | 環保餐具 |
+| 環保 | enforce regulations | 執行規定 |
