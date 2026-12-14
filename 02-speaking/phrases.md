@@ -143,3 +143,4 @@
 | 職業 | work flexible hours | 工作時間彈性 |
 | 職業 | strike a good work-life balance | 在工作與生活之間取得平衡 |
 | 職業 | job satisfaction | 工作成就感／滿意度 |
+| 職業 | a steady income | 穩定的收入 |
