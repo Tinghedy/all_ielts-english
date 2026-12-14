@@ -105,3 +105,4 @@
 | 城市 | I'm a master's student. | 我是……研究所的學生 |
 | 朋友 | social circle | 社交圈 |
 | 環保 | tackling climate change | 應對氣候變遷 |
+| 環保 | carbon footprint | 碳足跡 |
