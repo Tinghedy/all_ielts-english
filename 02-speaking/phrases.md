@@ -168,3 +168,4 @@
 | 職業 | every three to six months | 每三到六個月 |
 | 職業 | rapid advancements in technology | 科技快速進步 |
 | 職業 | anywhere at any time with great flexibility | 隨時隨地、很有彈性 |
+| 職業 | It's a logistical nightmare to coordinate meetings. | 要協調會議時間簡直是夢魘。 |
