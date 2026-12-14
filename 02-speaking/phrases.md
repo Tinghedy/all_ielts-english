@@ -149,3 +149,4 @@
 | 職業 | take on more responsibilities | 承擔更多責任 |
 | 職業 | I'm snowed under with work these days. | 我最近工作忙到不行。 |
 | 職業 | I'm thinking about switching careers. | 我在考慮轉換跑道。 |
+| 職業 | career prospects | 職涯前景、發展機會 |
