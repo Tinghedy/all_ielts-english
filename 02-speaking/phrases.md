@@ -97,3 +97,4 @@
 | 政府 | draw international attention | 吸引國際關注 |
 | 政府 | phase out petrol cars | 逐步淘汰汽油車 |
 | 犯罪 | serve as a detterant to | 起嚇阻作用 |
+| 犯罪 | juvenile crime | 青少年犯罪 |
