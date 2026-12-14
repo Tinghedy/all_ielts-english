@@ -121,3 +121,4 @@
 | 環保 | turn a blind eye to | 對……視而不見 |
 | 環保 | From my perspective, | 從我的角度來看（取代 I think） |
 | 環保 | I firmly believe that | 我堅信……（取代 I think） |
+| 環保 | single-use plastic bottles | 一次性塑膠瓶 |
