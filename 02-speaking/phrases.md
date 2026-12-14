@@ -180,3 +180,4 @@
 | 職業 | a heavy workload | 沉重的工作負荷 |
 | 職業 | a sense of accomplishment | 成就感 |
 | 職業 | corporate culture | 企業文化 |
+| 職業 | work remotely | 遠距工作 |
