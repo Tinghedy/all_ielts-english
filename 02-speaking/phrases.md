@@ -132,3 +132,4 @@
 | 環保 | eco-friendly material bottles | 環保材質的瓶子（不說 textures bottles） |
 | 政府 | spark a heated debate | 引發激烈的辯論 |
 | 政府 | mandate sb. to do sth. | 授權某人去做…… |
+| 環保 | eco-friendly tableware | 環保餐具 |
