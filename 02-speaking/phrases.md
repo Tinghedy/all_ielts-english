@@ -98,3 +98,4 @@
 | 政府 | phase out petrol cars | 逐步淘汰汽油車 |
 | 犯罪 | serve as a detterant to | 起嚇阻作用 |
 | 犯罪 | juvenile crime | 青少年犯罪 |
+| 城市 | I lived in Tainan, which is a historical city located in southern Taiwan. | 我住在台南，這是一個位於台灣南部的歷史古城。 |
