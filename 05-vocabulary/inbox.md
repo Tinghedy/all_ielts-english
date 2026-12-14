@@ -1953,3 +1953,9 @@
   - 🔤 /ˈet.ɪ.ket/
   - 💡 禮貌/禮儀 (n.) 指社會交往中的禮節與得體舉止，常用複數形 manners 或可數名詞 etiquette。
   - 📝 Good table manners and business etiquette are essential for international students and professionals. (良好的餐桌禮儀與商務禮節對國際學生和專業人士來說至關重要。)
+
+## 2026-12-14
+- petrol
+  - 🔤 /ˈpet.rəl/
+  - 💡 n. 汽油（英式用法，美式為 gasoline），常用搭配詞如 petrol price（汽油價格）。
+  - 📝 Rising petrol prices have forced many commuters to switch to public transport. (不斷攀升的汽油價格迫使許多通勤族改搭大眾運輸工具。)
