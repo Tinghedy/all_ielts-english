@@ -109,3 +109,4 @@
 | 環保 | single-use plastics | 一次性塑膠製品 |
 | 環保 | eco-friendly alternatives | 環保替代品 |
 | 環保 | heavy polluters | 重度汙染者 |
+| 環保 | deterrent | 嚇阻作用、威懾力量 |
