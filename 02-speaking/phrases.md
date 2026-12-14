@@ -127,3 +127,4 @@
 | 環保 | biodegradable alternatives | 可生物分解的替代品 |
 | 環保 | frequent convenience stores and purchase beverages in single-use plastic bottles | 常去超商買一次性塑膠瓶裝飲料 |
 | 環保 | mandate that manufacturers transition to eco-friendly materials | 強制製造商改用環保材質 |
+| 環保 | cultivate a greener mindset among everyday consumers | 培養一般消費者更環保的觀念 |
