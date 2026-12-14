@@ -177,3 +177,4 @@
 | 職業 | career progression | 職涯發展 |
 | 職業 | flexible working hours | 彈性工時 |
 | 職業 | team spirit | 團隊精神 |
+| 職業 | a heavy workload | 沉重的工作負荷 |
