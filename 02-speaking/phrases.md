@@ -173,3 +173,4 @@
 | 職業 | When team members are scattered across different time zones, it becomes a logistical challenge just to schedule a simple meeting. | 當團隊成員分散在不同時區，光是排一個簡單的會議就很麻煩。 |
 | 職業 | Virtual calls miss out on non-verbal cues, making it harder to truly connect with colleagues. | 線上會議會錯失非語言線索，讓人更難和同事真正交流。 |
 | 職業 | Employees can easily work on the go without being tied to a desk. | 員工可以輕鬆隨時隨地辦公，不用被綁在辦公桌前。 |
+| 職業 | Employees often end up being constantly on call, replying to messages even during their off-hours. | 員工常常變成隨時待命，連下班時間都在回訊息。 |
