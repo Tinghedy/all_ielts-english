@@ -106,3 +106,4 @@
 | 朋友 | social circle | 社交圈 |
 | 環保 | tackling climate change | 應對氣候變遷 |
 | 環保 | carbon footprint | 碳足跡 |
+| 環保 | single-use plastics | 一次性塑膠製品 |
