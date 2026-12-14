@@ -113,3 +113,4 @@
 | 環保 | sustainability | 永續性 |
 | 環保 | phase out | 逐步淘汰 |
 | 環保 | enforce regulations | 執行法規 |
+| 環保 | raise awareness | 提高（大眾的）意識 |
