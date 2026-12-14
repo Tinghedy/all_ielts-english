@@ -181,3 +181,4 @@
 | 職業 | a sense of accomplishment | 成就感 |
 | 職業 | corporate culture | 企業文化 |
 | 職業 | work remotely | 遠距工作 |
+| 職業 | a lucrative career | 很賺錢的職業 |
