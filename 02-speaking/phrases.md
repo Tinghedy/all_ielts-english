@@ -111,3 +111,4 @@
 | 環保 | heavy polluters | 重度汙染者 |
 | 環保 | deterrent | 嚇阻作用、威懾力量 |
 | 環保 | sustainability | 永續性 |
+| 環保 | phase out | 逐步淘汰 |
