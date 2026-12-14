@@ -151,3 +151,4 @@
 | 職業 | I'm thinking about switching careers. | 我在考慮轉換跑道。 |
 | 職業 | career prospects | 職涯前景、發展機會 |
 | 職業 | It pays the bills, but it's not exactly my dream job. | 它能養活我，但不算是我的夢想工作。 |
+| 職業 | In the long run, I see myself working as a product manager. | 長遠來看，我希望自己成為產品經理。 |
