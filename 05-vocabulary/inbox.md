@@ -1963,3 +1963,7 @@
   - 🔤 /spɑːk ə ˈhiː.tɪd dɪˈbeɪt/
   - 💡 (phr.) 引發激烈的辯論（常用於表達爭議性議題引起的強烈反應）
   - 📝 The new government policy is expected to spark a heated debate among citizens. (這項新的政府政策預計會在公民之間引發激烈的辯論。)
+- mandate
+  - 🔤 /ˈmæn.deɪt/
+  - 💡 n. / v. 指令、授權、強制執行（常用於政策、法律或官方規定）。
+  - 📝 The government issued a mandate requiring all citizens to reduce energy consumption. (政府發布了一項指令，要求所有公民減少能源消耗。)
