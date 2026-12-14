@@ -107,3 +107,4 @@
 | 環保 | tackling climate change | 應對氣候變遷 |
 | 環保 | carbon footprint | 碳足跡 |
 | 環保 | single-use plastics | 一次性塑膠製品 |
+| 環保 | eco-friendly alternatives | 環保替代品 |
