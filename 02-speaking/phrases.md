@@ -146,3 +146,4 @@
 | 職業 | a steady income | 穩定的收入 |
 | 職業 | gain hands-on experience | 累積實務經驗 |
 | 職業 | climb the career ladder | 在職場上往上爬、升遷 |
+| 職業 | take on more responsibilities | 承擔更多責任 |
