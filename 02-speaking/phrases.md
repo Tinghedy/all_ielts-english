@@ -166,3 +166,4 @@
 | 職業 | have in-person meetings | 開實體會議 |
 | 職業 | organize face-to-face gatherings every few months | 每幾個月辦一次面對面聚會 |
 | 職業 | every three to six months | 每三到六個月 |
+| 職業 | rapid advancements in technology | 科技快速進步 |
