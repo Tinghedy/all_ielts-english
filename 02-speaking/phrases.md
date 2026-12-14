@@ -101,3 +101,4 @@
 | 城市 | I lived in Tainan, which is a historical city located in southern Taiwan. | 我住在台南，這是一個位於台灣南部的歷史古城。 |
 | 城市 | laid-back lifestyle | 步調緩慢的生活方式 |
 | 城市 | The district I live is a residential area dominated by university students | 我住的地區是一個以大學生為主的住宅區 |
+| 城市 | It has transformed drastically because the massive department store was built nearby last month. | 這裡有了巨大的轉變，因為上個月附近開了一間大型百貨公司。 |
