@@ -158,3 +158,4 @@
 | 職業 | push back project deadlines | 延後專案死線 |
 | 職業 | work across different time zones | 跨時區工作 |
 | 職業 | miss out on non-verbal cues | 錯失非語言線索（表情、肢體語言） |
+| 職業 | work on the go | 隨時隨地辦公 |
