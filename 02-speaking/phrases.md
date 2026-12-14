@@ -129,3 +129,4 @@
 | 環保 | mandate that manufacturers transition to eco-friendly materials | 強制製造商改用環保材質 |
 | 環保 | cultivate a greener mindset among everyday consumers | 培養一般消費者更環保的觀念 |
 | 環保 | the reuse of discarded bottles | 重複使用被丟棄的瓶子（不說 disposed bottles） |
+| 環保 | eco-friendly material bottles | 環保材質的瓶子（不說 textures bottles） |
