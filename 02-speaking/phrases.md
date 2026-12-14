@@ -100,3 +100,4 @@
 | 犯罪 | juvenile crime | 青少年犯罪 |
 | 城市 | I lived in Tainan, which is a historical city located in southern Taiwan. | 我住在台南，這是一個位於台灣南部的歷史古城。 |
 | 城市 | laid-back lifestyle | 步調緩慢的生活方式 |
+| 城市 | The district I live is a residential area dominated by university students | 我住的地區是一個以大學生為主的住宅區 |
