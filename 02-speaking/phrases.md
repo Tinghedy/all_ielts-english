@@ -170,3 +170,4 @@
 | 職業 | anywhere at any time with great flexibility | 隨時隨地、很有彈性 |
 | 職業 | It's a logistical nightmare to coordinate meetings. | 要協調會議時間簡直是夢魘。 |
 | 職業 | I would argue that while salary is undeniably a top priority, flexibility is equally crucial. | 我會說雖然薪水無疑是首要考量，但彈性同樣關鍵。 |
+| 職業 | When team members are scattered across different time zones, it becomes a logistical challenge just to schedule a simple meeting. | 當團隊成員分散在不同時區，光是排一個簡單的會議就很麻煩。 |
