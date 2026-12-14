@@ -110,3 +110,4 @@
 | 環保 | eco-friendly alternatives | 環保替代品 |
 | 環保 | heavy polluters | 重度汙染者 |
 | 環保 | deterrent | 嚇阻作用、威懾力量 |
+| 環保 | sustainability | 永續性 |
