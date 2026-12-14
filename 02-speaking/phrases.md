@@ -175,3 +175,4 @@
 | 職業 | Employees can easily work on the go without being tied to a desk. | 員工可以輕鬆隨時隨地辦公，不用被綁在辦公桌前。 |
 | 職業 | Employees often end up being constantly on call, replying to messages even during their off-hours. | 員工常常變成隨時待命，連下班時間都在回訊息。 |
 | 職業 | career progression | 職涯發展 |
+| 職業 | flexible working hours | 彈性工時 |
