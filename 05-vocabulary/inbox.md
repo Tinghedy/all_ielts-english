@@ -2019,3 +2019,7 @@
   - 🔤 /ˈlaɪf ɪkˌspektənsi/
   - 💡 n. 預期壽命、期望壽命（常用搭配詞：increase life expectancy）
   - 📝 Improvements in healthcare and technology have significantly increased the average life expectancy globally. (醫療保健和科技的進步顯著提高了全球平均預期壽命。)
+- sanitation works
+  - 🔤 /ˌsæn.ɪˈteɪ.ʃən wɜːks/
+  - 💡 n. 環境衛生工程，指公共衛生設施與廢棄物處理相關工作（常用複數形 works）。
+  - 📝 The local government invested heavily in sanitation works to prevent the spread of disease. (當地政府大力投資環境衛生工程，以防止疾病傳播。)
