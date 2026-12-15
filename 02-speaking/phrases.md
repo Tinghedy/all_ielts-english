@@ -200,3 +200,4 @@
 | 科技 | bridge the digital divide | 縮小數位落差 |
 | 科技 | generative AI tools | 生成式 AI 工具 |
 | 科技 | automate repetitive tasks | 把重複性工作自動化 |
+| 科技 | job displacement | 工作被（科技）取代 |
