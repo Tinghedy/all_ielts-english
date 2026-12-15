@@ -197,3 +197,4 @@
 | 科技 | have instant access to information | 能隨時取得資訊 |
 | 科技 | information overload | 資訊爆炸、資訊過載 |
 | 科技 | digital literacy | 數位素養 |
+| 科技 | bridge the digital divide | 縮小數位落差 |
