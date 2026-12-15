@@ -199,3 +199,4 @@
 | 科技 | digital literacy | 數位素養 |
 | 科技 | bridge the digital divide | 縮小數位落差 |
 | 科技 | generative AI tools | 生成式 AI 工具 |
+| 科技 | automate repetitive tasks | 把重複性工作自動化 |
