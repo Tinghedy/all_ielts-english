@@ -2006,3 +2006,7 @@
   - 🔤 /pledʒ/
   - 💡 n. / v. 保證、誓言 (v. + to do sth / n. make a pledge)
   - 📝 The government made a financial pledge to support renewable energy research. (政府做出了支持再生能源研究的財務保證。)
+- 優化
+  - 🔤 /ˈɒp.tɪ.maɪz/
+  - 💡 動詞，指使完美或採取有效措施使之達到最佳狀態（常見搭配：optimize performance 提升效能）。
+  - 📝 Studying abroad can significantly optimize your career prospects. (出國留學能大幅優化你的職涯前景。)
