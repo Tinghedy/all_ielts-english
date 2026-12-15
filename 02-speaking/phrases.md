@@ -189,3 +189,4 @@
 | 科技 | excessive screen time | 螢幕使用時間過長 |
 | 科技 | an over-reliance on technology | 過度依賴科技 |
 | 科技 | a double-edged sword | 雙面刃 |
+| 科技 | be tech-savvy | 很懂科技、對 3C 很在行 |
