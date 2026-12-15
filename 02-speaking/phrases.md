@@ -233,3 +233,4 @@
 | 法律 | fostering moral awareness | 培養道德意識 |
 | 法律 | grassroots campaign | 草根運動 |
 | 法律 | lobby the government | 向政府遊說 |
+| 法律 | online petition | 網路連署 |
