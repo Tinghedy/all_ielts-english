@@ -235,3 +235,4 @@
 | 法律 | lobby the government | 向政府遊說 |
 | 法律 | online petition | 網路連署 |
 | 法律 | digital democracy | 數位民主 |
+| 法律 | shaping public policy | 形塑公共政策 |
