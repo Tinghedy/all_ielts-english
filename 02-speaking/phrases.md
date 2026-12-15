@@ -185,3 +185,4 @@
 | 職業 | stifle creativity | 扼殺創造力 |
 | 職業 | a collaborative work environment | 協作型的工作環境 |
 | 科技 | cutting-edge technology | 尖端科技 |
+| 科技 | be glued to one's phone | 一直盯著手機、離不開手機 |
