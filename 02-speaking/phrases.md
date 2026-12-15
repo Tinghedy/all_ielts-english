@@ -229,3 +229,4 @@
 | 法律 | strict punishment | 嚴厲懲罰 |
 | 法律 | act as a deterrent | 發揮嚇阻作用 |
 | 法律 | rehabilitate offenders | 使罪犯改過自新 |
+| 法律 | root cause of crime | 犯罪根本原因 |
