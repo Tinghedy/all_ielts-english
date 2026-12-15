@@ -213,3 +213,4 @@
 | 科技 | online learning platforms | 線上學習平台 |
 | 科技 | smart home devices | 智慧家居裝置 |
 | 科技 | cashless payments | 無現金支付 |
+| 科技 | go viral | 在網路上爆紅 |
