@@ -205,3 +205,4 @@
 | 科技 | data privacy | 資料隱私 |
 | 科技 | a personal data breach | 個資外洩 |
 | 科技 | cyberbullying | 網路霸凌 |
+| 科技 | misinformation spreads rapidly online | 錯誤資訊在網路上快速散播 |
