@@ -210,3 +210,4 @@
 | 科技 | be trapped in an echo chamber | 困在同溫層裡 |
 | 科技 | face-to-face interaction | 面對面互動 |
 | 科技 | social isolation | 社交孤立 |
+| 科技 | online learning platforms | 線上學習平台 |
