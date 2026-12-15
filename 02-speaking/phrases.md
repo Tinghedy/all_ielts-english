@@ -198,3 +198,4 @@
 | 科技 | information overload | 資訊爆炸、資訊過載 |
 | 科技 | digital literacy | 數位素養 |
 | 科技 | bridge the digital divide | 縮小數位落差 |
+| 科技 | generative AI tools | 生成式 AI 工具 |
