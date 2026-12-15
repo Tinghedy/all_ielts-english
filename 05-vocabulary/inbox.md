@@ -1997,3 +1997,8 @@
   - 🔤 /ˈɒb.sə.liːt/
   - 💡 adj. 過時的、廢棄的（指科技、觀念或機器等因被更先進的事物取代而不再使用）
   - 📝 Many traditional jobs will become obsolete as artificial intelligence continues to advance. (隨著人工智慧持續進步，許多傳統工作將會過時。)
+- be responsible for
+  - ✏️ 原寫：be responsible fir｜介系詞使用錯誤，responsible 後面應接 for 而非 fir。
+  - 🔤 /biː rɪˈspɒn.sə.bəl fɔːr/
+  - 💡 ph. 負責任的，對...承擔義務（後接名词或动名词，常搭配 be responsible for sth/doing sth）
+  - 📝 Managers are responsible for ensuring that all employees follow safety protocols in the workplace. (經理們負責確保所有員工在工作場所遵守安全規範。)
