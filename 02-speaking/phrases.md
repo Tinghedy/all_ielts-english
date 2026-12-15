@@ -226,3 +226,4 @@
 | 法律 | voice opinions | 表達意見 |
 | 法律 | maintain public order | 維持公眾秩序 |
 | 法律 | uphold social justice | 維護社會正義 |
+| 法律 | strict punishment | 嚴厲懲罰 |
