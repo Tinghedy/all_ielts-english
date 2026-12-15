@@ -1993,3 +1993,7 @@
   - 🔤 /ˌself ˈdɪs.ə.plɪn/
   - 💡 n. 自律，自我約束 (通常作不可數名詞，常搭配 develop/maintain self-discipline)
   - 📝 Studying for the IELTS exam requires a high level of self-discipline and daily practice. (準備雅思考試需要高度的自律與日常練習。)
+- obsolete
+  - 🔤 /ˈɒb.sə.liːt/
+  - 💡 adj. 過時的、廢棄的（指科技、觀念或機器等因被更先進的事物取代而不再使用）
+  - 📝 Many traditional jobs will become obsolete as artificial intelligence continues to advance. (隨著人工智慧持續進步，許多傳統工作將會過時。)
