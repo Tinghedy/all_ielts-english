@@ -216,3 +216,4 @@
 | 科技 | go viral | 在網路上爆紅 |
 | 科技 | take a digital detox | 進行數位排毒、暫時遠離 3C |
 | 科技 | raise ethical concerns | 引發倫理疑慮 |
+| 科技 | Technology is a double-edged sword: it makes life more convenient, but it can also make us lazier. | 科技是雙面刃：讓生活更方便，但也可能讓我們變懶。 |
