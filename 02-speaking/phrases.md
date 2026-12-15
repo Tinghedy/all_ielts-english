@@ -194,3 +194,4 @@
 | 科技 | become obsolete | 變得過時、被淘汰 |
 | 科技 | user-friendly interface | 操作友善的介面 |
 | 科技 | streamline daily tasks | 簡化日常事務、讓日常更有效率 |
+| 科技 | have instant access to information | 能隨時取得資訊 |
