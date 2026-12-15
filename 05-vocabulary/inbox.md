@@ -1979,3 +1979,9 @@
   - 🔤 /mɪs aʊt/
   - 💡 phrv. 錯失、遺漏（指錯過參與活動或獲得好處的機會，常與 on 搭配）
   - 📝 Students should not miss out on opportunities to participate in extracurricular activities. (學生不應該錯過參與課外活動的機會。)
+
+## 2026-12-15
+- regardless of time and location
+  - 🔤 /rɪˈɡɑːd.ləs əv taɪm ənd ləʊˈkeɪ.ʃən/
+  - 💡 片語，不管何時何地（常搭配 availability、access 等字用於科技或工作情境）。
+  - 📝 Cloud computing allows employees to access company data regardless of time and location. (雲端運算讓員工無論何時何地都能存取公司資料。)
