@@ -221,3 +221,4 @@
 | 科技 | Older people often struggle to keep up with new technology. | 長輩常常跟不上新科技。 |
 | 科技 | I honestly can't imagine my life without my phone. | 老實說我無法想像沒有手機的生活。 |
 | 科技 | Governments should invest in digital literacy programs to bridge the digital divide. | 政府應該投資數位素養課程，來縮小數位落差。 |
+| 法律 | maintain social peace | 維持社會和平 |
