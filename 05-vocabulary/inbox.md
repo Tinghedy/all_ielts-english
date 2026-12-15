@@ -2014,3 +2014,8 @@
   - 🔤 /kəmˈpʌl.sər.i/
   - 💡 adj. 強制的，義務的（常搭配 education、subject 等，指法律或規則規定必須做的）
   - 📝 Education is compulsory for children aged 5 to 16 in many countries. (在許多國家，五至十六歲的兒童必須接受義務教育。)
+- life expectancy
+  - ✏️ 原寫：life expentancy｜單字拼字錯誤，'expentancy' 應改為 'expectancy'。
+  - 🔤 /ˈlaɪf ɪkˌspektənsi/
+  - 💡 n. 預期壽命、期望壽命（常用搭配詞：increase life expectancy）
+  - 📝 Improvements in healthcare and technology have significantly increased the average life expectancy globally. (醫療保健和科技的進步顯著提高了全球平均預期壽命。)
