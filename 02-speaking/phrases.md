@@ -227,3 +227,4 @@
 | 法律 | maintain public order | 維持公眾秩序 |
 | 法律 | uphold social justice | 維護社會正義 |
 | 法律 | strict punishment | 嚴厲懲罰 |
+| 法律 | act as a deterrent | 發揮嚇阻作用 |
