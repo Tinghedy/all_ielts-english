@@ -203,3 +203,4 @@
 | 科技 | job displacement | 工作被（科技）取代 |
 | 科技 | upskill and reskill the workforce | 讓勞工提升技能、重新培訓 |
 | 科技 | data privacy | 資料隱私 |
+| 科技 | a personal data breach | 個資外洩 |
