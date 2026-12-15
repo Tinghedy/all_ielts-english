@@ -193,3 +193,4 @@
 | 科技 | keep up with the latest gadgets | 跟上最新的 3C 產品 |
 | 科技 | become obsolete | 變得過時、被淘汰 |
 | 科技 | user-friendly interface | 操作友善的介面 |
+| 科技 | streamline daily tasks | 簡化日常事務、讓日常更有效率 |
