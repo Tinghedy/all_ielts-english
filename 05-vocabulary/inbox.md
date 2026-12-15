@@ -1989,3 +1989,7 @@
   - 🔤 /ˌself.kənˈtrəʊl/
   - 💡 自制力、克制力（名詞，常用搭配詞如 exercise / lose self-control）
   - 📝 Studying for the IELTS exam requires a high level of self-control to avoid distractions. (準備雅思考試需要高度的自制力來避免干擾。)
+- self-discipline
+  - 🔤 /ˌself ˈdɪs.ə.plɪn/
+  - 💡 n. 自律，自我約束 (通常作不可數名詞，常搭配 develop/maintain self-discipline)
+  - 📝 Studying for the IELTS exam requires a high level of self-discipline and daily practice. (準備雅思考試需要高度的自律與日常練習。)
