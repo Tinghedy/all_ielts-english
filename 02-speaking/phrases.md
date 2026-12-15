@@ -190,3 +190,4 @@
 | 科技 | an over-reliance on technology | 過度依賴科技 |
 | 科技 | a double-edged sword | 雙面刃 |
 | 科技 | be tech-savvy | 很懂科技、對 3C 很在行 |
+| 科技 | keep up with the latest gadgets | 跟上最新的 3C 產品 |
