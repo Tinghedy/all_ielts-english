@@ -234,3 +234,4 @@
 | 法律 | grassroots campaign | 草根運動 |
 | 法律 | lobby the government | 向政府遊說 |
 | 法律 | online petition | 網路連署 |
+| 法律 | digital democracy | 數位民主 |
