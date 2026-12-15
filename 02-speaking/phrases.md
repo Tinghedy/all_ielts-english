@@ -223,3 +223,4 @@
 | 科技 | Governments should invest in digital literacy programs to bridge the digital divide. | 政府應該投資數位素養課程，來縮小數位落差。 |
 | 法律 | maintain social peace | 維持社會和平 |
 | 法律 | deter criminal behavior | 遏制犯罪行為 |
+| 法律 | voice opinions | 表達意見 |
