@@ -1985,3 +1985,7 @@
   - 🔤 /rɪˈɡɑːd.ləs əv taɪm ənd ləʊˈkeɪ.ʃən/
   - 💡 片語，不管何時何地（常搭配 availability、access 等字用於科技或工作情境）。
   - 📝 Cloud computing allows employees to access company data regardless of time and location. (雲端運算讓員工無論何時何地都能存取公司資料。)
+- self-control
+  - 🔤 /ˌself.kənˈtrəʊl/
+  - 💡 自制力、克制力（名詞，常用搭配詞如 exercise / lose self-control）
+  - 📝 Studying for the IELTS exam requires a high level of self-control to avoid distractions. (準備雅思考試需要高度的自制力來避免干擾。)
