@@ -192,3 +192,4 @@
 | 科技 | be tech-savvy | 很懂科技、對 3C 很在行 |
 | 科技 | keep up with the latest gadgets | 跟上最新的 3C 產品 |
 | 科技 | become obsolete | 變得過時、被淘汰 |
+| 科技 | user-friendly interface | 操作友善的介面 |
