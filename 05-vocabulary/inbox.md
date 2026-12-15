@@ -2027,3 +2027,7 @@
   - 🔤 /ədˈvɑːnsɪz ɪn tɛkˈnɒlədʒi/
   - 💡 n. 科技的進步（常用搭配詞：make advances in）
   - 📝 Rapid advances in technology have transformed the modern workplace. (科技的快速進步已經改變了現代職場。)
+- improve waste management
+  - 🔤 /ɪmˈpruːv weɪst ˈmænɪdʒmənt/
+  - 💡 動詞片語，改善廢棄物管理/垃圾處理（常用於環境保護與永續發展議題）。
+  - 📝 Governments must invest in new technologies to improve waste management. (政府必須投資新技術來改善廢棄物管理。)
