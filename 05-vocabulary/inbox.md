@@ -2002,3 +2002,7 @@
   - 🔤 /biː rɪˈspɒn.sə.bəl fɔːr/
   - 💡 ph. 負責任的，對...承擔義務（後接名词或动名词，常搭配 be responsible for sth/doing sth）
   - 📝 Managers are responsible for ensuring that all employees follow safety protocols in the workplace. (經理們負責確保所有員工在工作場所遵守安全規範。)
+- pledge
+  - 🔤 /pledʒ/
+  - 💡 n. / v. 保證、誓言 (v. + to do sth / n. make a pledge)
+  - 📝 The government made a financial pledge to support renewable energy research. (政府做出了支持再生能源研究的財務保證。)
