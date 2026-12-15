@@ -187,3 +187,4 @@
 | 科技 | cutting-edge technology | 尖端科技 |
 | 科技 | be glued to one's phone | 一直盯著手機、離不開手機 |
 | 科技 | excessive screen time | 螢幕使用時間過長 |
+| 科技 | an over-reliance on technology | 過度依賴科技 |
