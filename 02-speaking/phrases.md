@@ -218,3 +218,4 @@
 | 科技 | raise ethical concerns | 引發倫理疑慮 |
 | 科技 | Technology is a double-edged sword: it makes life more convenient, but it can also make us lazier. | 科技是雙面刃：讓生活更方便，但也可能讓我們變懶。 |
 | 科技 | While AI can handle repetitive tasks, it can't fully replace human creativity and empathy. | 雖然 AI 能處理重複性的工作，但無法完全取代人類的創造力和同理心。 |
+| 科技 | Older people often struggle to keep up with new technology. | 長輩常常跟不上新科技。 |
