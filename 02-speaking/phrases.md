@@ -228,3 +228,4 @@
 | 法律 | uphold social justice | 維護社會正義 |
 | 法律 | strict punishment | 嚴厲懲罰 |
 | 法律 | act as a deterrent | 發揮嚇阻作用 |
+| 法律 | rehabilitate offenders | 使罪犯改過自新 |
