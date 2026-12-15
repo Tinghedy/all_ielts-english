@@ -215,3 +215,4 @@
 | 科技 | cashless payments | 無現金支付 |
 | 科技 | go viral | 在網路上爆紅 |
 | 科技 | take a digital detox | 進行數位排毒、暫時遠離 3C |
+| 科技 | raise ethical concerns | 引發倫理疑慮 |
