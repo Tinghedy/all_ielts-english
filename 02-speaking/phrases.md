@@ -211,3 +211,4 @@
 | 科技 | face-to-face interaction | 面對面互動 |
 | 科技 | social isolation | 社交孤立 |
 | 科技 | online learning platforms | 線上學習平台 |
+| 科技 | smart home devices | 智慧家居裝置 |
