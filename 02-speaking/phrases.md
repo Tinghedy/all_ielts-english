@@ -220,3 +220,4 @@
 | 科技 | While AI can handle repetitive tasks, it can't fully replace human creativity and empathy. | 雖然 AI 能處理重複性的工作，但無法完全取代人類的創造力和同理心。 |
 | 科技 | Older people often struggle to keep up with new technology. | 長輩常常跟不上新科技。 |
 | 科技 | I honestly can't imagine my life without my phone. | 老實說我無法想像沒有手機的生活。 |
+| 科技 | Governments should invest in digital literacy programs to bridge the digital divide. | 政府應該投資數位素養課程，來縮小數位落差。 |
