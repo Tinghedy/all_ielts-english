@@ -208,3 +208,4 @@
 | 科技 | misinformation spreads rapidly online | 錯誤資訊在網路上快速散播 |
 | 科技 | algorithms tailor content to users' preferences | 演算法依照使用者喜好推送內容 |
 | 科技 | be trapped in an echo chamber | 困在同溫層裡 |
+| 科技 | face-to-face interaction | 面對面互動 |
