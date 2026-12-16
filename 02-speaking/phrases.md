@@ -337,3 +337,4 @@
 | 表達偏好／原因 | Although A is vital, B remains irreplaceable | 雖然A很重要，但B依然是無可取代的 |
 | 表達偏好／原因 | It's not restricted by | 這不受……限制 |
 | 教育 | Online learning acts as a complementary role rather than a replacement for in-person classes. | 線上學習扮演的是相輔相成的角色，而不是取代實體課程 |
+| 教育 | teacher's supervision | 老師級的 |
