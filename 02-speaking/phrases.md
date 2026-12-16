@@ -340,3 +340,4 @@
 | 教育 | teacher's supervision | 老師級的 |
 | 教育 | overly protective parents | 保護過度的父母 |
 | 教育 | equip sb with sth | 賦予某人……能力 |
+| 教育 | Students are under excessive pressure | 學生承受過大的壓力 |
