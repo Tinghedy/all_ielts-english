@@ -2031,6 +2031,38 @@
   - 🔤 /ɪmˈpruːv weɪst ˈmænɪdʒmənt/
   - 💡 動詞片語，改善廢棄物管理/垃圾處理（常用於環境保護與永續發展議題）。
   - 📝 Governments must invest in new technologies to improve waste management. (政府必須投資新技術來改善廢棄物管理。)
+- plunge
+  - 🔤 /plʌndʒ/
+  - 💡 (v.) 暴跌、驟降，常與 into 搭配使用表示陷入某種狀態
+  - 📝 Stock markets experienced a sharp plunge following the unexpected economic news. (股市在突如其來的經濟消息後經歷了急劇暴跌。)
+- endangered species
+  - 🔤 /ɪnˈdeɪn.dʒəd ˈspiː.ʃiːz/
+  - 💡 n. 瀕危物種（指數量急劇減少、面臨絕滅危機的動植物物種）
+  - 📝 Governments must take immediate action to protect endangered species from habitat loss. (政府必須立即採取行動，保護瀕免於棲息地喪失的瀕危物種。)
+- admittedly
+  - 🔤 /ədˈmɪt.ɪd.li/
+  - 💡 adv. 誠然，無可否認地（常用於句首，引出承認或讓步的觀點）
+  - 📝 Admittedly, online learning offers unprecedented flexibility, but it requires strong self-discipline. (誠然，線上學習提供了前所未有的靈活性，但它需要強大的自律能力。)
+- costly
+  - 🔤 /ˈkɒst.li/
+  - 💡 adj. 昂貴的、代價高昂的（常指花費大量金錢、時間或造成負面後果）
+  - 📝 Implementing new environmental policies can be costly for small businesses. (實施新的環境政策對小企業來說代價可能很高。)
+- implement a project
+  - 🔤 /ˈɪm.plɪ.ment ə ˈprɒdʒ.ekt/
+  - 💡 v. 實施、執行專案計畫（常搭配 carry out 或 execute）
+  - 📝 The government plans to implement a project to reduce carbon emissions. (政府計畫實施一項減少碳排放的專案。)
+- less important
+  - 🔤 /les ɪmˈpɔː.tənt/
+  - 💡 adj. 較不重要的，修飾名詞或作表語
+  - 📝 Prioritizing tasks helps you focus on what matters most and ignore less important details. (優先處理任務能助你聚焦最重要的事情，並忽略較不重要的細節。)
+- streamline
+  - 🔤 /ˈstriːm.laɪn/
+  - 💡 vt. 精簡、使效率化（常搭配 process, workflow）
+  - 📝 The company decided to streamline its production process to reduce operating costs. (公司決定精簡生產流程以降低營運成本。)
+- over the past few decades
+  - 🔤 /ˈəʊv.ə ðə pɑːst fjuː ˈdɛk.eɪdz/
+  - 💡 phr. 在過去幾十年裡（常與現在完成時連用）
+  - 📝 Over the past few decades, technology has fundamentally changed how we communicate. (在過去幾十年裡，科技徹底改變了我們的交流方式。)
 
 ## 2026-12-16
 - uphold

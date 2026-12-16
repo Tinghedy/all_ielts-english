@@ -242,3 +242,86 @@
 | 法律 | potent deterrent | 強而有力的嚇阻力量 |
 | 法律 | rehabilitate | 使復原、改造或恢復名譽 |
 | 法律 | hinder | 阻礙…… |
+| 表達偏好／原因 | is equally worth Ving | 同樣值得去…… |
+| 表達偏好／原因 | I finally took the plunge and + V | 我終於下定決心去做……（猶豫很久的大事，如辭職、出國） |
+| 環境 | reduce one's carbon footprint | 減少碳足跡 |
+| 環境 | save energy | 節約能源 |
+| 環境 | switch off appliances | 關掉電器 |
+| 環境 | greenhouse gas emissions | 溫室氣體排放 |
+| 環境 | cut down on | 減少（使用） |
+| 環境 | single-use plastics | 一次性塑膠 |
+| 環境 | sort rubbish for recycling | 垃圾分類回收 |
+| 環境 | landfill | 垃圾掩埋場 |
+| 環境 | cumulative impact | 累積的影響 |
+| 環境 | be widely adopted | 被廣泛採用 |
+| 環境 | introduce strict regulations | 制定嚴格法規 |
+| 環境 | impose heavy fines on | 對…處以重罰 |
+| 環境 | dump toxic waste | 傾倒有毒廢棄物 |
+| 環境 | renewable energy | 再生能源 |
+| 環境 | subsidies for electric vehicles | 電動車補助 |
+| 環境 | infrastructure | 基礎建設 |
+| 環境 | recycling facilities | 回收設施 |
+| 環境 | a substantial proportion of | 相當大比例的… |
+| 環境 | global emissions | 全球排放量 |
+| 環境 | production methods | 生產方式 |
+| 環境 | outweigh | 勝過；比…更重要 |
+| 環境 | fossil fuels | 化石燃料 |
+| 環境 | carbon dioxide | 二氧化碳 |
+| 環境 | release … into the atmosphere | 排放到大氣中 |
+| 環境 | global warming | 全球暖化 |
+| 環境 | rising sea levels | 海平面上升 |
+| 環境 | extreme weather events | 極端氣候事件 |
+| 環境 | prolonged droughts | 長期乾旱 |
+| 環境 | food security | 糧食安全 |
+| 環境 | carbon neutrality | 碳中和 |
+| 環境 | carbon tax | 碳稅 |
+| 環境 | shift towards | 轉向… |
+| 環境 | exhaust fumes | 廢氣 |
+| 環境 | a major cause of | …的主要成因 |
+| 環境 | air pollution | 空氣污染 |
+| 環境 | long-term exposure to | 長期暴露於 |
+| 環境 | respiratory diseases | 呼吸道疾病 |
+| 環境 | plastic waste | 塑膠垃圾 |
+| 環境 | end up in | 最後落入… |
+| 環境 | marine life | 海洋生物 |
+| 環境 | contaminate | 污染（水源等） |
+| 環境 | ban single-use plastic bags | 禁用一次性塑膠袋 |
+| 環境 | reusable alternatives | 可重複使用的替代品 |
+| 環境 | on the verge of extinction | 瀕臨絕種 |
+| 環境 | habitat destruction | 棲地破壞 |
+| 環境 | deforestation | 森林砍伐 |
+| 環境 | poaching | 盜獵 |
+| 環境 | illegal wildlife trade | 非法野生動物交易 |
+| 環境 | nature reserves | 自然保護區 |
+| 環境 | endangered species | 瀕危物種 |
+| 環境 | biodiversity | 生物多樣性 |
+| 環境 | disrupt | 擾亂；破壞 |
+| 環境 | food chains | 食物鏈 |
+| 環境 | sugar cane | 甘蔗 |
+| 環境 | stalk | 莖；梗（通用） |
+| 環境 | be harvested | 被收割 |
+| 環境 | strip … from | 把…從…剝掉 |
+| 環境 | mill | （壓榨）工廠 |
+| 環境 | crush | 壓碎 |
+| 環境 | extract the juice | 榨出汁液 |
+| 環境 | anaerobic digester | 厭氧消化槽 |
+| 環境 | be fed into | 被送進… |
+| 環境 | break down | 分解 |
+| 環境 | organic waste | 有機廢物 |
+| 環境 | in the absence of | 在缺乏…的情況下 |
+| 環境 | biogas | 沼氣 |
+| 環境 | residue | 殘渣 |
+| 環境 | fertiliser | 肥料 |
+| 環境 | from A to B（數值） | 從 A 到 B |
+| 環境 | between A and B（年份） | 在 A 和 B 之間 |
+| 環境 | in recent decades | 近幾十年來 |
+| 環境 | tackle an issue | 處理問題 |
+| 環境 | take responsibility | 承擔責任 |
+| 環境 | play a decisive role | 扮演決定性的角色 |
+| 環境 | For instance, | 例如 |
+| 環境 | Similarly, | 同樣地 |
+| 環境 | thereby + V-ing | 進而… |
+| 環境 | no practical alternative | 沒有可行的替代方案 |
+| 環境 | address problems at their root | 從根本解決問題 |
+| 環境 | take the lead | 帶頭 |
+| 環境 | play a supporting role | 扮演輔助角色 |
