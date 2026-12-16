@@ -2031,3 +2031,9 @@
   - 🔤 /ɪmˈpruːv weɪst ˈmænɪdʒmənt/
   - 💡 動詞片語，改善廢棄物管理/垃圾處理（常用於環境保護與永續發展議題）。
   - 📝 Governments must invest in new technologies to improve waste management. (政府必須投資新技術來改善廢棄物管理。)
+
+## 2026-12-16
+- uphold
+  - 🔤 /ʌpˈhəʊld/
+  - 💡 v. 維持、支持、確認（法律或決定），常用於法律、制度或原則的語境（搭配詞：uphold the law）。
+  - 📝 The court decided to uphold the previous ruling. (法院決定維持先前的判決。)
