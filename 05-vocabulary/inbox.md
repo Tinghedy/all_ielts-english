@@ -2080,3 +2080,8 @@
 - 住宿費 通勤費 英
   - 💡 名詞，指住宿的費用與上班通勤的費用。
   - 📝 High living and commuting costs in the city can deter young professionals from moving there. (城市裡高昂的住宿與通勤費用可能會阻礙年輕專業人士搬到那裡。)
+- unnecessary stress
+  - ✏️ 原寫：unnecessary stres｜單字拼寫錯誤，字尾應為雙寫 s 的 stress。
+  - 🔤 /ʌnˈnes.ə.ser.i stres/
+  - 💡 n. 不必要的壓力（不可數名詞，常搭配 cause、reduce 或 relieve unnecessary stress）。
+  - 📝 Proper time management can significantly reduce unnecessary stress in the workplace. (適當的時間管理能顯著減少職場中不必要的壓力。)
