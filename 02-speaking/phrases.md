@@ -240,3 +240,4 @@
 | 法律 | lawbreaker | 違法者 |
 | 法律 | pose a threat to public safety | 構成…… |
 | 法律 | potent deterrent | 強而有力的嚇阻力量 |
+| 法律 | rehabilitate | 使復原、改造或恢復名譽 |
