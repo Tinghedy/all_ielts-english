@@ -343,3 +343,4 @@
 | 教育 | Students are under excessive pressure | 學生承受過大的壓力 |
 | 政府 | allocate more funding to | 分配更多資金在…… |
 | 環境 | Governments promote electric vehicles | 政府推廣電動車 |
+| 政府 | offer subsidies for Ving/N | 提供補助 |
