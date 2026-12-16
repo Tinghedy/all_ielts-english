@@ -2085,3 +2085,8 @@
   - 🔤 /ʌnˈnes.ə.ser.i stres/
   - 💡 n. 不必要的壓力（不可數名詞，常搭配 cause、reduce 或 relieve unnecessary stress）。
   - 📝 Proper time management can significantly reduce unnecessary stress in the workplace. (適當的時間管理能顯著減少職場中不必要的壓力。)
+- foster resilience 培養毅力
+  - ✏️ 原寫：foster reselience 培養毅力｜resilience 的拼字有誤，正確拼法為 resilience。
+  - 🔤 /ˈfɒs.tər rɪˈzɪl.jən.tʃəs/
+  - 💡 resilience (n.) 韌性、恢復力，常搭配 foster、build 或 develop。
+  - 📝 Educational programs should focus on fostering resilience in students to help them cope with academic stress. (教育計畫應著重於培養學生的韌性，以幫助他們應對學業壓力。)
