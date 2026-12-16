@@ -2041,3 +2041,7 @@
   - 🔤 /ˈpəʊ.tənt/
   - 💡 adj. 強效的、有影響力的（常指藥物、化學物質或論點非常有力量，如 a potent drug）
   - 📝 Technology has become a potent tool in modern education. (科技已成為現代教育中強而有力的工具。)
+- wrongdoing
+  - 🔤 /ˈrɒŋˌduː.ɪŋ/
+  - 💡 n. 不法行為、壞事（通常指違法或不道德的行為，多用作不可數名詞）
+  - 📝 The company was accused of financial wrongdoing and faced heavy fines. (這家公司被指控有財務不法行為並面臨重罰。)
