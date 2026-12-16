@@ -2090,3 +2090,7 @@
   - 🔤 /ˈfɒs.tər rɪˈzɪl.jən.tʃəs/
   - 💡 resilience (n.) 韌性、恢復力，常搭配 foster、build 或 develop。
   - 📝 Educational programs should focus on fostering resilience in students to help them cope with academic stress. (教育計畫應著重於培養學生的韌性，以幫助他們應對學業壓力。)
+- vocation
+  - 🔤 /vəʊˈkeɪ.ʃən/
+  - 💡 n. 天職，使命；行業，職業（常指具備強烈熱忱的終身事業）
+  - 📝 Teaching should be viewed as a true vocation rather than just a way to earn a living. (教學應該被視為一項真正的天職，而不僅僅是一種謀生手段。)
