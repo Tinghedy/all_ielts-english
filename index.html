@@ -83,6 +83,46 @@
   .filters button { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
     padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
   .filters button.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  button.ghost { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px;
+    padding: 9px 18px; font: inherit; cursor: pointer; }
+  button.primary, button.ghost { white-space: nowrap; }
+  .icon { background: none; border: 0; padding: 0 3px; cursor: pointer; font-size: 13px; opacity: .4; }
+  .icon:hover { opacity: 1; }
+  .notes .due { float: right; }
+  .flashcard { text-align: center; padding: 32px 8px 20px; cursor: pointer; user-select: none; }
+  .flashcard .q { font-size: 22px; font-weight: 600; }
+  .flashcard .a { font-size: 20px; margin-top: 16px; color: var(--accent); }
+  .flashcard .sub { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .viz svg { width: 100%; height: auto; display: block; margin-top: 8px; }
+  .viz text { fill: var(--ink); font-size: 12px; font-family: inherit; }
+  .viz .t { font-size: 15px; font-weight: 600; }
+  .viz .m { fill: var(--muted); font-size: 11px; }
+  .viz .axis { stroke: var(--line); }
+  .viz .lineS { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linejoin: round; }
+  .viz .dot { fill: var(--accent); }
+  .viz .s1 { fill: var(--accent); fill-opacity: .4; }
+  .viz .s2 { fill: var(--accent); }
+  .viz .box { fill: var(--chip); stroke: var(--line); }
+  .viz .head { fill: var(--chip); }
+  .viz .cellLine { stroke: var(--line); }
+  .viz .arrow { stroke: var(--muted); stroke-width: 2; fill: none; }
+  .viz .hot { cursor: pointer; }
+  .viz .hit { fill: none; stroke: transparent; stroke-width: 22; stroke-linecap: round; stroke-linejoin: round; }
+  .viz .area { fill: transparent; }
+  .viz .hot:hover .hit { stroke: var(--accent); stroke-opacity: .12; }
+  .viz .hot:hover .area { fill: var(--accent); fill-opacity: .08; }
+  .viz .hot:hover .hl { opacity: .8; }
+  .viz .sel .hit, .viz .quiz .hit { stroke: var(--warn); stroke-opacity: .25; }
+  .viz .sel .area, .viz .quiz .area { fill: var(--warn); fill-opacity: .14; }
+  .viz .sel .hl, .viz .quiz .hl { stroke: var(--warn); stroke-width: 3; }
+  .viz .quiz .hit, .viz .quiz .area, .viz .quiz .hl { animation: pulse .8s infinite alternate; }
+  .viz .badge circle { fill: var(--warn); }
+  .viz .badge text { fill: #fff; font-size: 12px; font-weight: 700; }
+  .viz .badge.sel circle { fill: var(--accent); }
+  .viz .badge.quiz circle { fill: var(--accent); animation: pulse .6s infinite alternate; }
+  .viz .sel .t, .viz .quiz .t { fill: var(--warn); }
+  #t1VizPanel h3 { font-size: 15px; margin: 0 0 8px; }
+  #t1VizPanel .ex { margin-top: 10px; padding: 8px 10px; background: var(--chip); border-radius: 6px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -91,6 +131,7 @@
   <nav>
     <button data-tab="quick" class="on">隨手記</button>
     <button data-tab="speaking">口語常用</button>
+    <button data-tab="task1">Task 1 句型</button>
     <button data-tab="vocab" hidden>記單字</button>
     <button data-tab="log" hidden>每日紀錄</button>
     <button data-tab="browse">查單字</button>
@@ -128,6 +169,69 @@
     <div class="hint" id="speakingCount"></div>
     <div class="tablewrap"><table><thead><tr><th>英文句型</th><th>中文語意</th><th>情境／功能</th></tr></thead>
       <tbody id="speakingRows"></tbody></table></div>
+  </div>
+</section>
+
+<section id="task1">
+  <div class="filters" id="t1ViewTabs" style="margin-top:0">
+    <button type="button" data-view="list">📋 列表</button><button type="button" data-view="viz">📊 圖解</button>
+  </div>
+  <div id="t1Viz" class="viz" hidden>
+    <div class="card">
+      <div class="filters" id="t1VizTabs" style="margin-top:0"></div>
+      <div class="hint">點圖上的紅色數字，或直接點線段、長條、扇形、表格列、流程方塊，看該怎麼描述。</div>
+      <div id="t1VizSvg"></div>
+      <div class="row"><button type="button" class="ghost" id="t1Quiz">🎲 隨機考我</button></div>
+    </div>
+    <div class="card" id="t1VizPanel"><span class="hint">還沒點選任何地方</span></div>
+  </div>
+  <div id="t1Main">
+    <form class="card" id="t1Form">
+      <div class="grid">
+        <div class="full"><label>圖表類型</label>
+          <div class="seg">
+            <label><input type="radio" name="chartType" value="general" checked>通用</label>
+            <label><input type="radio" name="chartType" value="pie">圓餅圖</label>
+            <label><input type="radio" name="chartType" value="bar">長條圖</label>
+            <label><input type="radio" name="chartType" value="line">折線圖</label>
+            <label><input type="radio" name="chartType" value="table">表格</label>
+            <label><input type="radio" name="chartType" value="process">流程圖</label>
+          </div></div>
+        <div class="full"><label>段落</label>
+          <div class="seg">
+            <label><input type="radio" name="section" value="intro">開頭改寫</label>
+            <label><input type="radio" name="section" value="overview">總覽</label>
+            <label><input type="radio" name="section" value="details" checked>描述細節</label>
+            <label><input type="radio" name="section" value="linking">連接詞</label>
+            <label><input type="radio" name="section" value="verbs">常用動詞</label>
+          </div></div>
+        <div class="full"><label>英文句型 / 片語</label><input name="en" required autocapitalize="off" placeholder="e.g. rose sharply to…"></div>
+        <div class="full"><label>中文意思</label><input name="zh" required placeholder="急劇上升到……"></div>
+        <div class="full"><label>用法提醒（選填）</label><input name="note" placeholder="例如：流程圖要用被動語態"></div>
+      </div>
+      <div class="row"><span class="msg" id="t1Msg"></span>
+        <button type="button" class="ghost" id="t1Cancel" hidden>取消編輯</button>
+        <button class="primary" id="t1Submit">加入 ⏎</button></div>
+    </form>
+    <div class="card">
+      <div class="row" style="margin-top:0"><input id="t1Q" style="flex:1" placeholder="搜尋中文、英文或用法提醒…">
+        <button type="button" class="primary" id="t1Review">複習模式</button></div>
+      <div class="filters" id="t1ChartFilters"></div>
+      <div class="filters" id="t1SectionFilters" style="margin-top:0"></div>
+      <div class="hint"><span id="t1Count"></span><span id="t1PendingBox" hidden>｜<b id="t1PendingN"></b> 筆複習紀錄還沒存檔 <a href="#" id="t1SavePending">立即存檔</a></span>
+        ｜<a href="#" id="t1Copy">📋 複製目前列表</a></div>
+      <ul class="notes" id="t1List"></ul>
+    </div>
+  </div>
+  <div class="card" id="t1ReviewBox" hidden>
+    <div class="hint" id="t1Progress"></div>
+    <div class="flashcard" id="t1Card"></div>
+    <div class="row" style="justify-content:center">
+      <button type="button" class="primary" id="t1Flip">翻出英文</button>
+      <button type="button" class="ghost" id="t1Forgot" hidden>不記得</button>
+      <button type="button" class="primary" id="t1Knew" hidden>記得</button>
+    </div>
+    <div class="row"><span class="msg" id="t1ReviewMsg"></span><button type="button" class="ghost" id="t1End">結束複習並存檔</button></div>
   </div>
 </section>
 
@@ -699,7 +803,7 @@ function speakable(s) {
     .replace(/[\[\]{}|／_…]+/g, " ")
     .replace(/\s+/g, " ").trim();
 }
-const sayBtn = s => speakable(s) ? `<button type="button" class="say" title="播放發音" data-say="${esc(speakable(s))}">🔊</button>` : "";
+const sayBtn = (s, lang) => speakable(s) ? `<button type="button" class="say" title="播放發音" data-say="${esc(speakable(s))}"${lang ? ` data-lang="${lang}"` : ""}>🔊</button>` : "";
 
 async function dictAudio(word) {
   if (audioCache.has(word)) return audioCache.get(word);
@@ -727,13 +831,13 @@ function stopSay() {
   if ("speechSynthesis" in window) speechSynthesis.cancel();
 }
 
-async function say(text, btn) {
+async function say(text, btn, lang) {  // lang：指定口音，不給就用發音列的設定
   stopSay();
   if (!text) return;
   const done = () => { btn?.classList.remove("playing"); if (nowPlaying?.btn === btn) nowPlaying = null; };
   btn?.classList.add("playing");
   nowPlaying = { btn };
-  const { accent, rate } = voicePref;
+  const { rate } = voicePref, accent = lang || voicePref.accent;
   if (/^[a-z][a-z'-]*$/i.test(text)) {
     const a = await dictAudio(text.toLowerCase());
     const url = a?.[accent];  // 沒有該口音的真人錄音就改用該口音的 TTS，不混用
@@ -759,7 +863,7 @@ document.addEventListener("click", e => {
   if (!b) return;
   e.preventDefault();
   if (b.classList.contains("playing")) return stopSay();
-  say(b.dataset.say, b);
+  say(b.dataset.say, b, b.dataset.lang);
 });
 
 function renderVoicebar() {
@@ -788,6 +892,7 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
   if (!store) return;
   if (b.dataset.tab === "quick") { loadNotes(); $("#quickIn").focus(); }
   if (b.dataset.tab === "speaking") loadSpeaking();
+  if (b.dataset.tab === "task1") loadTask1();
   if (b.dataset.tab === "browse") loadVocab();
   if (b.dataset.tab === "progress") loadProgress();
 });
@@ -1024,6 +1129,791 @@ $("#speakingForm").onsubmit = async e => {
   });
 };
 
+// ---- Task 1 句型 ----
+// 存在 04-writing/task1-phrases.md；複習結果先暫存 localStorage，結束複習時一次寫回（GitHub 模式只產生 1 個 commit）
+const TASK1 = "04-writing/task1-phrases.md";
+const TASK1_HEADER = "| 圖表 | 段落 | 英文 | 中文 | 用法提醒 | 下次複習 | 階段 |";
+const T1_CHARTS = { general: "通用", pie: "圓餅", bar: "長條", line: "折線", table: "表格", process: "流程" };
+const T1_SECTIONS = { intro: "開頭改寫", overview: "總覽", details: "描述細節", linking: "連接詞", verbs: "常用動詞" };
+const T1_INTERVALS = [1, 3, 7, 14];  // 連續記得第 1、2、3、4+ 次後隔幾天
+const t1Key = p => p.en + "\u0001" + p.zh;
+const addDays = (d, n) => {
+  const x = new Date(d + "T12:00:00");
+  x.setDate(x.getDate() + n);
+  return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+};
+const t1Pending = () => { try { return JSON.parse(recall("t1Pending") || "{}"); } catch { return {}; } };
+const setT1Pending = o => remember("t1Pending", JSON.stringify(o));
+const t1State = p => ({ due: p.due, stage: p.stage, ...t1Pending()[t1Key(p)] });
+const t1IsDue = p => { const d = t1State(p).due; return !d || d <= today(); };
+
+let t1Items = [], t1Editing = null;
+let t1Chart = recall("t1Chart") || "ALL", t1Section = recall("t1Section") || "ALL";
+
+function parseTask1(text) {
+  const lines = (text || "").split("\n");
+  const h = lines.findIndex(l => l.trim().startsWith("| 圖表"));
+  const out = [];
+  if (h < 0) return out;
+  for (let i = h + 2; i < lines.length && lines[i].trim().startsWith("|"); i++) {
+    const c = splitRow(lines[i]);
+    if (!c[2] && !c[3]) continue;
+    out.push({ chartType: c[0] || "general", section: c[1] || "details", en: c[2] || "", zh: c[3] || "", note: c[4] || "", due: c[5] || "", stage: Number(c[6]) || 0 });
+  }
+  return out;
+}
+
+// 讀最新檔案 → fn 修改清單（丟錯就不存）→ 整張表重寫
+async function mutateTask1(fn, message) {
+  const text = await store.read(TASK1);
+  const list = parseTask1(text);
+  fn(list);
+  let pre = text !== null ? text.replace(/\n+$/, "").split("\n")
+    : ["# Task 1 句型庫", "", "> 雅思寫作 Task 1 常用句式與片語；「下次複習」「階段」由介面的複習模式自動更新。"];
+  let post = [];
+  const h = pre.findIndex(l => l.trim().startsWith("| 圖表"));
+  if (h >= 0) {
+    let e = h + 2;
+    while (e < pre.length && pre[e].trim().startsWith("|")) e++;
+    post = pre.slice(e);
+    pre = pre.slice(0, h);
+  }
+  if (pre.length && pre[pre.length - 1].trim()) pre.push("");
+  const rows = list.map(p => "| " + [p.chartType, p.section, p.en, p.zh, p.note, p.due, p.stage].map(cell).join(" | ") + " |");
+  await store.write(TASK1, save([...pre, TASK1_HEADER, "|---|---|---|---|---|---|---|", ...rows, ...post]), message);
+  t1Items = list;
+}
+
+async function loadTask1() {
+  t1Items = parseTask1(await store.read(TASK1));
+  renderTask1Filters();
+  renderTask1();
+}
+
+function renderTask1Filters() {
+  const row = (el, map, cur, set) => {
+    el.innerHTML = [["ALL", "全部"], ...Object.entries(map)].map(([v, l]) =>
+      `<button type="button" data-v="${v}"${cur === v ? ' class="on"' : ""}>${l}</button>`).join("");
+    el.querySelectorAll("button").forEach(b => b.onclick = () => { set(b.dataset.v); renderTask1Filters(); renderTask1(); });
+  };
+  row($("#t1ChartFilters"), T1_CHARTS, t1Chart, v => remember("t1Chart", t1Chart = v));
+  row($("#t1SectionFilters"), T1_SECTIONS, t1Section, v => remember("t1Section", t1Section = v));
+}
+
+function t1Filtered() {
+  const q = $("#t1Q").value.trim().toLowerCase();
+  return t1Items.filter(p =>
+    (t1Chart === "ALL" || p.chartType === t1Chart) && (t1Section === "ALL" || p.section === t1Section) &&
+    (!q || [p.en, p.zh, p.note].join(" ").toLowerCase().includes(q)));
+}
+
+const t1Chips = p => `<span class="chip">${esc(T1_CHARTS[p.chartType] || p.chartType)}</span> <span class="chip">${esc(T1_SECTIONS[p.section] || p.section)}</span>`;
+
+function renderTask1() {
+  const rows = t1Filtered();
+  const due = rows.filter(t1IsDue).length;
+  const pend = Object.keys(t1Pending()).length;
+  $("#t1Count").textContent = `${rows.length} / ${t1Items.length} 筆｜今天要複習 ${due} 筆`;
+  $("#t1Review").textContent = `複習模式（${due}）`;
+  $("#t1PendingBox").hidden = !pend;
+  $("#t1PendingN").textContent = pend;
+  $("#t1List").innerHTML = rows.length ? rows.map(p => {
+    const i = t1Items.indexOf(p), d = t1State(p).due;
+    return `<li>${esc(p.zh)}｜${esc(p.en)}${sayBtn(p.en, "en-GB")}${T1_VERB_PIC[p.en] ? `<button type="button" class="icon" data-pic="${esc(p.en)}" title="看它用在哪張流程圖">🖼</button>` : ""}<button type="button" class="icon" data-edit="${i}" title="編輯">✏️</button><button type="button" class="icon" data-del="${i}" title="刪除">🗑</button>
+      <div class="sub">${t1Chips(p)}${p.note ? " " + esc(p.note) : ""}<span class="due">${d && d > today() ? "下次 " + esc(d) : "今天複習"}</span></div></li>`;
+  }).join("") : `<li class="hint">${t1Items.length ? `目前的篩選條件下沒有句型（資料都還在，共 ${t1Items.length} 筆）。<a href="#" id="t1Clear">清除篩選</a>` : "還沒有句型"}</li>`;
+  const clr = $("#t1Clear");
+  if (clr) clr.onclick = e => {
+    e.preventDefault();
+    remember("t1Chart", t1Chart = "ALL"); remember("t1Section", t1Section = "ALL");
+    $("#t1Q").value = "";
+    renderTask1Filters(); renderTask1();
+  };
+}
+$("#t1Q").oninput = renderTask1;
+
+$("#t1Copy").onclick = async e => {
+  e.preventDefault();
+  try {
+    await navigator.clipboard.writeText(t1Filtered().map(p => `${p.zh}｜${p.en}`).join("\n"));
+    e.target.textContent = "✓ 已複製";
+  } catch { e.target.textContent = "複製失敗"; }
+  setTimeout(() => e.target.textContent = "📋 複製目前列表", 1500);
+};
+
+// 編輯 / 刪除
+function t1ResetForm() {
+  t1Editing = null;
+  const f = $("#t1Form").elements;
+  ["en", "zh", "note"].forEach(n => f[n].value = "");
+  $("#t1Submit").textContent = "加入 ⏎";
+  $("#t1Cancel").hidden = true;
+}
+$("#t1Cancel").onclick = () => { t1ResetForm(); flash($("#t1Msg"), ""); };
+
+$("#t1List").onclick = async e => {
+  const pic = e.target.closest("[data-pic]");
+  if (pic) return t1OpenVerb(pic.dataset.pic);
+  const b = e.target.closest("[data-edit], [data-del]");
+  if (!b) return;
+  const p = t1Items[b.dataset.edit ?? b.dataset.del];
+  if (!p) return;
+  if (b.dataset.edit !== undefined) {
+    t1Editing = p;
+    const f = $("#t1Form").elements;
+    f.chartType.value = p.chartType; f.section.value = p.section;
+    f.en.value = p.en; f.zh.value = p.zh; f.note.value = p.note;
+    $("#t1Submit").textContent = "儲存修改";
+    $("#t1Cancel").hidden = false;
+    flash($("#t1Msg"), "編輯中：" + p.zh);
+    $("#t1Form").scrollIntoView({ behavior: "smooth" });
+    f.en.focus();
+    return;
+  }
+  if (!confirm(`刪除這筆？\n${p.zh}｜${p.en}`)) return;
+  try {
+    await mutateTask1(list => {
+      const i = list.findIndex(x => t1Key(x) === t1Key(p));
+      if (i >= 0) list.splice(i, 1);
+    }, `Task 1 句型：刪除 ${p.en.slice(0, 40)}`);
+    const pend = t1Pending(); delete pend[t1Key(p)]; setT1Pending(pend);
+    if (t1Editing && t1Key(t1Editing) === t1Key(p)) t1ResetForm();
+    flash($("#t1Msg"), "✓ 已刪除：" + p.zh);
+    renderTask1();
+  } catch (err) { flash($("#t1Msg"), "沒刪到：" + err.message, true); }
+};
+
+$("#t1Form").onsubmit = async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  const p = { chartType: f.chartType, section: f.section, en: cell(f.en), zh: cell(f.zh), note: cell(f.note) };
+  if (!p.en || !p.zh) return flash($("#t1Msg"), "英文和中文都要填", true);
+  const old = t1Editing;
+  flash($("#t1Msg"), "存檔中…");
+  await busy($("#t1Submit"), async () => {
+    try {
+      await mutateTask1(list => {
+        const dup = list.find(x => t1Key(x) === t1Key(p));
+        if (old) {
+          const i = list.findIndex(x => t1Key(x) === t1Key(old));
+          if (i < 0) throw new Error("找不到原本那筆，可能已被刪除");
+          if (dup && dup !== list[i]) throw new Error("已經有一模一樣的句型");
+          Object.assign(list[i], p);
+        } else {
+          if (dup) throw new Error("這筆已經有了");
+          list.push({ ...p, due: today(), stage: 0 });
+        }
+      }, `Task 1 句型：${old ? "修改 " : ""}${p.en.slice(0, 40)}`);
+      if (old && t1Key(old) !== t1Key(p)) {  // 改了英文 / 中文：把暫存的複習紀錄搬到新 key
+        const pend = t1Pending();
+        if (pend[t1Key(old)]) { pend[t1Key(p)] = pend[t1Key(old)]; delete pend[t1Key(old)]; setT1Pending(pend); }
+      }
+      flash($("#t1Msg"), old ? `✓ 已修改：${p.zh}｜${p.en}` : `✓ 已加入：${p.zh}｜${p.en}`);
+      t1ResetForm();
+      renderTask1();
+      e.target.elements.en.focus();
+    } catch (err) { flash($("#t1Msg"), err.message, true); }
+  });
+};
+
+// 複習模式
+let t1Queue = [], t1Cur = null, t1Total = 0;
+
+async function t1SavePending() {
+  const pend = t1Pending(), n = Object.keys(pend).length;
+  if (!n) return 0;
+  await mutateTask1(list => list.forEach(x => { const s = pend[t1Key(x)]; if (s) Object.assign(x, s); }), `Task 1 句型：複習 ${n} 筆`);
+  setT1Pending({});
+  return n;
+}
+$("#t1SavePending").onclick = async e => {
+  e.preventDefault();
+  try { flash($("#t1Msg"), `✓ 已存 ${await t1SavePending()} 筆複習紀錄`); renderTask1(); }
+  catch (err) { flash($("#t1Msg"), "存檔失敗：" + err.message, true); }
+};
+
+function t1ShowButtons(flipped) {
+  $("#t1Flip").hidden = flipped;
+  $("#t1Knew").hidden = $("#t1Forgot").hidden = !flipped;
+}
+
+function t1Next() {
+  t1Cur = t1Queue.shift();
+  const done = t1Total - t1Queue.length - (t1Cur ? 1 : 0);
+  $("#t1Progress").textContent = `${done} / ${t1Total}`;
+  if (!t1Cur) {
+    $("#t1Card").innerHTML = `<div class="q">${t1Total ? "🎉 這輪複習完成" : "目前沒有到期的句型"}</div>`;
+    $("#t1Flip").hidden = $("#t1Knew").hidden = $("#t1Forgot").hidden = true;
+    $("#t1End").textContent = "存檔並回列表";
+    return;
+  }
+  $("#t1Card").innerHTML = `<div class="q">${esc(t1Cur.zh)}</div><div class="sub">${t1Chips(t1Cur)}</div>`;
+  t1ShowButtons(false);
+}
+
+function t1Flip() {
+  if (!t1Cur || $("#t1Flip").hidden) return;  // 已翻開就不重複
+  $("#t1Card").insertAdjacentHTML("beforeend",
+    `<div class="a">${esc(t1Cur.en)}${sayBtn(t1Cur.en, "en-GB")}</div>${t1Cur.note ? `<div class="sub">💡 ${esc(t1Cur.note)}</div>` : ""}`
+    + (T1_VERB_PIC[t1Cur.en] ? `<div class="sub">📝 ${esc(T1_VERB_PIC[t1Cur.en][2])}${sayBtn(T1_VERB_PIC[t1Cur.en][2], "en-GB")}</div>`
+      + `<div class="viz">${t1SceneSvg(T1_VERB_PIC[t1Cur.en][0], T1_VERB_PIC[t1Cur.en][1])}</div>` : ""));
+  t1ShowButtons(true);
+}
+$("#t1Flip").onclick = t1Flip;
+$("#t1Card").onclick = e => { if (!e.target.closest(".say")) t1Flip(); };
+
+function t1Grade(ok) {
+  if (!t1Cur) return;
+  const s = t1State(t1Cur);
+  const pend = t1Pending();
+  pend[t1Key(t1Cur)] = ok
+    ? { due: addDays(today(), T1_INTERVALS[Math.min(s.stage, T1_INTERVALS.length - 1)]), stage: s.stage + 1 }
+    : { due: addDays(today(), 1), stage: 0 };
+  setT1Pending(pend);
+  t1Next();
+}
+$("#t1Knew").onclick = () => t1Grade(true);
+$("#t1Forgot").onclick = () => t1Grade(false);
+
+$("#t1Review").onclick = () => {
+  stopSay();
+  t1Queue = t1Filtered().filter(t1IsDue);
+  for (let i = t1Queue.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t1Queue[i], t1Queue[j]] = [t1Queue[j], t1Queue[i]]; }
+  t1Total = t1Queue.length;
+  $("#t1Main").hidden = $("#t1Viz").hidden = $("#t1ViewTabs").hidden = true;
+  $("#t1ReviewBox").hidden = false;
+  $("#t1End").textContent = "結束複習並存檔";
+  flash($("#t1ReviewMsg"), "");
+  t1Next();
+};
+
+$("#t1End").onclick = async () => {
+  stopSay();
+  flash($("#t1ReviewMsg"), "存檔中…");
+  await busy($("#t1End"), async () => {
+    try {
+      const n = await t1SavePending();
+      flash($("#t1Msg"), n ? `✓ 已存 ${n} 筆複習紀錄` : "");
+      $("#t1ReviewBox").hidden = true;
+      $("#t1ViewTabs").hidden = false;
+      t1SetView(t1View);
+      renderTask1();
+    } catch (err) { flash($("#t1ReviewMsg"), "存檔失敗（紀錄還暫存在瀏覽器，可稍後再存）：" + err.message, true); }
+  });
+};
+
+// ---- Task 1 圖解：點圖表的某個部位 → 顯示該用的句型 ----
+// 每個熱點用 keys 比對句型庫的英文（不分大小寫），比對不到也會顯示內建的範例句
+const tx = (x, y, t, anchor = "middle", cls = "") => `<text x="${x}" y="${y}" text-anchor="${anchor}"${cls ? ` class="${cls}"` : ""}>${esc(t)}</text>`;
+const hot = (id, inner) => `<g class="hot" data-hot="${id}">${inner}</g>`;
+const T1_TITLE_KEYS = ["The chart compares", "The diagram illustrates"];
+
+const T1_VIZ = [
+  { key: "line", label: "折線圖", build() {
+    const yrs = [2000, 2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020];
+    const v = [20, 23, 19, 22, 20, 32, 48, 60, 50, 40, 40];
+    const X = i => 60 + i * 51, Y = d => 290 - d * 230 / 70;
+    const pts = (a, b) => v.slice(a, b + 1).map((d, j) => `${X(a + j)},${Y(d)}`).join(" ");
+    const seg = (id, a, b) => hot(id, `<polyline class="hit" points="${pts(a, b)}"/>`);
+    return {
+      title: "Visitors to a city museum, 2000–2020 (thousands)",
+      svg: [0, 20, 40, 60].map(g => `<line class="axis" x1="60" x2="570" y1="${Y(g)}" y2="${Y(g)}"/>${tx(50, Y(g) + 4, g, "end", "m")}`).join("")
+        + yrs.map((y, i) => tx(X(i), 310, y, "middle", "m")).join("")
+        + `<polyline class="lineS" points="${pts(0, 10)}"/>` + v.map((d, i) => `<circle class="dot" cx="${X(i)}" cy="${Y(d)}" r="3.5"/>`).join("")
+        + seg("fluct", 0, 4) + seg("rise", 4, 7) + seg("fall", 7, 9) + seg("stable", 9, 10)
+        + hot("peak", `<circle class="hit" cx="${X(7)}" cy="${Y(60)}" r="6"/>`),
+      hots: [
+        { id: "title", label: "題目 → 開頭改寫", keys: [...T1_TITLE_KEYS, "20-year"], badge: [22, 24],
+          ex: "The line graph illustrates the number of visitors to a city museum over a 20-year period, from 2000 to 2020." },
+        { id: "overall", label: "整體趨勢 → Overview", keys: ["Overall,"], badge: [580, 24],
+          ex: "Overall, visitor numbers rose considerably over the period, despite a decline after reaching a peak in 2014." },
+        { id: "fluct", label: "2000–2008 上下小幅波動", keys: ["fluctuated"], badge: [X(2), Y(23) - 20],
+          ex: "Between 2000 and 2008, the figure fluctuated slightly around 20,000." },
+        { id: "rise", label: "2008–2014 急升", keys: ["rose sharply", "The figure rose from", "significant /", "doubled"], badge: [X(5.5) - 22, Y(40)],
+          ex: "Visitor numbers then rose sharply from 20,000 to 60,000 in 2014, a threefold increase in just six years." },
+        { id: "peak", label: "2014 最高點", keys: ["reached a peak"], badge: [X(7), Y(60) - 22],
+          ex: "The figure reached a peak of 60,000 in 2014." },
+        { id: "fall", label: "2014–2018 下降", keys: ["fell from"], badge: [X(8) + 22, Y(50) - 6],
+          ex: "After that, it fell from 60,000 to 40,000 in 2018." },
+        { id: "stable", label: "2018–2020 持平", keys: ["remained stable", "remained unchanged", "stood at"], badge: [X(9.5), Y(40) - 20],
+          ex: "The figure then remained stable at 40,000 until the end of the period." },
+      ],
+    };
+  } },
+  { key: "bar", label: "長條圖", build() {
+    const cats = [["Cinema", 40, 52], ["Sports", 30, 30], ["Concerts", 18, 38], ["Museums", 26, 15]];
+    const Y = d => 290 - d * 230 / 60, gx = i => 80 + i * 125;
+    const bar = (i, k) => { const d = cats[i][k], x = gx(i) + (k === 1 ? 6 : 50);
+      return `<rect class="hl s${k}" x="${x}" y="${Y(d)}" width="40" height="${290 - Y(d)}"/>${tx(x + 20, Y(d) - 5, d + "%", "middle", "m")}`; };
+    return {
+      title: "Adults attending four types of events, 2010 and 2020 (%)",
+      svg: [0, 20, 40, 60].map(g => `<line class="axis" x1="60" x2="580" y1="${Y(g)}" y2="${Y(g)}"/>${tx(50, Y(g) + 4, g, "end", "m")}`).join("")
+        + cats.map((c, i) => tx(gx(i) + 48, 310, c[0])).join("")
+        + `<rect class="s1" x="420" y="38" width="12" height="12"/>${tx(437, 48, "2010", "start", "m")}<rect class="s2" x="480" y="38" width="12" height="12"/>${tx(497, 48, "2020", "start", "m")}`
+        + bar(0, 1) + hot("first", bar(0, 2)) + hot("same", bar(1, 1) + bar(1, 2))
+        + hot("double", bar(2, 1) + bar(2, 2)) + hot("drop", bar(3, 1) + bar(3, 2)),
+      hots: [
+        { id: "title", label: "題目 → 開頭改寫", keys: [...T1_TITLE_KEYS, "Each bar represents"], badge: [22, 24],
+          ex: "The bar chart compares the percentage of adults who attended four types of events in 2010 and 2020." },
+        { id: "overall", label: "整體趨勢 → Overview", keys: ["Overall,"], badge: [580, 24],
+          ex: "Overall, cinema was the most popular event in both years, while concerts saw the most dramatic growth." },
+        { id: "first", label: "最高的長條（排名）", keys: ["ranks first", "ranked second", "by far", "far / much"], badge: [gx(0) + 70, Y(52) - 30],
+          ex: "Cinema ranked first in both years, followed by sports in 2010 and concerts in 2020." },
+        { id: "same", label: "兩年一樣高", keys: ["remained unchanged", "remained stable"], badge: [gx(1) + 48, Y(30) - 32],
+          ex: "Attendance at sports events remained unchanged at 30%." },
+        { id: "double", label: "成長超過一倍", keys: ["doubled", "rose by", "percentage points", "became more"], badge: [gx(2) + 26, Y(18) - 30],
+          ex: "The figure for concerts more than doubled, rising by 20 percentage points from 18% to 38%." },
+        { id: "overtook", label: "排名超越", keys: ["overtook"], badge: [gx(2) + 70, Y(38) - 30],
+          ex: "Concerts overtook sports to become the second most popular event in 2020." },
+        { id: "drop", label: "下降、變冷門", keys: ["fell from", "less common", "became more / less", "By contrast"], badge: [gx(3) + 26, Y(26) - 30],
+          ex: "Museums, by contrast, became less popular, with attendance falling from 26% to 15%." },
+        { id: "twice", label: "倍數比較（Sports vs Museums 2020）", keys: ["twice as", "slightly higher"], badge: [gx(3) + 70, Y(15) - 30],
+          ex: "In 2020, the figure for sports was twice as high as that for museums." },
+      ],
+    };
+  } },
+  { key: "pie", label: "圓餅圖", build() {
+    const parts = [["Housing", 40], ["Food", 25], ["Transport", 15], ["Leisure", 12], ["Other", 8]];
+    const cx = 230, cy = 185, r = 115, ops = [1, .78, .58, .42, .28];
+    let a = -Math.PI / 2;
+    const P = (ang, rr) => [cx + rr * Math.cos(ang), cy + rr * Math.sin(ang)];
+    const sl = parts.map(([name, pct], i) => {
+      const a0 = a, a1 = a + pct / 100 * 2 * Math.PI, mid = (a0 + a1) / 2; a = a1;
+      const [x0, y0] = P(a0, r), [x1, y1] = P(a1, r), [lx, ly] = P(mid, r + 22);
+      return { mid, svg: `<path class="hl" style="fill:var(--accent);fill-opacity:${ops[i]};stroke:var(--card);stroke-width:2" d="M${cx},${cy} L${x0},${y0} A${r},${r} 0 ${pct > 50 ? 1 : 0} 1 ${x1},${y1} Z"/>`
+        + tx(lx, ly + 4, `${name} ${pct}%`, lx < cx - 5 ? "end" : "start") };
+    });
+    const b = (i, k = .62) => P(sl[i].mid, r * k);
+    return {
+      title: "How a typical household spent its budget in 2020",
+      svg: hot("largest", sl[0].svg) + hot("quarter", sl[1].svg) + hot("resp", sl[2].svg + sl[3].svg) + hot("small", sl[4].svg)
+        + `<g class="hot" data-hot="comprise"><rect class="area" x="430" y="90" width="150" height="190" rx="8"/>`
+        + parts.map(([n, p], i) => `<rect x="445" y="${108 + i * 32}" width="14" height="14" style="fill:var(--accent);fill-opacity:${ops[i]}"/>${tx(466, 120 + i * 32, n, "start")}`).join("") + `</g>`,
+      hots: [
+        { id: "title", label: "題目 → 開頭改寫", keys: T1_TITLE_KEYS, badge: [22, 24],
+          ex: "The pie chart illustrates how a typical household budget was divided in 2020." },
+        { id: "overall", label: "整體 → Overview", keys: ["Overall,"], badge: [580, 24],
+          ex: "Overall, housing and food together made up almost two-thirds of the budget." },
+        { id: "largest", label: "最大的一塊", keys: ["largest proportion", "represented"], badge: b(0),
+          ex: "Housing accounted for the largest proportion of the budget, at 40%." },
+        { id: "quarter", label: "剛好四分之一", keys: ["a quarter"], badge: b(1),
+          ex: "Food made up a quarter of total spending." },
+        { id: "resp", label: "兩塊一起說（分別）", keys: ["respectively"], badge: b(2, .7),
+          ex: "Transport and leisure represented 15% and 12% respectively." },
+        { id: "small", label: "最小的一塊", keys: ["slight", "the share of"], badge: b(4, .7),
+          ex: "Other expenses made up the smallest share, at only 8%." },
+        { id: "comprise", label: "整體由幾類組成", keys: ["comprised"], badge: [430, 90],
+          ex: "The budget comprised five categories." },
+      ],
+    };
+  } },
+  { key: "table", label: "表格", build() {
+    const rows = [["Reading", 61, 71, 78, 78, "reading"], ["Animated play", 10, 18, 10, 14, "animated"], ["Playing", 21, 26, 14, 26, "playing"], ["Photography", 7, 14, 17, 24, "photo"]];
+    const L = 40, C = i => 210 + i * 90, R = 570, top = 60, h = 34;
+    const line = (x1, y1, x2, y2) => `<line class="cellLine" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+    const rowY = i => top + h * (2 + i);
+    return {
+      title: "Adults taking part in leisure activities, 1990 and 2010 (%)",
+      svg: `<rect class="head" x="${L}" y="${top}" width="${R - L}" height="${h * 2}"/>`
+        + hot("years", `<rect class="area" x="${C(0)}" y="${top}" width="${R - C(0)}" height="${h}"/>${tx(C(1), top + 22, "1990")}${tx(C(3), top + 22, "2010")}`)
+        + hot("areas", `<rect class="area" x="${C(0)}" y="${top + h}" width="${R - C(0)}" height="${h}"/>` + ["Urban", "Rural", "Urban", "Rural"].map((t, i) => tx(C(i) + 45, top + h + 22, t)).join(""))
+        + rows.map((r, i) => hot(r[5], `<rect class="area" x="${L}" y="${rowY(i)}" width="${R - L}" height="${h}"/>${tx(L + 12, rowY(i) + 22, r[0], "start")}`
+          + r.slice(1, 5).map((d, j) => tx(C(j) + 45, rowY(i) + 22, d)).join(""))).join("")
+        + [0, 1, 2, 3, 4, 5, 6].map(i => line(L, top + h * i, R, top + h * i)).join("")
+        + line(C(0), top, C(0), rowY(4)) + line(C(2), top, C(2), rowY(4)) + [1, 3].map(i => line(C(i), top + h, C(i), rowY(4))).join(""),
+      hots: [
+        { id: "title", label: "題目 → 開頭改寫", keys: ["The table illustrates", "the proportion of", "recreational"], badge: [22, 24],
+          ex: "The table illustrates the proportion of adults in urban and rural areas who took part in four leisure activities in 1990 and 2010." },
+        { id: "overall", label: "整體 → Overview", keys: ["Overall,", "by far the most popular", "least popular"], badge: [580, 24],
+          ex: "Overall, participation in reading and photography increased, whereas the figures for playing and animated play either fell or remained unchanged." },
+        { id: "years", label: "年份 → 改寫時間", keys: ["20-year", "between 1990", "In both 1990"], badge: [C(0) - 2, top + 17],
+          ex: "…between 1990 and 2010 / over a 20-year period." },
+        { id: "areas", label: "城鄉 → 改寫組別", keys: ["cities and the countryside", "rural figure", "in both urban", "higher proportion of rural"], badge: [C(0) - 2, top + h + 17],
+          ex: "The rural figure was higher than the urban one." },
+        { id: "reading", label: "Reading：一直最高", keys: ["attracted the highest", "attracted the largest", "Both figures", "had risen", "by far", "figure for reading", "most popular activity", "61% of urban", "adults who read"], badge: [22, rowY(0) + 17],
+          ex: "Reading consistently attracted the largest proportions of adults, and both figures had risen to 78% by 2010." },
+        { id: "animated", label: "Animated play：城市不變、鄉村小降", keys: ["remained stable", "least common", "whereas", "ranked third", "much smaller proportions"], badge: [22, rowY(1) + 17],
+          ex: "The urban figure for animated play remained stable at 10%, whereas the rural one fell slightly from 18% to 14%." },
+        { id: "playing", label: "Playing：城市下降、鄉村不變", keys: ["less common than", "corresponding figure", "remained unchanged", "fell from"], badge: [22, rowY(2) + 17],
+          ex: "Playing was less common, with the proportion of urban adults falling from 21% to 14%, while the corresponding figure for rural residents remained unchanged at 26%." },
+        { id: "photo", label: "Photography：兩地都升 10 個百分點", keys: ["percentage points", "with the urban figure rising", "overtook", "became more", "participating in photography", "grew in popularity"], badge: [22, rowY(3) + 17],
+          ex: "Photography became more popular, rising by 10 percentage points in both areas, and it overtook playing among urban adults." },
+      ],
+    };
+  } },
+  { key: "process", label: "流程圖", build() {
+    const st = ["Collection", "Sorting by colour", "Washing", "Crushing into cullet", "Melting at 1,500°C", "Moulding new bottles"];
+    const pos = [[40, 80], [225, 80], [410, 80], [410, 210], [225, 210], [40, 210]], w = 150, h = 56;
+    const box = i => `<rect class="box hl" x="${pos[i][0]}" y="${pos[i][1]}" width="${w}" height="${h}" rx="8"/>`
+      + tx(pos[i][0] + w / 2, pos[i][1] + 22, `Step ${i + 1}`, "middle", "m") + tx(pos[i][0] + w / 2, pos[i][1] + 41, st[i]);
+    const arr = (x1, y1, x2, y2) => `<line class="hit" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/><line class="arrow" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" marker-end="url(#t1Arrow)"/>`;
+    return {
+      title: "How glass bottles are recycled",
+      svg: `<defs><marker id="t1Arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>`
+        + hot("ends", box(0) + box(5)) + hot("passive", box(1)) + hot("treat", box(2) + box(4)) + hot("into", box(3))
+        + hot("next", arr(192, 108, 222, 108) + arr(377, 108, 407, 108) + arr(485, 138, 485, 207) + arr(408, 238, 378, 238) + arr(223, 238, 193, 238)),
+      hots: [
+        { id: "title", label: "題目 → 開頭改寫", keys: ["The diagram illustrates"], badge: [22, 24],
+          ex: "The diagram illustrates how glass bottles are recycled." },
+        { id: "overall", label: "整體 → Overview", keys: ["Overall,", "consists of", "beginning with"], badge: [580, 24],
+          ex: "Overall, the process consists of six distinct stages, beginning with the collection of used bottles and ending with the moulding of new ones." },
+        { id: "ends", label: "第一步和最後一步", keys: ["beginning with", "collect", "mould"], badge: [40, 80],
+          ex: "The process begins with the collection of used bottles and ends with the production of new ones." },
+        { id: "passive", label: "被動語態", keys: ["is processed into", "sort", "separate", "select"], badge: [225, 80],
+          ex: "The bottles are then sorted by colour." },
+        { id: "treat", label: "清洗＋熔化：機械與化學處理", keys: ["combination of", "wash", "melt", "heat"], badge: [410, 80],
+          ex: "The glass undergoes a combination of mechanical and chemical treatments, including washing and melting." },
+        { id: "into", label: "加工成……", keys: ["is processed into", "crush", "grind"], badge: [410, 210],
+          ex: "The clean glass is processed into small pieces known as cullet." },
+        { id: "next", label: "箭頭 → 銜接步驟", keys: ["Following this", "Once processed", "As a result", "transport", "deliver", "convey"], badge: [485, 175],
+          ex: "Once crushed, the cullet is melted at 1,500°C. Following this, it is moulded into new bottles." },
+      ],
+    };
+  } },
+];
+
+// ---- 動詞情境：每個流程圖動詞對應到一張典型 Task 1 流程圖的某一步 ----
+// [中文名, 英文標題, 版型 line / cycle, 步驟]
+const T1_SCENES = {
+  coffee: ["即溶咖啡", "How instant coffee is made", "line", ["Coffee cherries picked", "Beans dried in the sun", "Beans roasted", "Beans cooled", "Beans ground", "Hot water added", "Liquid freeze-dried", "Weighed & sealed in jars"]],
+  glass: ["玻璃回收", "How glass bottles are recycled", "line", ["Bottles collected", "Transported to plant", "Sorted by colour", "Washed", "Crushed into cullet", "Melted at 1,500°C", "Moulded into bottles", "Delivered to shops"]],
+  bricks: ["製磚", "How bricks are made", "line", ["Clay dug from the ground", "Mixed with sand & water", "Put into moulds", "Dried in the sun", "Fired in a kiln", "Cooled", "Packed & delivered"]],
+  cement: ["水泥", "How cement is produced", "line", ["Limestone & clay obtained", "Crushed into powder", "Mixed together", "Heated in a rotating kiln", "Ground into cement", "Packed in bags"]],
+  chocolate: ["巧克力", "How chocolate is produced", "line", ["Cocoa pods harvested", "Beans fermented", "Dried in the sun", "Roasted", "Shells removed", "Ground into paste", "Pressed & mixed with sugar", "Poured into moulds"]],
+  wool: ["羊毛織布", "From wool to fabric", "line", ["Sheep sheared", "Wool washed", "Wool dyed", "Fibres spun into yarn", "Yarn wound onto spools", "Woven into fabric", "Folded & packed"]],
+  paper: ["紙類回收", "How paper is recycled", "line", ["Waste paper collected", "Mixed with water & chemicals", "Ink dissolved & removed", "Pulp pressed flat", "Rolled & dried", "Cut into new sheets"]],
+  water: ["自來水處理", "How drinking water is treated", "line", ["Water drawn from a river", "Large objects removed", "Chemicals added", "Passed through filters", "Sterilised", "Quality checked & stored", "Piped to homes"]],
+  power: ["燃煤發電", "How a coal-fired power station works", "line", ["Coal burned in a furnace", "Water heated into steam", "Steam expands", "Turbine rotates", "Electricity generated", "Steam cooled", "Waste gases released"]],
+  fridge: ["冰箱原理", "How a refrigerator works", "cycle", ["Gas compressed", "Heat released outside", "Gas cools into liquid", "Liquid expands", "Evaporates & absorbs heat", "Gas circulates back"]],
+  biogas: ["沼氣", "How biogas is produced", "line", ["Animal waste collected", "Fed into a digester", "Bacteria break it down", "Gas accumulates", "Gas burned for energy", "Residue spread on fields"]],
+  incinerator: ["垃圾焚化", "How rubbish is incinerated", "line", ["Rubbish delivered", "Burned at 1,000°C", "Heat generates power", "Volume reduced by 90%", "Ash disposed of in landfill"]],
+  sugar: ["蔗糖", "How sugar is made from sugar cane", "line", ["Cane harvested", "Cane crushed", "Juice extracted", "Juice boiled", "Crystals spun & separated", "Sugar refined", "Dried & packed"]],
+  juice: ["柳橙汁", "How orange juice is produced", "line", ["Oranges picked", "Graded & selected", "Damaged fruit rejected", "Peeled & squeezed", "Heated to kill bacteria", "Poured into cartons", "Sealed & labelled", "Dispatched to shops"]],
+  smoke: ["煙燻魚", "How fish is smoked", "line", ["Fish cut into fillets", "Cured with salt", "Fire lit", "Fish smoked for hours", "Fish sliced", "Grilled or stored"]],
+  washer: ["洗衣機", "How a washing machine works", "line", ["Machine switched on", "Drum filled & heated", "Detergent added", "Drum spins faster", "Direction reverses", "Water drained", "Machine stops"]],
+  renovation: ["舊工廠改建", "Converting an old factory into a museum", "line", ["Building checked", "Power disconnected", "Old machines removed", "Walls restored", "Windows replaced", "Interior renovated", "Adapted as a museum"]],
+  forest: ["森林破壞與復原", "Deforestation and recovery", "line", ["Forest cut down", "Soil degraded", "Land altered for farming", "Farming stops", "Trees replanted", "Land recovers"]],
+  solar: ["太陽能電廠", "How a solar power plant works", "line", ["Mirrors reflect sunlight", "Tower absorbs heat", "Heat stored", "Water heated into steam", "Electricity generated"]],
+  watercycle: ["水循環", "The water cycle", "cycle", ["Sun heats sea water", "Water evaporates", "Vapour meets cold air", "Clouds form", "Rain falls", "Water flows back to sea"]],
+  frog: ["青蛙生命週期", "The life cycle of a frog", "cycle", ["Eggs laid in water", "Eggs hatch", "Tadpole develops", "Legs emerge", "Becomes an adult frog", "Frog reproduces"]],
+  salmon: ["鮭魚生命週期", "The life cycle of salmon", "cycle", ["Eggs incubate in gravel", "Young fish grow", "Migrate to the sea", "Mature at sea", "Return to spawn", "Some reared in fish farms"]],
+  plant: ["植物生命週期", "The life cycle of a plant", "cycle", ["Seed absorbs water", "Seed swells", "Shoot emerges", "Plant grows", "Flowers produce seeds", "Seeds spread by wind"]],
+};
+// 動詞 → [情境, 第幾步（0 起算）, 例句]
+const T1_VERB_PIC = {
+  "absorb": ["plant", 0, "The seed absorbs water from the soil."],
+  "accelerate": ["washer", 3, "The drum accelerates to spin the water out of the clothes."],
+  "accumulate": ["biogas", 3, "The gas accumulates at the top of the digester."],
+  "acquire": ["cement", 0, "Raw materials are acquired from a nearby quarry."],
+  "adapt": ["renovation", 6, "The building is adapted for use as a museum."],
+  "add": ["washer", 2, "Detergent is added to the water."],
+  "adjust": ["washer", 0, "The temperature is adjusted according to the type of clothes."],
+  "alter": ["forest", 2, "The land is altered for farming."],
+  "attach": ["juice", 6, "Labels are attached to the cartons."],
+  "be baked in the sun": ["bricks", 3, "The bricks are baked in the sun for 24 to 48 hours."],
+  "be made of / from": ["bricks", 0, "Bricks are made from clay."],
+  "be made up of": ["cement", 2, "Cement is made up of limestone and clay."],
+  "break down": ["biogas", 2, "Bacteria break down the waste inside the digester."],
+  "burn": ["power", 0, "Coal is burned in a furnace."],
+  "check": ["renovation", 0, "The building is first checked for safety."],
+  "chop": ["smoke", 2, "Wood is chopped to fuel the fire."],
+  "collect": ["glass", 0, "Used bottles are collected from homes."],
+  "combine": ["cement", 2, "The limestone and clay are combined."],
+  "come into being": ["watercycle", 3, "Clouds come into being as the vapour cools."],
+  "convey": ["glass", 1, "The bottles are conveyed to a recycling plant."],
+  "cool down": ["coffee", 3, "The roasted beans are cooled down."],
+  "crush": ["glass", 4, "The glass is crushed into small pieces called cullet."],
+  "cure": ["smoke", 1, "The fish is cured with salt to preserve it."],
+  "cut into": ["smoke", 0, "The fish is cut into fillets."],
+  "deforest": ["forest", 0, "Large areas of land are deforested."],
+  "degrade": ["forest", 1, "Without tree cover, the soil degrades quickly."],
+  "deliver": ["glass", 7, "The new bottles are delivered to shops."],
+  "disappear": ["incinerator", 3, "Most of the rubbish disappears, leaving only ash."],
+  "disconnect": ["renovation", 1, "The old power supply is disconnected."],
+  "dispatch": ["juice", 7, "The cartons are dispatched to supermarkets."],
+  "dispose of": ["incinerator", 4, "The remaining ash is disposed of in landfill."],
+  "dissolve": ["paper", 2, "The ink is dissolved by chemicals and removed."],
+  "draw": ["water", 0, "Water is drawn from a river."],
+  "dry in the sun": ["coffee", 1, "The beans are dried in the sun."],
+  "dye": ["wool", 2, "The clean wool is dyed."],
+  "wind": ["wool", 4, "The yarn is wound onto spools."],
+  "fade": ["wool", 2, "The wool is tested to ensure that the colour does not fade."],
+  "squeeze": ["juice", 3, "The oranges are squeezed to extract the juice."],
+  "refine": ["sugar", 5, "The raw sugar is refined."],
+  "reflect": ["solar", 0, "Mirrors reflect sunlight onto a central tower."],
+  "ferment": ["chocolate", 1, "The beans are left to ferment for about a week."],
+  "fill": ["washer", 1, "The drum is filled with water."],
+  "flatten out": ["paper", 3, "The pulp is flattened out into thin sheets."],
+  "fold": ["wool", 6, "The fabric is folded and packed."],
+  "form": ["watercycle", 3, "Clouds form as the vapour cools."],
+  "gain": ["frog", 2, "The tadpole gains weight and grows legs."],
+  "gather": ["watercycle", 5, "Rainwater gathers in rivers and lakes."],
+  "generate": ["power", 4, "Electricity is generated and sent to the national grid."],
+  "grade": ["juice", 1, "The oranges are graded according to size."],
+  "grill": ["smoke", 5, "The smoked fish can be grilled before serving."],
+  "grind": ["coffee", 4, "The roasted beans are ground into a fine powder."],
+  "harvest": ["sugar", 0, "The sugar cane is harvested."],
+  "heal": ["forest", 5, "Over time, the land heals and the forest returns."],
+  "heat": ["solar", 3, "The stored heat is used to heat water."],
+  "incinerate": ["incinerator", 1, "The rubbish is incinerated at around 1,000°C."],
+  "increase": ["power", 2, "The pressure increases as the steam expands."],
+  "ignite": ["smoke", 2, "The wood is ignited at the bottom of the smoker."],
+  "lay": ["frog", 0, "The female frog lays her eggs in water."],
+  "light": ["smoke", 2, "A fire is lit at the bottom of the smoker."],
+  "meet": ["watercycle", 2, "The warm vapour meets cold air higher up."],
+  "melt": ["glass", 5, "The cullet is melted at 1,500°C."],
+  "mix": ["bricks", 1, "The clay is mixed with sand and water."],
+  "mould": ["glass", 6, "The molten glass is moulded into new bottles."],
+  "spread": ["biogas", 5, "The remaining residue is spread on fields as fertiliser."],
+  "obtain": ["bricks", 0, "Clay is obtained by digging it from the ground."],
+  "pass": ["water", 3, "The water passes through a series of filters."],
+  "peel": ["juice", 3, "The oranges are peeled."],
+  "pick": ["coffee", 0, "The coffee cherries are picked by hand."],
+  "press": ["chocolate", 6, "The paste is pressed to extract cocoa butter."],
+  "process": ["paper", 1, "The waste paper is processed with water and chemicals."],
+  "produce": ["plant", 4, "The flowers produce seeds."],
+  "weigh": ["coffee", 7, "The coffee is weighed and sealed in jars."],
+  "put": ["bricks", 2, "The mixture is put into moulds."],
+  "record": ["water", 5, "The quality of the water is checked and recorded."],
+  "recycle": ["paper", 0, "Waste paper is collected so that it can be recycled."],
+  "reduce": ["incinerator", 3, "The volume of waste is reduced by around 90%."],
+  "start": ["washer", 0, "The washing cycle starts when the machine is switched on."],
+  "stop": ["washer", 6, "The machine stops when the cycle is complete."],
+  "reject": ["juice", 2, "Damaged oranges are rejected."],
+  "remove": ["water", 1, "Large objects are removed by a screen."],
+  "renew": ["forest", 4, "The forest is renewed by planting new trees."],
+  "renovate": ["renovation", 5, "The interior is renovated."],
+  "replace": ["renovation", 4, "The old windows are replaced."],
+  "restore": ["renovation", 3, "The original brick walls are restored."],
+  "reverse": ["washer", 4, "The drum reverses direction every few seconds."],
+  "revolve": ["cement", 3, "The kiln revolves slowly as the mixture is heated."],
+  "roast": ["coffee", 2, "The beans are roasted at a high temperature."],
+  "rotate": ["power", 3, "The steam causes the turbine to rotate."],
+  "seal": ["juice", 6, "The cartons are sealed."],
+  "segregate": ["glass", 2, "Glass is segregated from other materials."],
+  "select": ["juice", 1, "Only the best oranges are selected."],
+  "separate": ["sugar", 4, "The sugar crystals are separated from the liquid."],
+  "shrink": ["wool", 1, "The wool is washed carefully so that it does not shrink."],
+  "slice": ["smoke", 4, "The smoked fish is sliced."],
+  "smoke": ["smoke", 3, "The fish is smoked for several hours."],
+  "sort": ["glass", 2, "The bottles are sorted by colour."],
+  "spin": ["wool", 3, "The fibres are spun into yarn."],
+  "sterilize": ["water", 4, "The water is sterilized to kill bacteria."],
+  "strike": ["smoke", 2, "A match is struck to light the fire."],
+  "swap": ["renovation", 4, "Old windows are swapped for energy-efficient ones."],
+  "swell": ["plant", 1, "The seed swells as it absorbs water."],
+  "switch": ["washer", 0, "The machine is switched on."],
+  "take shape": ["chocolate", 7, "The chocolate takes shape as it cools in the moulds."],
+  "transform": ["frog", 4, "The tadpole transforms into an adult frog."],
+  "transport": ["glass", 1, "The bottles are transported to a recycling plant by lorry."],
+  "travel": ["water", 6, "The water travels through pipes to homes."],
+  "turn": ["power", 3, "The turbine turns at high speed."],
+  "turn down": ["washer", 5, "The temperature is turned down before the final rinse."],
+  "turn off": ["washer", 6, "The machine is turned off automatically."],
+  "turn up": ["washer", 1, "The temperature is turned up to heat the water."],
+  "twist": ["wool", 3, "The fibres are twisted together to make yarn."],
+  "unfold": ["wool", 5, "The woven fabric is unfolded and inspected."],
+  "unwind": ["wool", 5, "The yarn is unwound from the spools onto the loom."],
+  "vary": ["washer", 3, "The spin speed varies depending on the programme."],
+  "wash": ["glass", 3, "The bottles are washed to remove labels and dirt."],
+  "weave": ["wool", 5, "The yarn is woven into fabric."],
+  "boil": ["sugar", 3, "The juice is boiled to remove water."],
+  "circulate": ["fridge", 5, "The gas circulates back to the compressor."],
+  "evaporate": ["watercycle", 1, "Sea water evaporates in the heat of the sun."],
+  "extract": ["sugar", 2, "The juice is extracted from the crushed cane."],
+  "flow": ["watercycle", 5, "Rainwater flows into rivers and back to the sea."],
+  "move": ["fridge", 3, "The liquid moves through a narrow valve."],
+  "pour into": ["juice", 5, "The juice is poured into cartons."],
+  "be fuelled by": ["power", 0, "The power station is fuelled by coal."],
+  "compress": ["fridge", 0, "The gas is compressed by a compressor."],
+  "exchange": ["fridge", 1, "Heat is exchanged with the air outside."],
+  "expand": ["fridge", 3, "The liquid expands as the pressure drops."],
+  "heat up": ["power", 1, "Water is heated up to produce steam."],
+  "release": ["power", 6, "Waste gases are released through a chimney."],
+  "send out": ["fridge", 1, "Heat is sent out through the coils at the back."],
+  "volatilize": ["fridge", 4, "The liquid volatilizes and absorbs heat from the food."],
+  "develop": ["frog", 2, "The tadpole develops in the water."],
+  "reproduce": ["frog", 5, "The adult frog reproduces, and the cycle begins again."],
+  "propagate": ["plant", 5, "The plant propagates when its seeds are spread by the wind."],
+  "hatch": ["frog", 1, "After about ten days, the eggs hatch into tadpoles."],
+  "spawn": ["salmon", 4, "Adult salmon return to the river to spawn."],
+  "grow": ["salmon", 1, "The young fish grow in the river for one to three years."],
+  "become": ["frog", 4, "The tadpole eventually becomes an adult frog."],
+  "emerge": ["plant", 2, "A shoot emerges from the soil."],
+  "incubate": ["salmon", 0, "The eggs incubate in the gravel of the riverbed."],
+  "rear": ["salmon", 5, "Some salmon are reared in fish farms."],
+  "migrate": ["salmon", 2, "The young salmon migrate to the sea."],
+};
+
+const t1Wrap = (s, max = 17) => s.split(" ").reduce((ls, w) => {
+  const last = ls[ls.length - 1];
+  if (last && (last + " " + w).length > max) ls.push(w); else ls[ls.length - 1] = (last ? last + " " : "") + w;
+  return ls;
+}, [""]);
+
+// 把情境畫成流程圖 SVG；sel = 要標出的步驟，cls = "sel" 或 "quiz"
+function t1SceneSvg(id, sel = -1, cls = "sel") {
+  const [, title, kind, steps] = T1_SCENES[id];
+  const n = steps.length, bh = 56;
+  let pos, bw, H;
+  const arrows = [];
+  const arrow = (x1, y1, x2, y2) => arrows.push(`<line class="arrow" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" marker-end="url(#t1Arrow2)"/>`);
+  if (kind === "cycle") {
+    bw = 140; H = 400;
+    pos = steps.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [300 + 200 * Math.cos(a) - bw / 2, 215 + 130 * Math.sin(a) - bh / 2]; });
+    pos.forEach((p, i) => {
+      const q = pos[(i + 1) % n], c1 = [p[0] + bw / 2, p[1] + bh / 2], c2 = [q[0] + bw / 2, q[1] + bh / 2];
+      const L = (t, k) => c1[k] + (c2[k] - c1[k]) * t;
+      arrow(L(.36, 0), L(.36, 1), L(.64, 0), L(.64, 1));
+    });
+  } else {
+    const per = n > 6 ? 4 : 3;
+    bw = per === 4 ? 122 : 150;
+    const gap = (560 - per * bw) / (per - 1), rows = Math.ceil(n / per);
+    H = 60 + rows * 100;
+    pos = steps.map((_, i) => { const r = Math.floor(i / per), c = i % per, col = r % 2 ? per - 1 - c : c; return [20 + col * (bw + gap), 56 + r * 100]; });
+    for (let i = 0; i < n - 1; i++) {
+      const [x1, y1] = pos[i], [x2, y2] = pos[i + 1];
+      if (y1 === y2) x2 > x1 ? arrow(x1 + bw + 3, y1 + bh / 2, x2 - 4, y2 + bh / 2) : arrow(x1 - 3, y1 + bh / 2, x2 + bw + 4, y2 + bh / 2);
+      else arrow(x1 + bw / 2, y1 + bh + 3, x2 + bw / 2, y2 - 4);
+    }
+  }
+  const boxes = steps.map((s, i) => `<g class="hot${i === sel ? " " + cls : ""}" data-step="${i}">`
+    + `<rect class="box hl" x="${pos[i][0]}" y="${pos[i][1]}" width="${bw}" height="${bh}" rx="8"/>`
+    + tx(pos[i][0] + bw / 2, pos[i][1] + 16, `Step ${i + 1}`, "middle", "m")
+    + t1Wrap(s).map((l, k) => tx(pos[i][0] + bw / 2, pos[i][1] + 33 + k * 14, l)).join("") + `</g>`).join("");
+  return `<svg viewBox="0 0 600 ${H}" role="img" aria-label="${esc(title)}"><defs><marker id="t1Arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>`
+    + tx(300, 28, title, "middle", "t") + arrows.join("") + boxes + `</svg>`;
+}
+
+let t1VerbScene = recall("t1VerbScene") || "coffee", t1VerbQuiz = null;
+
+function t1RenderVerbViz(step = -1, cls = "sel") {
+  if (!T1_SCENES[t1VerbScene]) t1VerbScene = "coffee";
+  $("#t1VizSvg").innerHTML = `<div class="filters" id="t1SceneTabs">${Object.entries(T1_SCENES).map(([id, s]) =>
+      `<button type="button" data-scene="${id}"${id === t1VerbScene ? ' class="on"' : ""}>${s[0]}</button>`).join("")}</div>
+    <input id="t1VerbFind" list="t1VerbList" placeholder="輸入動詞直接跳到它的圖（例如 grind）" autocapitalize="off">
+    <datalist id="t1VerbList">${Object.keys(T1_VERB_PIC).map(v => `<option value="${esc(v)}">`).join("")}</datalist>`
+    + t1SceneSvg(t1VerbScene, step, cls);
+  $("#t1SceneTabs").querySelectorAll("button").forEach(b => b.onclick = () => {
+    remember("t1VerbScene", t1VerbScene = b.dataset.scene);
+    t1VerbQuiz = null;
+    t1RenderVerbViz();
+    $("#t1VizPanel").innerHTML = `<span class="hint">點圖上任一步驟，看這一步可以用哪些動詞</span>`;
+  });
+  $("#t1VerbFind").onchange = e => { const v = e.target.value.trim(); if (T1_VERB_PIC[v]) t1OpenVerb(v); };
+}
+
+function t1ShowStep(step, focus) {
+  t1VerbQuiz = null;
+  t1RenderVerbViz(step);
+  const label = T1_SCENES[t1VerbScene][3][step];
+  const verbs = Object.entries(T1_VERB_PIC).filter(([, v]) => v[0] === t1VerbScene && v[1] === step)
+    .sort(([a], [b]) => (b === focus) - (a === focus));
+  $("#t1VizPanel").innerHTML = `<h3>Step ${step + 1}. ${esc(label)}</h3>`
+    + (verbs.length ? `<ul class="notes">${verbs.map(([en, v]) => {
+      const p = t1Items.find(x => x.en === en);
+      return `<li${en === focus ? ' style="background:var(--chip)"' : ""}>${esc(p?.zh || "")}｜<b>${esc(en)}</b>${sayBtn(en, "en-GB")}
+        <div class="sub">📝 ${esc(v[2])}${sayBtn(v[2], "en-GB")}</div></li>`; }).join("")}</ul>`
+      : `<div class="hint">這一步沒有對應的常用動詞</div>`);
+}
+
+function t1OpenVerb(en) {
+  const v = T1_VERB_PIC[en];
+  if (!v) return;
+  remember("t1VizKey", t1VizKey = "verbs");
+  remember("t1VerbScene", t1VerbScene = v[0]);
+  t1SetView("viz");
+  t1ShowStep(v[1], en);
+  $("#t1Viz").scrollIntoView({ behavior: "smooth" });
+}
+
+let t1View = recall("t1View") || "list", t1VizKey = recall("t1VizKey") || "line", t1Chart_ = null, t1QuizId = null;
+
+function t1SetView(v) {
+  remember("t1View", t1View = v);
+  $("#t1ViewTabs").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.view === v));
+  $("#t1Main").hidden = v !== "list";
+  $("#t1Viz").hidden = v !== "viz";
+  if (v === "viz") t1RenderViz();
+}
+$("#t1ViewTabs").querySelectorAll("button").forEach(b => b.onclick = () => t1SetView(b.dataset.view));
+
+function t1RenderViz() {
+  const tabs = [...T1_VIZ, { key: "verbs", label: "🔧 動詞情境" }];
+  const def = tabs.find(c => c.key === t1VizKey) || T1_VIZ[0];
+  $("#t1VizTabs").innerHTML = tabs.map(c => `<button type="button" data-k="${c.key}"${c.key === def.key ? ' class="on"' : ""}>${c.label}</button>`).join("");
+  $("#t1VizTabs").querySelectorAll("button").forEach(b => b.onclick = () => { remember("t1VizKey", t1VizKey = b.dataset.k); t1RenderViz(); });
+  if (def.key === "verbs") {
+    t1Chart_ = null; t1QuizId = null;
+    t1RenderVerbViz();
+    $("#t1VizPanel").innerHTML = `<span class="hint">點圖上任一步驟，看這一步可以用哪些動詞；上面可切換 23 種流程圖情境</span>`;
+    return;
+  }
+  t1Chart_ = { key: def.key, ...def.build() };
+  const badges = t1Chart_.hots.map((h, i) => `<g class="hot badge" data-hot="${h.id}"><circle cx="${h.badge[0]}" cy="${h.badge[1]}" r="11"/>${tx(h.badge[0], h.badge[1] + 4, i + 1)}</g>`).join("");
+  $("#t1VizSvg").innerHTML = `<svg viewBox="0 0 600 330" role="img" aria-label="${esc(t1Chart_.title)}">`
+    + hot("title", tx(300, 28, t1Chart_.title, "middle", "t")) + t1Chart_.svg + badges + `</svg>`;
+  t1QuizId = null;
+  $("#t1VizPanel").innerHTML = `<span class="hint">還沒點選任何地方</span>`;
+}
+
+function t1Mark(id, cls) {
+  $("#t1VizSvg").querySelectorAll(".hot").forEach(g => g.classList.toggle(cls, g.dataset.hot === id));
+}
+
+function t1ShowHot(id) {
+  const h = t1Chart_?.hots.find(x => x.id === id);
+  if (!h) return;
+  t1QuizId = null;
+  t1Mark("", "quiz");
+  t1Mark(id, "sel");
+  const types = [t1Chart_.key, "general"];
+  const items = t1Items.filter(p => types.includes(p.chartType) && h.keys.some(k => p.en.toLowerCase().includes(k.toLowerCase())));
+  $("#t1VizPanel").innerHTML = `<h3>${t1Chart_.hots.indexOf(h) + 1}. ${esc(h.label)}</h3>`
+    + (items.length ? `<ul class="notes">${items.map(p => `<li>${esc(p.zh)}｜<b>${esc(p.en)}</b>${sayBtn(p.en, "en-GB")}
+        <div class="sub">${t1Chips(p)}${p.note ? " " + esc(p.note) : ""}</div></li>`).join("")}</ul>`
+      : `<div class="hint">句型庫裡還沒有對應的句型，可以從下面的範例句挑片語加進去。</div>`)
+    + `<div class="ex">📝 ${esc(h.ex)}${sayBtn(h.ex, "en-GB")}</div>`;
+}
+
+$("#t1VizSvg").onclick = e => {
+  const st = e.target.closest("[data-step]");
+  if (st) {
+    if (t1VerbQuiz && +st.dataset.step === T1_VERB_PIC[t1VerbQuiz][1]) return t1ShowStep(+st.dataset.step, t1VerbQuiz);
+    return t1ShowStep(+st.dataset.step);
+  }
+  const g = e.target.closest("[data-hot]");
+  if (g) t1ShowHot(g.dataset.hot);
+};
+
+$("#t1Quiz").onclick = () => {
+  if (t1VizKey === "verbs") {  // 隨機挑一個動詞：顯示中文和閃爍的步驟，想出英文再看答案
+    const vs = Object.keys(T1_VERB_PIC).filter(v => v !== t1VerbQuiz);
+    const en = vs[Math.floor(Math.random() * vs.length)], [scene, step] = T1_VERB_PIC[en];
+    remember("t1VerbScene", t1VerbScene = scene);
+    t1RenderVerbViz(step, "quiz");
+    t1VerbQuiz = en;
+    const p = t1Items.find(x => x.en === en);
+    $("#t1VizPanel").innerHTML = `<h3>❓ 閃爍這一步，「${esc(p?.zh || "")}」英文怎麼說？</h3>
+      <div class="hint">先在心裡說出動詞，最好連被動語態整句一起說，再按「看答案」。</div>
+      <div class="row" style="justify-content:flex-start"><button type="button" class="primary" id="t1QuizAns">看答案</button></div>`;
+    $("#t1QuizAns").onclick = () => t1ShowStep(step, en);
+    return;
+  }
+  const hs = t1Chart_.hots.filter(h => h.id !== t1QuizId);
+  const h = hs[Math.floor(Math.random() * hs.length)];
+  t1QuizId = h.id;
+  t1Mark("", "sel");
+  t1Mark(h.id, "quiz");
+  $("#t1VizPanel").innerHTML = `<h3>❓ 閃爍的地方要怎麼描述？</h3>
+    <div class="hint">先在心裡用英文說一次，再點閃爍的地方或按「看答案」。</div>
+    <div class="row" style="justify-content:flex-start"><button type="button" class="primary" id="t1QuizAns">看答案</button></div>`;
+  $("#t1QuizAns").onclick = () => t1ShowHot(h.id);
+};
+
+t1SetView(t1View);
+
 // ---- 設定（GitHub Pages 用） ----
 function pagesConfig() {
   const [owner] = location.hostname.split(".");
@@ -1063,7 +1953,7 @@ async function start() {
     store = ghStore(CONFIG);
   }
   try {
-    await Promise.all([loadNotes(), loadTopics(), loadCards(), loadSpeaking()]);
+    await Promise.all([loadNotes(), loadTopics(), loadCards(), loadSpeaking(), loadTask1()]);
     if (MODE === "pages" && $("#settings").classList.contains("on")) showTab("quick");
   } catch (err) {
     flash($("#quickMsg"), "讀取失敗：" + err.message, true);

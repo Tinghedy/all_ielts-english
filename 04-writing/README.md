@@ -24,3 +24,4 @@
 - `essays/` 自己的完整作文
 - `essays/models/` 參考範文：[[essays/models/task-1-academic|Task 1 圖表]]、[[essays/models/letters|書信]]、[[essays/models/task-2|Task 2]]
 - `idea-bank/` 依主題累積論點與例子
+- [[task1-phrases|task1-phrases.md]] Task 1 句型庫（介面「Task 1 句型」tab 讀寫，含複習排程）

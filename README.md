@@ -9,6 +9,7 @@
 - 本機跟線上會各自改檔，換邊用之前先 `git pull` / `git push`
 - 隨手記 → `05-vocabulary/inbox.md`；在 `.env` 填 `GEMINI_API_KEY` 後，每筆會由 Gemini 校正並加中文說明
 - 記單字 → `05-vocabulary/` 對應主題檔與段落；新主題會自動建檔並加進字彙 README
+- Task 1 句型 → `04-writing/task1-phrases.md`；可依圖表 / 段落篩選、英音朗讀、複習模式（1→3→7→14 天，結束複習時一次存檔）
 - 每日紀錄 → `0X-skill/log/` 新檔 + `progress-log.md` 加一列 + 勾選的技能卡練習紀錄 / 狀態
 
 ## 結構
