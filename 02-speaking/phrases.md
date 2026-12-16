@@ -238,3 +238,4 @@
 | 法律 | shaping public policy | 形塑公共政策 |
 | 法律 | civic engagement | 公民參與 |
 | 法律 | lawbreaker | 違法者 |
+| 法律 | pose a threat to public safety | 構成…… |
