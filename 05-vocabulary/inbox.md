@@ -2102,3 +2102,7 @@
   - 🔤 /ˈstæɡ.nənt/
   - 💡 adj. 停滯的、不景氣的（常形容經濟、水流或發展不前，如 stagnant economy）
   - 📝 The government needs to implement new policies to revive the stagnant economy. (政府需要實施新政策來復甦停滯的經濟。)
+- gerontology
+  - 🔤 /ˌdʒer.ɒnˈtɒl.ə.dʒi/
+  - 💡 n. 老人學，老年學（研究老齡化過程及其社會、心理與生理影響的學科）
+  - 📝 Advances in gerontology are crucial for addressing the challenges of an aging population in modern society. (老人學的進展對於應對現代社會人口老化的挑戰至關重要。)
