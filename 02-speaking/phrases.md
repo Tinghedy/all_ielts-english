@@ -335,3 +335,4 @@
 | 表達偏好／原因 | substitute A for B | 用 A 代替 B |
 | 表達偏好／原因 | top universities | 頂尖大學 |
 | 表達偏好／原因 | Although A is vital, B remains irreplaceable | 雖然A很重要，但B依然是無可取代的 |
+| 表達偏好／原因 | It's not restricted by | 這不受……限制 |
