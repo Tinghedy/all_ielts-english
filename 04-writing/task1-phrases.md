@@ -237,3 +237,4 @@
 | process | verbs | isolate | 隔離；單獨分離出 | 固體、液體｜vt.｜科學實驗分離出某成分用；去掉殘渣別用 isolate，改用 separate / filter out / remove |  | 0 |
 | process | linking | At the fifth stage | 第五步驟 |  | 2026-12-15 | 0 |
 | general | details | A comprised 40%. | A 佔了 40% | 主動語態、不加 of；✗ A was comprised of 40% | 2026-12-16 | 0 |
+| general | details | accounted for / made up / constituted | 佔……比例 | 怕跟 comprise 搞混就用這三個：沒有「被動＋ of」的陷阱 | 2026-12-16 | 0 |
