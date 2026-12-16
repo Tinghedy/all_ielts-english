@@ -332,3 +332,4 @@
 | 教育 | switch career paths | 轉換職涯跑道 |
 | 教育 | provide on-the-job training | 提供在職訓練 |
 | 教育 | fund sth as generously as sth | 給…跟…一樣多的經費 |
+| 表達偏好／原因 | substitute A for B | 用 A 代替 B |
