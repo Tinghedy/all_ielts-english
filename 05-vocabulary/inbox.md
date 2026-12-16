@@ -2106,3 +2106,7 @@
   - 🔤 /ˌdʒer.ɒnˈtɒl.ə.dʒi/
   - 💡 n. 老人學，老年學（研究老齡化過程及其社會、心理與生理影響的學科）
   - 📝 Advances in gerontology are crucial for addressing the challenges of an aging population in modern society. (老人學的進展對於應對現代社會人口老化的挑戰至關重要。)
+- rear
+  - 🔤 /rɪər/
+  - 💡 v. 撫養，培育（小孩或動物）；n. 後方，背面
+  - 📝 Parents in modern cities often face high costs when they rear children. (現代城市的父母在撫養小孩時往往面臨高昂的成本。)
