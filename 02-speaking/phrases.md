@@ -329,3 +329,4 @@
 | 教育 | equip sb with sth | 讓某人具備… |
 | 教育 | foster critical thinking skills | 培養批判性思考 |
 | 教育 | adapt to workplace demands | 適應職場需求 |
+| 教育 | switch career paths | 轉換職涯跑道 |
