@@ -334,3 +334,4 @@
 | 教育 | fund sth as generously as sth | 給…跟…一樣多的經費 |
 | 表達偏好／原因 | substitute A for B | 用 A 代替 B |
 | 表達偏好／原因 | top universities | 頂尖大學 |
+| 表達偏好／原因 | Although A is vital, B remains irreplaceable | 雖然A很重要，但B依然是無可取代的 |
