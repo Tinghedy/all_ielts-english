@@ -2037,3 +2037,7 @@
   - 🔤 /ʌpˈhəʊld/
   - 💡 v. 維持、支持、確認（法律或決定），常用於法律、制度或原則的語境（搭配詞：uphold the law）。
   - 📝 The court decided to uphold the previous ruling. (法院決定維持先前的判決。)
+- potent
+  - 🔤 /ˈpəʊ.tənt/
+  - 💡 adj. 強效的、有影響力的（常指藥物、化學物質或論點非常有力量，如 a potent drug）
+  - 📝 Technology has become a potent tool in modern education. (科技已成為現代教育中強而有力的工具。)
