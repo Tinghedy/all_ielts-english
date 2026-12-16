@@ -339,3 +339,4 @@
 | 教育 | Online learning acts as a complementary role rather than a replacement for in-person classes. | 線上學習扮演的是相輔相成的角色，而不是取代實體課程 |
 | 教育 | teacher's supervision | 老師級的 |
 | 教育 | overly protective parents | 保護過度的父母 |
+| 教育 | equip sb with sth | 賦予某人……能力 |
