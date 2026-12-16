@@ -2094,3 +2094,7 @@
   - 🔤 /vəʊˈkeɪ.ʃən/
   - 💡 n. 天職，使命；行業，職業（常指具備強烈熱忱的終身事業）
   - 📝 Teaching should be viewed as a true vocation rather than just a way to earn a living. (教學應該被視為一項真正的天職，而不僅僅是一種謀生手段。)
+- vocational education
+  - 🔤 /voʊˈkeɪ.ʃən.əl ˌɛdʒ.ʊˈkeɪ.ʃən/
+  - 💡 n. 技職教育；提供特定職業所需技能的教育與訓練（常搭配 pursue vocational education）。
+  - 📝 More students should be encouraged to pursue vocational education to meet the demands of the modern job market. (應該鼓勵更多學生追求技職教育，以滿足現代就業市場的需求。)
