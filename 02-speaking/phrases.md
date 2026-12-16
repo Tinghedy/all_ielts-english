@@ -328,3 +328,4 @@
 | 教育 | allocate funding to sth | 撥經費給… |
 | 教育 | equip sb with sth | 讓某人具備… |
 | 教育 | foster critical thinking skills | 培養批判性思考 |
+| 教育 | adapt to workplace demands | 適應職場需求 |
