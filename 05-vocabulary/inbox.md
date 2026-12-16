@@ -2098,3 +2098,7 @@
   - 🔤 /voʊˈkeɪ.ʃən.əl ˌɛdʒ.ʊˈkeɪ.ʃən/
   - 💡 n. 技職教育；提供特定職業所需技能的教育與訓練（常搭配 pursue vocational education）。
   - 📝 More students should be encouraged to pursue vocational education to meet the demands of the modern job market. (應該鼓勵更多學生追求技職教育，以滿足現代就業市場的需求。)
+- stagnant
+  - 🔤 /ˈstæɡ.nənt/
+  - 💡 adj. 停滯的、不景氣的（常形容經濟、水流或發展不前，如 stagnant economy）
+  - 📝 The government needs to implement new policies to revive the stagnant economy. (政府需要實施新政策來復甦停滯的經濟。)
