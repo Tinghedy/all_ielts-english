@@ -325,3 +325,4 @@
 | 環境 | address problems at their root | 從根本解決問題 |
 | 環境 | take the lead | 帶頭 |
 | 環境 | play a supporting role | 扮演輔助角色 |
+| 教育 | allocate funding to sth | 撥經費給… |
