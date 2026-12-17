@@ -2116,3 +2116,7 @@
   - 🔤 /ˈtræv.əl ɒf piːk/
   - 💡 phr. 尖峰時刻之外旅行、錯峰出行（指在人潮較少或費率較低的非尖峰時段搭車或旅遊）
   - 📝 Many commuters choose to travel off peak to avoid crowded trains and save money. (許多通勤族選擇在非尖峰時段出行，以避免擁擠的火車並省錢。)
+- daily necessities
+  - 🔤 /ˈdeɪ.li nəˈses.ə.tiz/
+  - 💡 n. 日用品（常用複數形，指維持日常生活不可或缺的基本物品）
+  - 📝 With inflation on the rise, the cost of daily necessities has increased significantly. (隨著通貨膨脹加劇，日用品的成本顯著增加。)
