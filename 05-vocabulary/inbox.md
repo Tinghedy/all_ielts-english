@@ -2129,3 +2129,9 @@
   - 🔤 /ˈkwɒr.əl ˈəʊ.və/
   - 💡 動詞片語，為某事爭吵、爭論（常接於名詞或動名詞前）。
   - 📝 Colleagues often quarrel over minor differences in their project strategies. (同事們經常因為專案策略上的細微差異而爭論。)
+
+## 2026-12-18
+- are not on the same page
+  - 🔤 /ˈɑːr nɒt ɒn ðə seɪm peɪdʒ/
+  - 💡 片語，意指「意見不一致、沒有共識」，常用於討論、工作或人際溝通中。
+  - 📝 If the team members are not on the same page, the project will definitely fail. (如果團隊成員沒有共識，這個專案絕對會失敗。)
