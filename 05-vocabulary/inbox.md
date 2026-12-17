@@ -2135,3 +2135,7 @@
   - 🔤 /ˈɑːr nɒt ɒn ðə seɪm peɪdʒ/
   - 💡 片語，意指「意見不一致、沒有共識」，常用於討論、工作或人際溝通中。
   - 📝 If the team members are not on the same page, the project will definitely fail. (如果團隊成員沒有共識，這個專案絕對會失敗。)
+- plummet
+  - 🔤 /ˈplʌm.ɪt/
+  - 💡 v. 暴跌，急遽下降（常搭配數字、價格或數據下降）
+  - 📝 House prices in the city plummeted due to the economic downturn. (由於經濟蕭條，該市的房價急劇下跌。)
