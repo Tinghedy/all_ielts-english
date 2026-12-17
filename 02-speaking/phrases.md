@@ -346,3 +346,4 @@
 | 政府 | offer subsidies for Ving/N | 提供補助 |
 | 政府 | vocational training | 職業訓練 |
 | 自我性格／習慣 | My thesis revolves around this topic | 我的論文是圍繞著這個主題 |
+| 經濟 | inflation | 通貨膨脹 |
