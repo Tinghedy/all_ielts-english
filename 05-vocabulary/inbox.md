@@ -2124,3 +2124,8 @@
   - 🔤 /ˈlɪt.əR/
   - 💡 (n./v.) 垃圾、亂丟垃圾。常指在公共場所隨意棄置廢棄物（如：drop litter）。
   - 📝 The government should impose stricter fines on people who drop litter in public spaces. (政府應該對在公共場所亂丟垃圾的人處以更嚴厲的罰款。)
+- quarrel over something
+  - ✏️ 原寫：quarrel over N.｜動詞片語後面通常需要接名詞詞組或代名詞，加上 something 可以讓結構更完整。
+  - 🔤 /ˈkwɒr.əl ˈəʊ.və/
+  - 💡 動詞片語，為某事爭吵、爭論（常接於名詞或動名詞前）。
+  - 📝 Colleagues often quarrel over minor differences in their project strategies. (同事們經常因為專案策略上的細微差異而爭論。)
