@@ -2110,3 +2110,9 @@
   - 🔤 /rɪər/
   - 💡 v. 撫養，培育（小孩或動物）；n. 後方，背面
   - 📝 Parents in modern cities often face high costs when they rear children. (現代城市的父母在撫養小孩時往往面臨高昂的成本。)
+
+## 2026-12-17
+- travel off peak
+  - 🔤 /ˈtræv.əl ɒf piːk/
+  - 💡 phr. 尖峰時刻之外旅行、錯峰出行（指在人潮較少或費率較低的非尖峰時段搭車或旅遊）
+  - 📝 Many commuters choose to travel off peak to avoid crowded trains and save money. (許多通勤族選擇在非尖峰時段出行，以避免擁擠的火車並省錢。)
