@@ -2120,3 +2120,7 @@
   - 🔤 /ˈdeɪ.li nəˈses.ə.tiz/
   - 💡 n. 日用品（常用複數形，指維持日常生活不可或缺的基本物品）
   - 📝 With inflation on the rise, the cost of daily necessities has increased significantly. (隨著通貨膨脹加劇，日用品的成本顯著增加。)
+- litter
+  - 🔤 /ˈlɪt.əR/
+  - 💡 (n./v.) 垃圾、亂丟垃圾。常指在公共場所隨意棄置廢棄物（如：drop litter）。
+  - 📝 The government should impose stricter fines on people who drop litter in public spaces. (政府應該對在公共場所亂丟垃圾的人處以更嚴厲的罰款。)
