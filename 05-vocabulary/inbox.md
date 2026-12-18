@@ -2156,3 +2156,7 @@
   - 🔤 /ˈhʌs.əl ənd ˈbʌs.əl əv ðə ˈsɪt.i/
   - 💡 n. 喧囂（常用搭配詞 the hustle and bustle of city life 城市生活的喧囂）
   - 📝 Many young people move to rural areas to escape the hustle and bustle of the city. (許多年輕人搬到鄉村地區，為的是逃離城市的喧囂。)
+- miss out on
+  - 🔤 /mɪs aʊt ɒn/
+  - 💡 phrv. 錯過，失去（參與或獲得……的）機會（常搭配 opportunity, chance 等）
+  - 📝 Candidates should prepare thoroughly so they do not miss out on career opportunities. (考生應該充分準備，以免錯失職涯發展的機會。)
