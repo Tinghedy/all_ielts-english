@@ -2172,3 +2172,7 @@
   - 🔤 /ə fjuː ˈdɛk.eɪts əˈɡəʊ/
   - 💡 片語，數十年以前（用來指過去相當長的一段時間前，常與過去簡單式連用）。
   - 📝 A few decades ago, most people did not have access to the internet. (數十年以前，大多數人都無法上網。)
+- miss out on
+  - 🔤 /mɪs aʊt ɒn/
+  - 💡 phrv. 錯失、錯過（機會或好處），常搭配 opportunity、chance 等字。
+  - 📝 Candidates should not miss out on the opportunity to study abroad. (候選人不應錯過出國留學的機會。)
