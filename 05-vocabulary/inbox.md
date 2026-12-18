@@ -2189,3 +2189,8 @@
   - 🔤 /ɪˈmɜːs maɪˈself ɪn ˈneɪ.tʃər/
   - 💡 v. phr. 沉浸於、使自己深陷於（常接介系詞 in，表專注於某事或環境）
   - 📝 Studying abroad allows students to immerse themselves in nature and local culture. (出國留學能讓學生沉浸在大自然與當地文化中。)
+- algorithm feeds users with similar content
+  - ✏️ 原寫：algorithm feed users with similar contents｜algorithm 為單數主詞，動詞需加 s；且 content 在此作不可數名詞，不需加 s。
+  - 🔤 /fiːd wɪð/
+  - 💡 feed... with... (phr.) 餵給……；向……提供（資訊、內容等）
+  - 📝 Social media algorithms feed users with content that matches their browsing history. (社群媒體演算法向使用者提供符合其瀏覽紀錄的內容。)
