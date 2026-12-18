@@ -2198,3 +2198,7 @@
   - 🔤 /ɡɛt əˈweɪ frɒm ɪt ɔːl/
   - 💡 phr. 遠離塵囂、度假放鬆（動詞片語，常用於描述暫時離開忙碌的生活或工作壓力）
   - 📝 Many city dwellers travel to remote countryside areas on weekends to get away from it all. (許多都市居民在週末前往偏遠的鄉村地區來遠離塵囂。)
+- 必比登
+  - 🔤 /ˈbɪb ˈɡʊər.mænd/
+  - 💡 n. Bib Gourmand，米其林指南中表彰提供高性價比美食的餐廳評等
+  - 📝 The local restaurant was recently awarded a Bib Gourmand for its affordable and delicious noodles. (這家當地餐廳最近因其經濟實惠又美味的麵食而獲頒必比登推介。)
