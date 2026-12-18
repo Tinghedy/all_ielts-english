@@ -2164,3 +2164,7 @@
   - 🔤 /ˈfɒl.əʊ ðə kraʊd ˈblaɪnd.li/
   - 💡 ph. 盲從、毫無主見地跟隨大眾（動詞片語）
   - 📝 Instead of following the crowd blindly, students should develop critical thinking skills. (學生們應該培養批判性思考能力，而不是盲從。)
+- miss out on
+  - 🔤 /mɪs aʊt ɒn/
+  - 💡 phrv. 錯失、錯過（機會或好處），常搭配 opportunity、chance 等字。
+  - 📝 Students should not miss out on the opportunity to participate in international exchange programs. (學生不應該錯過參與國際交換計畫的機會。)
