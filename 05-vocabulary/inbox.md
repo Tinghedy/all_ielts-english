@@ -2139,3 +2139,7 @@
   - 🔤 /ˈplʌm.ɪt/
   - 💡 v. 暴跌，急遽下降（常搭配數字、價格或數據下降）
   - 📝 House prices in the city plummeted due to the economic downturn. (由於經濟蕭條，該市的房價急劇下跌。)
+- at university
+  - 🔤 /æt ˌjuː.nɪˈvɜː.sə.ti/
+  - 💡 n.片語 大學中，在大學就讀（通常不加冠詞 the）
+  - 📝 Students at university often face high academic pressure and need to manage their time effectively. (在大學的學生通常面臨高度的學業壓力，需要有效管理時間。)
