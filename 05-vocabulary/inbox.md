@@ -2194,3 +2194,7 @@
   - 🔤 /fiːd wɪð/
   - 💡 feed... with... (phr.) 餵給……；向……提供（資訊、內容等）
   - 📝 Social media algorithms feed users with content that matches their browsing history. (社群媒體演算法向使用者提供符合其瀏覽紀錄的內容。)
+- get away from it all
+  - 🔤 /ɡɛt əˈweɪ frɒm ɪt ɔːl/
+  - 💡 phr. 遠離塵囂、度假放鬆（動詞片語，常用於描述暫時離開忙碌的生活或工作壓力）
+  - 📝 Many city dwellers travel to remote countryside areas on weekends to get away from it all. (許多都市居民在週末前往偏遠的鄉村地區來遠離塵囂。)
