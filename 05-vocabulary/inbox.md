@@ -2148,3 +2148,7 @@
   - 🔤 /kreɪv/
   - 💡 v. 渴望，熱切期盼（動詞，常接名詞或 to do）
   - 📝 Many city dwellers crave nature on weekends to escape the hustle and bustle of urban life. (許多都市居民在週末渴望接觸大自然，以逃離都市生活的喧囂。)
+- in her younger days
+  - 🔤 /ɪn hɜːr ˈjʌŋ.ɡər deɪz/
+  - 💡 在某人年輕時（片語，常用於回憶過去的經歷或狀態）
+  - 📝 In her younger days, she volunteered extensively for environmental organizations. (在她年輕的時候，她曾廣泛地為環保組織當志工。)
