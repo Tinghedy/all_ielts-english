@@ -2143,3 +2143,8 @@
   - 🔤 /æt ˌjuː.nɪˈvɜː.sə.ti/
   - 💡 n.片語 大學中，在大學就讀（通常不加冠詞 the）
   - 📝 Students at university often face high academic pressure and need to manage their time effectively. (在大學的學生通常面臨高度的學業壓力，需要有效管理時間。)
+- crave nature
+  - ✏️ 原寫：crave natures｜nature 在表達「大自然」這個不可數概念時，前面不加冠詞且通常不用複數。
+  - 🔤 /kreɪv/
+  - 💡 v. 渴望，熱切期盼（動詞，常接名詞或 to do）
+  - 📝 Many city dwellers crave nature on weekends to escape the hustle and bustle of urban life. (許多都市居民在週末渴望接觸大自然，以逃離都市生活的喧囂。)
