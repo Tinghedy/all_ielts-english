@@ -2176,3 +2176,7 @@
   - 🔤 /mɪs aʊt ɒn/
   - 💡 phrv. 錯失、錯過（機會或好處），常搭配 opportunity、chance 等字。
   - 📝 Candidates should not miss out on the opportunity to study abroad. (候選人不應錯過出國留學的機會。)
+- stuck in a rut
+  - 🔤 /stʌk ɪn ə rʌt/
+  - 💡 陷入枯燥乏味的日常、一成不變（片語，通常與動詞 get 或 be 連用）
+  - 📝 Many employees feel stuck in a rut when their daily tasks become completely repetitive. (許多員工當日常工作變得完全重複時，會感到生活一成不變。)
