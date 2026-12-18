@@ -2160,3 +2160,7 @@
   - 🔤 /mɪs aʊt ɒn/
   - 💡 phrv. 錯過，失去（參與或獲得……的）機會（常搭配 opportunity, chance 等）
   - 📝 Candidates should prepare thoroughly so they do not miss out on career opportunities. (考生應該充分準備，以免錯失職涯發展的機會。)
+- follow the crowd blindly
+  - 🔤 /ˈfɒl.əʊ ðə kraʊd ˈblaɪnd.li/
+  - 💡 ph. 盲從、毫無主見地跟隨大眾（動詞片語）
+  - 📝 Instead of following the crowd blindly, students should develop critical thinking skills. (學生們應該培養批判性思考能力，而不是盲從。)
