@@ -2152,3 +2152,7 @@
   - 🔤 /ɪn hɜːr ˈjʌŋ.ɡər deɪz/
   - 💡 在某人年輕時（片語，常用於回憶過去的經歷或狀態）
   - 📝 In her younger days, she volunteered extensively for environmental organizations. (在她年輕的時候，她曾廣泛地為環保組織當志工。)
+- hustle and bustle of the city
+  - 🔤 /ˈhʌs.əl ənd ˈbʌs.əl əv ðə ˈsɪt.i/
+  - 💡 n. 喧囂（常用搭配詞 the hustle and bustle of city life 城市生活的喧囂）
+  - 📝 Many young people move to rural areas to escape the hustle and bustle of the city. (許多年輕人搬到鄉村地區，為的是逃離城市的喧囂。)
