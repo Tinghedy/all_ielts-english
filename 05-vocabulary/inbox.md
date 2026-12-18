@@ -2184,3 +2184,8 @@
   - 🔤 /ˈsteɪˌkeɪ.ʃən/
   - 💡 n. 在家度假（指不出遠門，在居住地或家中附近休閒度假）
   - 📝 Many citizens prefer to have a staycation during the long weekend to avoid crowded airports. (許多市民傾向在長週末安排居家度假，以避開擁擠的機場。)
+- immerse myself in nature
+  - ✏️ 原寫：immerse myself in natur｜nature 的拼字錯誤，漏掉了字母 e。
+  - 🔤 /ɪˈmɜːs maɪˈself ɪn ˈneɪ.tʃər/
+  - 💡 v. phr. 沉浸於、使自己深陷於（常接介系詞 in，表專注於某事或環境）
+  - 📝 Studying abroad allows students to immerse themselves in nature and local culture. (出國留學能讓學生沉浸在大自然與當地文化中。)
