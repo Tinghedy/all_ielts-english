@@ -2180,3 +2180,7 @@
   - 🔤 /stʌk ɪn ə rʌt/
   - 💡 陷入枯燥乏味的日常、一成不變（片語，通常與動詞 get 或 be 連用）
   - 📝 Many employees feel stuck in a rut when their daily tasks become completely repetitive. (許多員工當日常工作變得完全重複時，會感到生活一成不變。)
+- have a staycation
+  - 🔤 /ˈsteɪˌkeɪ.ʃən/
+  - 💡 n. 在家度假（指不出遠門，在居住地或家中附近休閒度假）
+  - 📝 Many citizens prefer to have a staycation during the long weekend to avoid crowded airports. (許多市民傾向在長週末安排居家度假，以避開擁擠的機場。)
