@@ -2168,3 +2168,7 @@
   - 🔤 /mɪs aʊt ɒn/
   - 💡 phrv. 錯失、錯過（機會或好處），常搭配 opportunity、chance 等字。
   - 📝 Students should not miss out on the opportunity to participate in international exchange programs. (學生不應該錯過參與國際交換計畫的機會。)
+- a few decades ago
+  - 🔤 /ə fjuː ˈdɛk.eɪts əˈɡəʊ/
+  - 💡 片語，數十年以前（用來指過去相當長的一段時間前，常與過去簡單式連用）。
+  - 📝 A few decades ago, most people did not have access to the internet. (數十年以前，大多數人都無法上網。)
