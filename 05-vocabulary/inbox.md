@@ -2202,3 +2202,9 @@
   - 🔤 /ˈbɪb ˈɡʊər.mænd/
   - 💡 n. Bib Gourmand，米其林指南中表彰提供高性價比美食的餐廳評等
   - 📝 The local restaurant was recently awarded a Bib Gourmand for its affordable and delicious noodles. (這家當地餐廳最近因其經濟實惠又美味的麵食而獲頒必比登推介。)
+
+## 2026-12-19
+- far-fetched
+  - 🔤 /ˌfɑːˈfetʃt/
+  - 💡 adj. 牽強的、難以信服的，常形容想法或藉口不切實際
+  - 📝 Some critics argue that the sci-fi movie's plot is too far-fetched. (有些評論家認為這部科幻電影的情節太牽強了。)
