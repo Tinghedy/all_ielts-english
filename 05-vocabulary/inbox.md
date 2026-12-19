@@ -2217,3 +2217,7 @@
   - 🔤 /ɡɒt ˈɪntuː/
   - 💡 v. phr. 進入（大學、部門等），通常指被錄取。
   - 📝 She worked hard to get into the Department of Industrial Design. (她努力讀書以進入工業設計系。)
+- back out
+  - 🔤 /bæk aʊt/
+  - 💡 phrv. 退出，反悔（承諾或協議），常與 of 併用 (back out of an agreement)
+  - 📝 Candidates are not allowed to back out of the contract once it has been signed. (候選人一旦簽署合約，便不得反悔退出。)
