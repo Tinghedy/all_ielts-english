@@ -2208,3 +2208,7 @@
   - 🔤 /ˌfɑːˈfetʃt/
   - 💡 adj. 牽強的、難以信服的，常形容想法或藉口不切實際
   - 📝 Some critics argue that the sci-fi movie's plot is too far-fetched. (有些評論家認為這部科幻電影的情節太牽強了。)
+- fetch
+  - 🔤 /fɛtʃ/
+  - 💡 v. 拿來，去取回（指去某地把人或物帶回，常搭配 fetch something for someone）
+  - 📝 The teacher asked the student to fetch the projector from the media room. (老師請學生去媒體教室把投影機拿來。)
