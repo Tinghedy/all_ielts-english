@@ -2212,3 +2212,8 @@
   - 🔤 /fɛtʃ/
   - 💡 v. 拿來，去取回（指去某地把人或物帶回，常搭配 fetch something for someone）
   - 📝 The teacher asked the student to fetch the projector from the media room. (老師請學生去媒體教室把投影機拿來。)
+- I got into the Department of Industrial Design
+  - ✏️ 原寫：I got into the department of industrial design｜專有名詞「學系名稱」應大寫首字母。
+  - 🔤 /ɡɒt ˈɪntuː/
+  - 💡 v. phr. 進入（大學、部門等），通常指被錄取。
+  - 📝 She worked hard to get into the Department of Industrial Design. (她努力讀書以進入工業設計系。)
