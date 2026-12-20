@@ -347,3 +347,4 @@
 | 政府 | vocational training | 職業訓練 |
 | 自我性格／習慣 | My thesis revolves around this topic | 我的論文是圍繞著這個主題 |
 | 經濟 | inflation | 通貨膨脹 |
+| 城市 | I will be relocating to another city next month | 我下個月要搬去別的城市了 |
