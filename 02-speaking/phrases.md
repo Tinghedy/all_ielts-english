@@ -351,3 +351,4 @@
 | 城市 | Go-to place | 常去的口袋名單 |
 | 表達偏好／原因 | I don't intend to | 我沒有打算…… |
 | 表達偏好／原因 | Catch every detail | 捕捉每一個細節 |
+| 城市 | KAOHSIUNG is a bustling port city | 高雄是一個熱鬧的港都 |
