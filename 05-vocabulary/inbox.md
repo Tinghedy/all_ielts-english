@@ -2239,3 +2239,7 @@
   - 🔤 /kəˈvɪd naɪˈtiːn pænˈdem.ɪk/
   - 💡 n. COVID-19 大流行，指新冠肺炎全球疫情（常搭配 during the pandemic）。
   - 📝 The Covid-19 pandemic has significantly accelerated the adoption of remote learning in higher education. (新冠肺炎大流行顯著加速了高等教育對遠距學習的採用。)
+- monitoring productivity
+  - 🔤 /ˈmɒn.ɪ.tər.ɪŋ ˌprɒd.ʌkˈtɪv.ə.ti/
+  - 💡 n. 監督生產力（指追蹤並評估工作效率的行為，常用於工作職場情境）
+  - 📝 Remote work software often involves monitoring productivity to ensure employees stay on track. (遠距工作軟體通常涉及監控生產力，以確保員工步入正軌。)
