@@ -2231,3 +2231,7 @@
   - 🔤 /ˌsɛlf ˈheɪt/
   - 💡 n. 自我厭惡，指對自己的強烈不滿與否定（常搭配 feel、overcome）
   - 📝 Overcoming deep-seated self-hate is crucial for mental well-being and personal growth. (克服根深蒂固的自我厭惡對心理健康與個人成長至關重要。)
+- punctually
+  - 🔤 /ˈpʌŋk.tʃu.ə.li/
+  - 💡 adv. 準時地、按時地（常與 arrive、start 等動詞搭配）
+  - 📝 Candidates are expected to arrive at the examination hall punctually. (考生應準時抵達考場。)
