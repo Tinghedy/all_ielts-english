@@ -2235,3 +2235,7 @@
   - 🔤 /ˈpʌŋk.tʃu.ə.li/
   - 💡 adv. 準時地、按時地（常與 arrive、start 等動詞搭配）
   - 📝 Candidates are expected to arrive at the examination hall punctually. (考生應準時抵達考場。)
+- the Covid-19 pandemic
+  - 🔤 /kəˈvɪd naɪˈtiːn pænˈdem.ɪk/
+  - 💡 n. COVID-19 大流行，指新冠肺炎全球疫情（常搭配 during the pandemic）。
+  - 📝 The Covid-19 pandemic has significantly accelerated the adoption of remote learning in higher education. (新冠肺炎大流行顯著加速了高等教育對遠距學習的採用。)
