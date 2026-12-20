@@ -349,3 +349,4 @@
 | 經濟 | inflation | 通貨膨脹 |
 | 城市 | I will be relocating to another city next month | 我下個月要搬去別的城市了 |
 | 城市 | Go-to place | 常去的口袋名單 |
+| 表達偏好／原因 | I don't intend to | 我沒有打算…… |
