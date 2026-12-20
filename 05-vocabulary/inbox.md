@@ -2227,3 +2227,7 @@
   - 🔤 /hæd ə prəˈfaʊnd ɪˈfɛkt əˈpɒn maɪ laɪf/
   - 💡 phr. 對...產生深遠影響（動詞片語，通常搭配 effect 或 impact）
   - 📝 Studying abroad had a profound effect upon my life. (出國留學對我的生活產生了深遠的影響。)
+- self-hate
+  - 🔤 /ˌsɛlf ˈheɪt/
+  - 💡 n. 自我厭惡，指對自己的強烈不滿與否定（常搭配 feel、overcome）
+  - 📝 Overcoming deep-seated self-hate is crucial for mental well-being and personal growth. (克服根深蒂固的自我厭惡對心理健康與個人成長至關重要。)
