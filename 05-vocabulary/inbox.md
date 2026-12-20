@@ -2221,3 +2221,9 @@
   - 🔤 /bæk aʊt/
   - 💡 phrv. 退出，反悔（承諾或協議），常與 of 併用 (back out of an agreement)
   - 📝 Candidates are not allowed to back out of the contract once it has been signed. (候選人一旦簽署合約，便不得反悔退出。)
+
+## 2026-12-20
+- had a profound effect upon my life
+  - 🔤 /hæd ə prəˈfaʊnd ɪˈfɛkt əˈpɒn maɪ laɪf/
+  - 💡 phr. 對...產生深遠影響（動詞片語，通常搭配 effect 或 impact）
+  - 📝 Studying abroad had a profound effect upon my life. (出國留學對我的生活產生了深遠的影響。)
