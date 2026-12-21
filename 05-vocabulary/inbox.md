@@ -2335,3 +2335,7 @@
   - 🔤 /ɪnˌvaɪ.rənˈmen.təl.i rɪˈspɒn.sɪb(ə)l/
   - 💡 形容詞片語，表示對環境負有責任，常用來形容企業或行為在環保方面的負責態度，常與be、act等動詞連用。
   - 📝 Many multinational corporations now strive to be environmentally responsible in order to meet global sustainability standards.（許多跨國公司現在努力做到環境負責，以符合全球永續標準。）
+- 在職員工
+  - 🔤 /ˈemplɔɪiː/
+  - 💡 n. 員工、職員 (employee, staff member)
+  - 📝 The company offers professional training programs for all employees. (公司為所有員工提供專業培訓計畫。)
