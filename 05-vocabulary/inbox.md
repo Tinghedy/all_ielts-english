@@ -2319,3 +2319,7 @@
   - 🔤 /ˈɪm.pɔːt/
   - 💡 (n./v.) 進口，輸入。當動詞時常與介系詞 from 搭配使用。
   - 📝 The country relies heavily on the import of raw materials for its manufacturing industry. (這個國家嚴重依賴進口原料來支撐其製造業。)
+- repay sb. for her kindness
+  - 🔤 /rɪˈpeɪ/
+  - 💡 v. 報答，回報（常與 for 搭配，表因某事而感恩圖報）
+  - 📝 Employees strive to work hard to repay the company for its support. (員工努力工作以回報公司的支持。)
