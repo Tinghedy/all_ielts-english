@@ -2327,3 +2327,7 @@
   - 🔤 /ˈəʊ.pən mɔːr ˈbrɑːn.tʃɪz/
   - 💡 動詞片語，指企業開設更多分店或分支機構，常用於商業與經濟話題。
   - 📝 The successful café chain plans to open more branches across the country next year. (這家成功的咖啡連鎖店計劃明年在全國各地開設更多分店。)
+- internship program
+  - 🔤 /ˈɪn.tɜːn.ʃɪp ˈprəʊ.ɡræm/
+  - 💡 n. 實習計畫，指企業或機構提供給學生或新人的短期培訓工作。
+  - 📝 Participating in an internship program provides students with valuable practical experience. (參加實習計畫能為學生提供寶貴的實務經驗。)
