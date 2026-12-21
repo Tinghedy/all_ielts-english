@@ -2343,3 +2343,7 @@
   - 🔤 /baɪ ðə ɛnd ɒv ðɪs mʌnθ/
   - 💡 片語，在……月底前（用於未來時間點前完成的動作，常搭配完成式）。
   - 📝 The report must be submitted by the end of this month. (這份報告必須在本月底前繳交。)
+- the economy is in a slump
+  - 🔤 /ɪn ə slʌmp/
+  - 💡 n. 蕭條、經濟衰退（常用搭配詞如 economic slump）
+  - 📝 Many small businesses struggled to survive when the economy was in a slump. (許多小企業在經濟蕭條時掙扎求存。)
