@@ -353,3 +353,4 @@
 | 表達偏好／原因 | Catch every detail | 捕捉每一個細節 |
 | 城市 | KAOHSIUNG is a bustling port city | 高雄是一個熱鬧的港都 |
 | 表達偏好／原因 | Top priority | 首要任務 |
+| 科技 | Long periods of using screen time will reduce children’s concentration and disturb their sleep | 長時間使用螢幕會降低小孩的專心度並干擾他們的睡眠 |
