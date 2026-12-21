@@ -2261,3 +2261,7 @@
   - 🔤 /praɪˈɒr.ɪ.taɪz/
   - 💡 v. 把...排優先次序，優先考慮（常搭配 prioritize tasks / time）
   - 📝 Employees must learn to prioritize their daily tasks to meet strict deadlines. (員工必須學會優先處理日常工作以符合嚴格的期限。)
+- get off work
+  - 🔤 /ɡɛt ɒf wɜːk/
+  - 💡 phr. 下班（指離開工作場所或結束一天的工作），常用搭配詞為 get off work at [time]。
+  - 📝 Many employees feel exhausted after they get off work. (許多員工下班後都覺得精疲力竭。)
