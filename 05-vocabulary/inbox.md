@@ -2253,3 +2253,7 @@
   - 🔤 /ˈɒn.wədz/
   - 💡 adv. 向前，繼續（常與動詞如 move、march 搭配表示持續進行）
   - 📝 We must move onwards and face the challenges of the future. (我們必須繼續向前，勇敢面對未來的挑戰。)
+- bulk
+  - 🔤 /bʌlk/
+  - 💡 n. 大批、容量、體積；通常用在片語 in bulk（大量地）。
+  - 📝 Many supermarkets are trying to reduce plastic waste by selling goods in bulk. (許多超級市場正試圖透過大量販售商品來減少塑膠垃圾。)
