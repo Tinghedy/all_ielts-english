@@ -2347,3 +2347,7 @@
   - 🔤 /ɪn ə slʌmp/
   - 💡 n. 蕭條、經濟衰退（常用搭配詞如 economic slump）
   - 📝 Many small businesses struggled to survive when the economy was in a slump. (許多小企業在經濟蕭條時掙扎求存。)
+- get into a habit
+  - 🔤 /ɡet ˈɪn.tu ə ˈhæb.ɪt/
+  - 💡 養成習慣（v. phr.，常與 of + V-ing 搭配）
+  - 📝 Students should get into the habit of reading academic journals to improve their vocabulary. (學生應該養成閱讀學術期刊的習慣以增進詞彙量。)
