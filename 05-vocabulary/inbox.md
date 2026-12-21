@@ -2282,3 +2282,7 @@
   - 🔤 /klɒk ɪn ænd klɒk aʊt/
   - 💡 動詞片語，上下班打卡。常搭配 work 或 shift 使用。
   - 📝 Many modern companies allow flexible working hours instead of requiring employees to clock in and clock out strictly. (許多現代企業允許彈性工時，而不是要求員工嚴格上下班打卡。)
+- derive from
+  - 🔤 /dɪˈraɪv frɒm/
+  - 💡 (v. phr.) 起源於、衍生自，常與 to be derived from 連用表示某事物的來源。
+  - 📝 Many modern English words derive from Latin and Greek roots. (許多現代英語單字源自拉丁語和希臘語字根。)
