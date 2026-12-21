@@ -2303,3 +2303,7 @@
   - 🔤 /ˈlev.i ˈtæk.sɪz/
   - 💡 v. phrasal. 徵收稅金，通常用於政府向人民或企業課稅，常見搭配為 levy taxes on sth。
   - 📝 The government decided to levy taxes on carbon emissions to combat climate change. (政府決定對碳排放徵收稅金以對抗氣候變遷。)
+- boost its revenue
+  - 🔤 /buːst ɪts ˈrev.ə.njuː/
+  - 💡 v. 增加、提高營收（常與 revenue、economy 搭配使用）
+  - 📝 The company implemented new marketing strategies to boost its revenue. (公司實施了新的行銷策略來提高營收。)
