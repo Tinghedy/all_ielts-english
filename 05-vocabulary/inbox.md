@@ -2351,3 +2351,7 @@
   - 🔤 /ɡet ˈɪn.tu ə ˈhæb.ɪt/
   - 💡 養成習慣（v. phr.，常與 of + V-ing 搭配）
   - 📝 Students should get into the habit of reading academic journals to improve their vocabulary. (學生應該養成閱讀學術期刊的習慣以增進詞彙量。)
+- various problems
+  - 🔤 /ˈveə.ri.əs ˈprɒb.ləmz/
+  - 💡 adj. 各種不同的，常與復數名詞並用，表多樣性
+  - 📝 Students encounter various problems when adapting to a new educational environment. (學生在適應新的教育環境時會遇到各種問題。)
