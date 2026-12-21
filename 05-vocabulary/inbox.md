@@ -2311,3 +2311,7 @@
   - 🔤 /kɔːl ɒn/
   - 💡 phrv. 號召、呼籲某人做某事（正式用語，常接動詞不定式）
   - 📝 The government called on citizens to reduce energy consumption during the winter. (政府號召公民在冬季減少能源消耗。)
+- be rich in natural resources
+  - 🔤 /biː rɪtʃ ɪn ˈnætʃ.ər.əl rɪˈzɔː.sɪz/
+  - 💡 phr. 富含自然資源（常用於描述國家或地區的地理特徵，搭配詞為 be rich in）
+  - 📝 Many developing countries are rich in natural resources but lack the technology to process them. (許多發展中國家富含自然資源，但缺乏加工這些資源的技術。)
