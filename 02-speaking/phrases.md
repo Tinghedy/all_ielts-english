@@ -357,3 +357,4 @@
 | 疾病 | suffered from stress-related illness | 深受壓力所苦 |
 | 表達偏好／原因 | Looking at the remaining groups | 看看剩下的這幾組 |
 | 表達偏好／原因 | be likely to | 很有可能會…… |
+| 表達偏好／原因 | be prone to + 名詞/原形動詞 | 容易…… |
