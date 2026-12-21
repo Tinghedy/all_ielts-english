@@ -2290,3 +2290,8 @@
   - 🔤 /ðə beər ˈmɪn.ɪ.məm/
   - 💡 n. 最低限度，最少要求（常搭配 do, accept 等動詞）
   - 📝 Many companies only offer employees the bare minimum of training before they start working. (許多公司在員工開始工作前，只提供最低限度的培訓。)
+- at the expense of sth
+  - ✏️ 原寫：then expense of sth｜應使用介系詞片語 at the expense of，表示「以……為代價」。
+  - 🔤 /æt ði ɪkˈspens əv/
+  - 💡 ph. 以……為代價，犧牲……（常搭配利益、健康或環境等受損事物）
+  - 📝 We should not pursue economic growth at the expense of the environment. (我們不應該以環境為代價來追求經濟成長。)
