@@ -2274,3 +2274,7 @@
   - 🔤 /ˈlæt.ər/
   - 💡 the latter (代名詞/形容詞)，指前面提及的兩個事物中較後者、第二個，常與 the former (前者) 對應使用。
   - 📝 Between electric cars and public transport, the latter is more effective for reducing city carbon emissions. (在電動車和公共運輸之間，後者對於減少城市碳排放更為有效。)
+- strike a balance
+  - 🔤 /straɪk ə ˈbæl.əns/
+  - 💡 動詞片語，意指「取得平衡」，常搭配 between 介詞使用來表達在兩者間找平衡。
+  - 📝 Governments must strike a balance between economic growth and environmental protection. (政府必須在經濟成長與環境保護之間取得平衡。)
