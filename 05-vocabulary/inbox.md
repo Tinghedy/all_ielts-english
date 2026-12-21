@@ -2286,3 +2286,7 @@
   - 🔤 /dɪˈraɪv frɒm/
   - 💡 (v. phr.) 起源於、衍生自，常與 to be derived from 連用表示某事物的來源。
   - 📝 Many modern English words derive from Latin and Greek roots. (許多現代英語單字源自拉丁語和希臘語字根。)
+- the bare minimum
+  - 🔤 /ðə beər ˈmɪn.ɪ.məm/
+  - 💡 n. 最低限度，最少要求（常搭配 do, accept 等動詞）
+  - 📝 Many companies only offer employees the bare minimum of training before they start working. (許多公司在員工開始工作前，只提供最低限度的培訓。)
