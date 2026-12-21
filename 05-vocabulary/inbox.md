@@ -2299,3 +2299,7 @@
   - 🔤 /kʌt ˈpraɪ.sɪz/
   - 💡 v. phr. 降價，指商店或企業降低商品或服務的價格以吸引顧客，常搭配 competitive advantage 或 market share。
   - 📝 Many supermarkets cut prices to attract budget-conscious consumers during the economic downturn. (許多超級市場在經濟低迷期間降價以吸引精打細算的消費者。)
+- levy taxes
+  - 🔤 /ˈlev.i ˈtæk.sɪz/
+  - 💡 v. phrasal. 徵收稅金，通常用於政府向人民或企業課稅，常見搭配為 levy taxes on sth。
+  - 📝 The government decided to levy taxes on carbon emissions to combat climate change. (政府決定對碳排放徵收稅金以對抗氣候變遷。)
