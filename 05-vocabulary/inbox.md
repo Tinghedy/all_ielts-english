@@ -2315,3 +2315,7 @@
   - 🔤 /biː rɪtʃ ɪn ˈnætʃ.ər.əl rɪˈzɔː.sɪz/
   - 💡 phr. 富含自然資源（常用於描述國家或地區的地理特徵，搭配詞為 be rich in）
   - 📝 Many developing countries are rich in natural resources but lack the technology to process them. (許多發展中國家富含自然資源，但缺乏加工這些資源的技術。)
+- import
+  - 🔤 /ˈɪm.pɔːt/
+  - 💡 (n./v.) 進口，輸入。當動詞時常與介系詞 from 搭配使用。
+  - 📝 The country relies heavily on the import of raw materials for its manufacturing industry. (這個國家嚴重依賴進口原料來支撐其製造業。)
