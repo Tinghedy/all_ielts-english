@@ -2359,3 +2359,8 @@
   - 🔤 /ˈeɪ.aɪ ɪˈkɒn.ə.mi ɪz ˈbuːm.ɪŋ/
   - 💡 AI economy (n. 片語) 人工智慧經濟，指由人工智慧技術驅動及帶動的經濟體系與市場。
   - 📝 The rapid growth of the AI economy has created numerous high-tech job opportunities. (人工智慧經濟的快速成長創造了大量的高科技工作機會。)
+- get around
+  - ✏️ 原寫：et around｜動詞片語拼字錯誤，應為 get around 而非 et around。
+  - 🔤 /ɡet əˈraʊnd/
+  - 💡 phr. 四處走動、旅行；（消息等）流傳（常接地方或動名詞）。
+  - 📝 Public transportation makes it much easier for people to get around the city. (大眾運輸讓民眾在城市中四處移動變得容易許多。)
