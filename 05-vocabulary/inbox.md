@@ -2355,3 +2355,7 @@
   - 🔤 /ˈveə.ri.əs ˈprɒb.ləmz/
   - 💡 adj. 各種不同的，常與復數名詞並用，表多樣性
   - 📝 Students encounter various problems when adapting to a new educational environment. (學生在適應新的教育環境時會遇到各種問題。)
+- AI economy is booming
+  - 🔤 /ˈeɪ.aɪ ɪˈkɒn.ə.mi ɪz ˈbuːm.ɪŋ/
+  - 💡 AI economy (n. 片語) 人工智慧經濟，指由人工智慧技術驅動及帶動的經濟體系與市場。
+  - 📝 The rapid growth of the AI economy has created numerous high-tech job opportunities. (人工智慧經濟的快速成長創造了大量的高科技工作機會。)
