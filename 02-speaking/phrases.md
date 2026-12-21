@@ -359,3 +359,4 @@
 | 表達偏好／原因 | be likely to | 很有可能會…… |
 | 表達偏好／原因 | be prone to + 名詞/原形動詞 | 容易…… |
 | 表達偏好／原因 | share the same figure | 數字相同 |
+| 職業 | occupation= job= profession | 職業等於工作 |
