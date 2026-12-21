@@ -2295,3 +2295,7 @@
   - 🔤 /æt ði ɪkˈspens əv/
   - 💡 ph. 以……為代價，犧牲……（常搭配利益、健康或環境等受損事物）
   - 📝 We should not pursue economic growth at the expense of the environment. (我們不應該以環境為代價來追求經濟成長。)
+- cut prices
+  - 🔤 /kʌt ˈpraɪ.sɪz/
+  - 💡 v. phr. 降價，指商店或企業降低商品或服務的價格以吸引顧客，常搭配 competitive advantage 或 market share。
+  - 📝 Many supermarkets cut prices to attract budget-conscious consumers during the economic downturn. (許多超級市場在經濟低迷期間降價以吸引精打細算的消費者。)
