@@ -2249,3 +2249,7 @@
   - 🔤 /ˈstres ɪnˌdʒuːst ˈɪl.nəs/
   - 💡 n. 壓力引起的疾病（常與 work-related 或 lifestyle 等搭配詞連用）
   - 📝 Many modern professionals suffer from stress-induced illnesses due to long working hours. (許多現代專業人士因長時間工作而罹患壓力引起的疾病。)
+- onwards
+  - 🔤 /ˈɒn.wədz/
+  - 💡 adv. 向前，繼續（常與動詞如 move、march 搭配表示持續進行）
+  - 📝 We must move onwards and face the challenges of the future. (我們必須繼續向前，勇敢面對未來的挑戰。)
