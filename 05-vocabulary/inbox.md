@@ -2331,3 +2331,7 @@
   - 🔤 /ˈɪn.tɜːn.ʃɪp ˈprəʊ.ɡræm/
   - 💡 n. 實習計畫，指企業或機構提供給學生或新人的短期培訓工作。
   - 📝 Participating in an internship program provides students with valuable practical experience. (參加實習計畫能為學生提供寶貴的實務經驗。)
+- environmentally responsible
+  - 🔤 /ɪnˌvaɪ.rənˈmen.təl.i rɪˈspɒn.sɪb(ə)l/
+  - 💡 形容詞片語，表示對環境負有責任，常用來形容企業或行為在環保方面的負責態度，常與be、act等動詞連用。
+  - 📝 Many multinational corporations now strive to be environmentally responsible in order to meet global sustainability standards.（許多跨國公司現在努力做到環境負責，以符合全球永續標準。）
