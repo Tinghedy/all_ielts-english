@@ -2257,3 +2257,7 @@
   - 🔤 /bʌlk/
   - 💡 n. 大批、容量、體積；通常用在片語 in bulk（大量地）。
   - 📝 Many supermarkets are trying to reduce plastic waste by selling goods in bulk. (許多超級市場正試圖透過大量販售商品來減少塑膠垃圾。)
+- prioritize
+  - 🔤 /praɪˈɒr.ɪ.taɪz/
+  - 💡 v. 把...排優先次序，優先考慮（常搭配 prioritize tasks / time）
+  - 📝 Employees must learn to prioritize their daily tasks to meet strict deadlines. (員工必須學會優先處理日常工作以符合嚴格的期限。)
