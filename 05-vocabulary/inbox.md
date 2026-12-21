@@ -2307,3 +2307,7 @@
   - 🔤 /buːst ɪts ˈrev.ə.njuː/
   - 💡 v. 增加、提高營收（常與 revenue、economy 搭配使用）
   - 📝 The company implemented new marketing strategies to boost its revenue. (公司實施了新的行銷策略來提高營收。)
+- call on 某人 to v
+  - 🔤 /kɔːl ɒn/
+  - 💡 phrv. 號召、呼籲某人做某事（正式用語，常接動詞不定式）
+  - 📝 The government called on citizens to reduce energy consumption during the winter. (政府號召公民在冬季減少能源消耗。)
