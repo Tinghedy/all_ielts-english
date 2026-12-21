@@ -2323,3 +2323,7 @@
   - 🔤 /rɪˈpeɪ/
   - 💡 v. 報答，回報（常與 for 搭配，表因某事而感恩圖報）
   - 📝 Employees strive to work hard to repay the company for its support. (員工努力工作以回報公司的支持。)
+- open more branches
+  - 🔤 /ˈəʊ.pən mɔːr ˈbrɑːn.tʃɪz/
+  - 💡 動詞片語，指企業開設更多分店或分支機構，常用於商業與經濟話題。
+  - 📝 The successful café chain plans to open more branches across the country next year. (這家成功的咖啡連鎖店計劃明年在全國各地開設更多分店。)
