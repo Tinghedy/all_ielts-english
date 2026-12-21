@@ -2265,3 +2265,8 @@
   - 🔤 /ɡɛt ɒf wɜːk/
   - 💡 phr. 下班（指離開工作場所或結束一天的工作），常用搭配詞為 get off work at [time]。
   - 📝 Many employees feel exhausted after they get off work. (許多員工下班後都覺得精疲力竭。)
+- phenomenon
+  - ✏️ 原寫：phenomeun｜拼字錯誤，正確的單字為 phenomenon。
+  - 🔤 /fəˈnɒm.ɪ.nən/
+  - 💡 n. 現象（常用複數 phenomena），指可觀測到的事實或情況。
+  - 📝 Climate change is a global phenomenon that requires urgent international cooperation. (氣候變遷是一個需要緊急國際合作的全球現象。)
