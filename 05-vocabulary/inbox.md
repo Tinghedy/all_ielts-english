@@ -2243,3 +2243,9 @@
   - 🔤 /ˈmɒn.ɪ.tər.ɪŋ ˌprɒd.ʌkˈtɪv.ə.ti/
   - 💡 n. 監督生產力（指追蹤並評估工作效率的行為，常用於工作職場情境）
   - 📝 Remote work software often involves monitoring productivity to ensure employees stay on track. (遠距工作軟體通常涉及監控生產力，以確保員工步入正軌。)
+
+## 2026-12-21
+- stress-induced illness
+  - 🔤 /ˈstres ɪnˌdʒuːst ˈɪl.nəs/
+  - 💡 n. 壓力引起的疾病（常與 work-related 或 lifestyle 等搭配詞連用）
+  - 📝 Many modern professionals suffer from stress-induced illnesses due to long working hours. (許多現代專業人士因長時間工作而罹患壓力引起的疾病。)
