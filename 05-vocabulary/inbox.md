@@ -2278,3 +2278,7 @@
   - 🔤 /straɪk ə ˈbæl.əns/
   - 💡 動詞片語，意指「取得平衡」，常搭配 between 介詞使用來表達在兩者間找平衡。
   - 📝 Governments must strike a balance between economic growth and environmental protection. (政府必須在經濟成長與環境保護之間取得平衡。)
+- clock in and clock out
+  - 🔤 /klɒk ɪn ænd klɒk aʊt/
+  - 💡 動詞片語，上下班打卡。常搭配 work 或 shift 使用。
+  - 📝 Many modern companies allow flexible working hours instead of requiring employees to clock in and clock out strictly. (許多現代企業允許彈性工時，而不是要求員工嚴格上下班打卡。)
