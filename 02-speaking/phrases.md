@@ -361,3 +361,4 @@
 | 表達偏好／原因 | share the same figure | 數字相同 |
 | 職業 | occupation= job= profession | 職業等於工作 |
 | 朋友 | from different walks of life | 來自各行各業 |
+| 表達偏好／原因 | I have gained through work | 我在工作中獲得了…… |
