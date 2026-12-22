@@ -2390,3 +2390,8 @@
   - 🔤 /ə ˈpræk.tɪ.kəl ˈkɒm.prə.maɪz/
   - 💡 n. 切合實際的妥協方案，指雙方各退一步達成的務實協議（常搭配 reach/strike a ~）。
   - 📝 The committee reached a practical compromise to balance budget constraints and environmental concerns. (委員會達成了一個切合實際的妥協方案，以平衡預算限制與環保考量。)
+- emphasize + V-ing/N
+  - ✏️ 原寫：emphasize VIng/N｜動詞用法需加上連接符號或介系詞以呈現正確的文法結構。
+  - 🔤 /ˈem.fə.saɪz/
+  - 💡 vt. 強調，著重於某事或某個觀點（常用搭配：emphasize the importance of）。
+  - 📝 The professor emphasized the importance of critical thinking in academic research. (教授強調了批判性思考在學術研究中的重要性。)
