@@ -2432,3 +2432,7 @@
   - 🔤 /ˌsætɪsˈfækʃn wɪð/
   - 💡 n. 對...的滿意度（常與介系詞 with 搭配）
   - 📝 Employee satisfaction with remote work has increased significantly over the past year. (過去一年來，員工對遠距工作的滿意度顯著提升。)
+- provision
+  - 🔤 /prəˈvɪʒ.ən/
+  - 💡 n. 規定，條款；供應，提供 (常與 for 搭配)
+  - 📝 The new educational provision aims to support students from disadvantaged backgrounds. (這項新的教育規定旨在支援來自弱勢背景的學生。)
