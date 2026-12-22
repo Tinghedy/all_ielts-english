@@ -2399,3 +2399,7 @@
   - 🔤 /hɔːd ˈveɪ.kənt ˈprɒp.ə.tiz/
   - 💡 v. 囤積空置房產（hoard 指大量囤積，vacant properties 指無人居住的房產）
   - 📝 The government should implement higher taxes on developers who hoard vacant properties. (政府應該對囤積空置房產的開發商課徵更高稅收。)
+- regarding
+  - 🔤 /rɪˈɡɑː.dɪŋ/
+  - 💡 prep. 關於、至於 (formal)，常用於引出主題或書信開頭。
+  - 📝 Several new policies regarding environmental protection will be implemented next month. (下個月將實施幾項關於環境保護的新政策。)
