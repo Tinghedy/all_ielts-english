@@ -2411,3 +2411,7 @@
   - 🔤 /kəˈlekt ˈwɔː.tər/
   - 💡 collect (v.) 收集、採集；常用於 collect water / data / samples。
   - 📝 In many remote areas, residents have to collect water from nearby rivers to meet their daily needs. (在許多偏遠地區，居民必須從附近的河流取水以滿足日常需求。)
+- fill 容器 with sth
+  - 🔤 /fɪl/
+  - 💡 v. 裝滿，使充滿；常用搭配為 fill A with B（用 B 填滿 A）。
+  - 📝 Students should fill their water bottles with clean water before the hiking trip. (學生在健行活動前應該將水壺裝滿乾淨的水。)
