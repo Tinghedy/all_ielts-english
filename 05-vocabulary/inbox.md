@@ -2427,3 +2427,8 @@
   - 🔤 /ˈsek.ənd tuː lɑːst/
   - 💡 倒數第二的（形容詞片語，通常置於名詞前方，同義詞為 penultimate）
   - 📝 Candidates must submit their final essays by the second to last week of the semester. (考生必須在學期倒數第二週前繳交他們的最終論文。)
+- satisfaction with
+  - ✏️ 原寫：satisfacation with｜原單字拼字錯誤，應將中間的 c 改為 t。
+  - 🔤 /ˌsætɪsˈfækʃn wɪð/
+  - 💡 n. 對...的滿意度（常與介系詞 with 搭配）
+  - 📝 Employee satisfaction with remote work has increased significantly over the past year. (過去一年來，員工對遠距工作的滿意度顯著提升。)
