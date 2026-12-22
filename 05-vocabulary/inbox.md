@@ -2386,3 +2386,7 @@
   - 🔤 /praɪm/
   - 💡 adj. 主要的、最優質的；v. 事先準備、灌注（常作 prime sb for sth）
   - 📝 Teachers need to prime students with background knowledge before the lecture. (教師需要在講課前為學生準備好背景知識。)
+- a practical compromise
+  - 🔤 /ə ˈpræk.tɪ.kəl ˈkɒm.prə.maɪz/
+  - 💡 n. 切合實際的妥協方案，指雙方各退一步達成的務實協議（常搭配 reach/strike a ~）。
+  - 📝 The committee reached a practical compromise to balance budget constraints and environmental concerns. (委員會達成了一個切合實際的妥協方案，以平衡預算限制與環保考量。)
