@@ -2395,3 +2395,7 @@
   - 🔤 /ˈem.fə.saɪz/
   - 💡 vt. 強調，著重於某事或某個觀點（常用搭配：emphasize the importance of）。
   - 📝 The professor emphasized the importance of critical thinking in academic research. (教授強調了批判性思考在學術研究中的重要性。)
+- hoard vacant properties
+  - 🔤 /hɔːd ˈveɪ.kənt ˈprɒp.ə.tiz/
+  - 💡 v. 囤積空置房產（hoard 指大量囤積，vacant properties 指無人居住的房產）
+  - 📝 The government should implement higher taxes on developers who hoard vacant properties. (政府應該對囤積空置房產的開發商課徵更高稅收。)
