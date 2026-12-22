@@ -362,3 +362,4 @@
 | 職業 | occupation= job= profession | 職業等於工作 |
 | 朋友 | from different walks of life | 來自各行各業 |
 | 表達偏好／原因 | I have gained through work | 我在工作中獲得了…… |
+| 表達偏好／原因 | choose A over B | 比起 B 更傾向選擇 A |
