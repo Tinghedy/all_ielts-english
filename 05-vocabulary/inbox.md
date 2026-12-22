@@ -2423,3 +2423,7 @@
   - 🔤 /əˈkrɒs ˈdɪf.ər.ənt ˈkʌn.triz/
   - 💡 prep. 跨越、在...各國，常搭配 spread、culture 等詞。
   - 📝 Remote work has become increasingly popular across different countries. (遠距工作在不同國家中變得越來越普遍。)
+- second to last
+  - 🔤 /ˈsek.ənd tuː lɑːst/
+  - 💡 倒數第二的（形容詞片語，通常置於名詞前方，同義詞為 penultimate）
+  - 📝 Candidates must submit their final essays by the second to last week of the semester. (考生必須在學期倒數第二週前繳交他們的最終論文。)
