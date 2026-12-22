@@ -2370,3 +2370,7 @@
   - 🔤 /ˈbæŋk.nəʊt/
   - 💡 n. 紙鈔，銀行券（同义词为 paper money）
   - 📝 Many central banks are introducing plastic banknotes to replace paper ones. (許多中央銀行正在引進塑膠紙鈔來取代紙質紙鈔。)
+- manipulate
+  - 🔤 /məˈnɪp.jə.leɪt/
+  - 💡 v. 操縱、控制（常指巧妙或不正當地操控人、數據或情勢），搭配詞包含 manipulate data, manipulate someone.
+  - 📝 Advanced technology allows companies to manipulate massive amounts of user data efficiently. (先進的技術允許公司有效率地操縱大量的用戶數據。)
