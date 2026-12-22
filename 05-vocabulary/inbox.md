@@ -2364,3 +2364,9 @@
   - 🔤 /ɡet əˈraʊnd/
   - 💡 phr. 四處走動、旅行；（消息等）流傳（常接地方或動名詞）。
   - 📝 Public transportation makes it much easier for people to get around the city. (大眾運輸讓民眾在城市中四處移動變得容易許多。)
+
+## 2026-12-22
+- banknote
+  - 🔤 /ˈbæŋk.nəʊt/
+  - 💡 n. 紙鈔，銀行券（同义词为 paper money）
+  - 📝 Many central banks are introducing plastic banknotes to replace paper ones. (許多中央銀行正在引進塑膠紙鈔來取代紙質紙鈔。)
