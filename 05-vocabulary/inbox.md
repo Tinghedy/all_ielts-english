@@ -2382,3 +2382,7 @@
   - 🔤 /ˈhaʊs.həʊld/
   - 💡 n. 家庭，戶（指居住在同一屋簷下的人群，常作形容詞修飾詞如 household chores）
   - 📝 Modern household appliances have significantly reduced the time spent on domestic chores. (現代家用電器大大減少了從事家務的時間。)
+- prime
+  - 🔤 /praɪm/
+  - 💡 adj. 主要的、最優質的；v. 事先準備、灌注（常作 prime sb for sth）
+  - 📝 Teachers need to prime students with background knowledge before the lecture. (教師需要在講課前為學生準備好背景知識。)
