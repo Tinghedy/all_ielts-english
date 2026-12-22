@@ -2407,3 +2407,7 @@
   - 🔤 /ˈsʌb.sɪ.kwənt.li/
   - 💡 副詞，意為「隨後、接著」，常用於描述事件發生的先後順序或因果關係。
   - 📝 The company failed to meet its emission targets and was subsequently fined. (該公司未能達到其排放目標，隨後被處以罰款。)
+- collect water
+  - 🔤 /kəˈlekt ˈwɔː.tər/
+  - 💡 collect (v.) 收集、採集；常用於 collect water / data / samples。
+  - 📝 In many remote areas, residents have to collect water from nearby rivers to meet their daily needs. (在許多偏遠地區，居民必須從附近的河流取水以滿足日常需求。)
