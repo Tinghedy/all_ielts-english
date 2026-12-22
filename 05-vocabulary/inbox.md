@@ -2378,3 +2378,7 @@
   - 🔤 /tʃuːz ˈeɪ ˈoʊ.vər biː/
   - 💡 選擇 A 而非 B（動詞片語，常搭配名詞使用）
   - 📝 Many modern employees prefer to choose flexibility over traditional office hours. (許多現代員工偏好選擇彈性工作制而非傳統的辦公時間。)
+- household
+  - 🔤 /ˈhaʊs.həʊld/
+  - 💡 n. 家庭，戶（指居住在同一屋簷下的人群，常作形容詞修飾詞如 household chores）
+  - 📝 Modern household appliances have significantly reduced the time spent on domestic chores. (現代家用電器大大減少了從事家務的時間。)
