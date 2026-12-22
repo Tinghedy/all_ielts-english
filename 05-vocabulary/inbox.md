@@ -2374,3 +2374,7 @@
   - 🔤 /məˈnɪp.jə.leɪt/
   - 💡 v. 操縱、控制（常指巧妙或不正當地操控人、數據或情勢），搭配詞包含 manipulate data, manipulate someone.
   - 📝 Advanced technology allows companies to manipulate massive amounts of user data efficiently. (先進的技術允許公司有效率地操縱大量的用戶數據。)
+- choose A over B
+  - 🔤 /tʃuːz ˈeɪ ˈoʊ.vər biː/
+  - 💡 選擇 A 而非 B（動詞片語，常搭配名詞使用）
+  - 📝 Many modern employees prefer to choose flexibility over traditional office hours. (許多現代員工偏好選擇彈性工作制而非傳統的辦公時間。)
