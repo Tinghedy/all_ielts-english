@@ -2415,3 +2415,7 @@
   - 🔤 /fɪl/
   - 💡 v. 裝滿，使充滿；常用搭配為 fill A with B（用 B 填滿 A）。
   - 📝 Students should fill their water bottles with clean water before the hiking trip. (學生在健行活動前應該將水壺裝滿乾淨的水。)
+- pump the water out
+  - 🔤 /pʌmp ðə ˈwɔːtər aʊt/
+  - 💡 phr. 把水抽乾（pump sth. out 動詞片語，指用泵或抽水機將液體抽出）
+  - 📝 Rescue teams worked overnight to pump the water out of the flooded subway station. (救援隊伍徹夜工作，將淹水的地鐵站裏的水抽乾。)
