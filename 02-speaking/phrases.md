@@ -365,3 +365,4 @@
 | 表達偏好／原因 | choose A over B | 比起 B 更傾向選擇 A |
 | 表達偏好／原因 | there is a compelling example | 有一個很有說服力的例子 |
 | 表達偏好／原因 | I think a practical compromise | 我覺得這是一個很實際的折衷辦法 |
+| 政府 | pass stricter legislation | 通過更嚴格的法規 |
