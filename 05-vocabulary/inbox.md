@@ -2419,3 +2419,7 @@
   - 🔤 /pʌmp ðə ˈwɔːtər aʊt/
   - 💡 phr. 把水抽乾（pump sth. out 動詞片語，指用泵或抽水機將液體抽出）
   - 📝 Rescue teams worked overnight to pump the water out of the flooded subway station. (救援隊伍徹夜工作，將淹水的地鐵站裏的水抽乾。)
+- across different countries
+  - 🔤 /əˈkrɒs ˈdɪf.ər.ənt ˈkʌn.triz/
+  - 💡 prep. 跨越、在...各國，常搭配 spread、culture 等詞。
+  - 📝 Remote work has become increasingly popular across different countries. (遠距工作在不同國家中變得越來越普遍。)
