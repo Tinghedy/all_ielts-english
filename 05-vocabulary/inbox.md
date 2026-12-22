@@ -2403,3 +2403,7 @@
   - 🔤 /rɪˈɡɑː.dɪŋ/
   - 💡 prep. 關於、至於 (formal)，常用於引出主題或書信開頭。
   - 📝 Several new policies regarding environmental protection will be implemented next month. (下個月將實施幾項關於環境保護的新政策。)
+- subsequently
+  - 🔤 /ˈsʌb.sɪ.kwənt.li/
+  - 💡 副詞，意為「隨後、接著」，常用於描述事件發生的先後順序或因果關係。
+  - 📝 The company failed to meet its emission targets and was subsequently fined. (該公司未能達到其排放目標，隨後被處以罰款。)
