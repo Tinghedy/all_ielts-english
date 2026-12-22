@@ -238,3 +238,4 @@
 | process | linking | At the fifth stage | 第五步驟 |  | 2026-12-15 | 0 |
 | general | details | A comprised 40%. | A 佔了 40% | 主動語態、不加 of；✗ A was comprised of 40% | 2026-12-16 | 0 |
 | general | details | accounted for / made up / constituted | 佔……比例 | 怕跟 comprise 搞混就用這三個：沒有「被動＋ of」的陷阱 | 2026-12-16 | 0 |
+| process | details | The first stage involves Ving | 第一階段是…… |  | 2026-12-22 | 0 |
