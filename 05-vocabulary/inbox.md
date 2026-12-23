@@ -2436,3 +2436,9 @@
   - 🔤 /prəˈvɪʒ.ən/
   - 💡 n. 規定，條款；供應，提供 (常與 for 搭配)
   - 📝 The new educational provision aims to support students from disadvantaged backgrounds. (這項新的教育規定旨在支援來自弱勢背景的學生。)
+
+## 2026-12-23
+- inner city
+  - 🔤 /ˈɪn.ə ˌsɪt.i/
+  - 💡 （名詞/形容詞）市中心貧民區；指大城市中心較老舊、社經地位較低的地區。
+  - 📝 Many local authorities are struggling to secure funding for inner city schools. (許多地方政府正努力為市中心學校爭取經費。)
