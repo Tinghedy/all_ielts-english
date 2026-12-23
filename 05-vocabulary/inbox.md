@@ -2442,3 +2442,7 @@
   - 🔤 /ˈɪn.ə ˌsɪt.i/
   - 💡 （名詞/形容詞）市中心貧民區；指大城市中心較老舊、社經地位較低的地區。
   - 📝 Many local authorities are struggling to secure funding for inner city schools. (許多地方政府正努力為市中心學校爭取經費。)
+- On the whole
+  - 🔤 /ɒn ðə həʊl/
+  - 💡 片語，大致上、總體而言，常用於句首來做通盤的總結。
+  - 📝 On the whole, remote working has proven to be beneficial for employee productivity. (總體而言，遠距工作已被證明有助於提升員工的生產力。)
