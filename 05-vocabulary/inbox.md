@@ -2450,3 +2450,7 @@
   - 🔤 /ɡɪv praɪˈɒr.ə.ti tuː/
   - 💡 動詞片語，優先考慮、給予優先權（後接名詞或動名詞，常與 to 搭配）。
   - 📝 Universities should give priority to students from underprivileged backgrounds. (大學應該優先考慮來自弱勢背景的學生。)
+- policy makers authorities
+  - 🔤 /ˈpɒl.ə.si ˌmeɪ.kəz ɔːˈθɒr.ə.tiz/
+  - 💡 n. 決策當局，指制定政策的政府機關或權責機構
+  - 📝 Policy makers authorities must take immediate action to address climate change. (決策當局必須立即採取行動來應對氣候變遷。)
