@@ -2470,3 +2470,7 @@
   - 🔤 /ˈjuː.tɪ.laɪz/
   - 💡 v. 利用，使用（常指發揮效用或將資源轉化為實際用途，多用於正式文體，常搭配 resource）
   - 📝 Governments must utilize renewable energy sources to combat climate change. (政府必須利用再生能源來對抗氣候變遷。)
+- a comprehensive approach
+  - 🔤 /ˌkɒm.prɪˈhen.sɪv əˈprəʊtʃ/
+  - 💡 adj. 全面的、綜合的；approach 作名詞表「方法、途徑」（常搭配 to + N.）。
+  - 📝 The government needs a comprehensive approach to tackle climate change. (政府需要一個全面的方法來應對氣候變遷。)
