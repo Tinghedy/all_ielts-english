@@ -2474,3 +2474,8 @@
   - 🔤 /ˌkɒm.prɪˈhen.sɪv əˈprəʊtʃ/
   - 💡 adj. 全面的、綜合的；approach 作名詞表「方法、途徑」（常搭配 to + N.）。
   - 📝 The government needs a comprehensive approach to tackle climate change. (政府需要一個全面的方法來應對氣候變遷。)
+- develop new interests
+  - ✏️ 原寫：develop new intersts｜intersts 拼字錯誤，正確拼法為 interests。
+  - 🔤 /dɪˈvɛl.əp njuː ˈɪn.trəsts/
+  - 💡 v. + n. 培養新興趣（interst 為常見拼字誤區，應為 interests，可搭配 pursue new interests）
+  - 📝 University students should develop new interests outside their major to build a well-rounded profile. (大學生應該在主修之外培養新興趣，以建立全面的個人檔案。)
