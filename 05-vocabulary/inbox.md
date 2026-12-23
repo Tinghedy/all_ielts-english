@@ -2446,3 +2446,7 @@
   - 🔤 /ɒn ðə həʊl/
   - 💡 片語，大致上、總體而言，常用於句首來做通盤的總結。
   - 📝 On the whole, remote working has proven to be beneficial for employee productivity. (總體而言，遠距工作已被證明有助於提升員工的生產力。)
+- give priority to
+  - 🔤 /ɡɪv praɪˈɒr.ə.ti tuː/
+  - 💡 動詞片語，優先考慮、給予優先權（後接名詞或動名詞，常與 to 搭配）。
+  - 📝 Universities should give priority to students from underprivileged backgrounds. (大學應該優先考慮來自弱勢背景的學生。)
