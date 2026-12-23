@@ -2454,3 +2454,7 @@
   - 🔤 /ˈpɒl.ə.si ˌmeɪ.kəz ɔːˈθɒr.ə.tiz/
   - 💡 n. 決策當局，指制定政策的政府機關或權責機構
   - 📝 Policy makers authorities must take immediate action to address climate change. (決策當局必須立即採取行動來應對氣候變遷。)
+- safeguard
+  - 🔤 /ˈseɪf.ɡɑːd/
+  - 💡 動詞／名詞：保護、維護（ph. safeguard sth. against... 採取措施保護...免受...損害）
+  - 📝 Governments must implement stricter policies to safeguard the environment for future generations. (政府必須實施更嚴格的政策，為後代保護環境。)
