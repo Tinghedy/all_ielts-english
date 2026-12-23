@@ -2466,3 +2466,7 @@
   - 🔤 /ˈhɛvi ˈjuːzəz/
   - 💡 n. 重度使用者（指頻繁使用某產品、服務或網路的人，常用於科技或商業情境）
   - 📝 Tech companies often collect data from heavy users to improve their software. (科技公司常收集重度使用者的資料來改善他們的軟體。)
+- utilize
+  - 🔤 /ˈjuː.tɪ.laɪz/
+  - 💡 v. 利用，使用（常指發揮效用或將資源轉化為實際用途，多用於正式文體，常搭配 resource）
+  - 📝 Governments must utilize renewable energy sources to combat climate change. (政府必須利用再生能源來對抗氣候變遷。)
