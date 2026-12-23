@@ -2462,3 +2462,7 @@
   - 🔤 /əˈtɛmpt tuː/
   - 💡 v. 嘗試、企圖（後接原形動詞，常考於學術或正式情境）
   - 📝 Governments worldwide must attempt to reduce carbon emissions significantly. (世界各國政府必須試著大幅減少碳排放量。)
+- heavy users
+  - 🔤 /ˈhɛvi ˈjuːzəz/
+  - 💡 n. 重度使用者（指頻繁使用某產品、服務或網路的人，常用於科技或商業情境）
+  - 📝 Tech companies often collect data from heavy users to improve their software. (科技公司常收集重度使用者的資料來改善他們的軟體。)
