@@ -375,3 +375,4 @@
 | 表達偏好／原因 | It's a welcome change. | 這真是個令人高興的改變。 |
 | 政府 | legislature | 立法機關 |
 | 政府 | interfere in | 干涉…… |
+| 政府 | intervene | 介入或干涉 |
