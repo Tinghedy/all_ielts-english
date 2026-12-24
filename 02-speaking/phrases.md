@@ -367,3 +367,4 @@
 | 表達偏好／原因 | I think a practical compromise | 我覺得這是一個很實際的折衷辦法 |
 | 政府 | pass stricter legislation | 通過更嚴格的法規 |
 | 犯罪 | housing speculation | 炒房 |
+| 環境 | alternative resources | 替代資源 |
