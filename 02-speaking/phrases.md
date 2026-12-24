@@ -371,3 +371,4 @@
 | 環境 | renewable sources | 可再生能源 |
 | 環境 | coal, oil, natural gas | 煤炭、石油、天然氣 |
 | 環境 | carbon dioxide | 二氧化碳 |
+| 環境 | the same lesson applies to | 這道理也適用於…… |
