@@ -368,3 +368,4 @@
 | 政府 | pass stricter legislation | 通過更嚴格的法規 |
 | 犯罪 | housing speculation | 炒房 |
 | 環境 | alternative resources | 替代資源 |
+| 環境 | renewable sources | 可再生能源 |
