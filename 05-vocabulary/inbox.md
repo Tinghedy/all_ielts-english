@@ -2485,3 +2485,7 @@
   - 🔤 /kreɪt/
   - 💡 n. 木條箱、貨箱；vt. 把...裝入箱中（常用於運輸或包裝貨物）
   - 📝 The workers packed the fragile electronic devices into a wooden crate. (工人們把易碎的電子設備裝進了木箱裡。)
+- along
+  - 🔤 /əˈlɒŋ/
+  - 💡 prep./adv. 順著，沿著；一同，偕同（常與 come、go、bring 等動詞連用）
+  - 📝 Many local residents came along to support the new environmental initiative. (許多當地居民一起來支持這項新的環保倡議。)
