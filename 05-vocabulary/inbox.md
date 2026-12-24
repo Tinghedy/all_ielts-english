@@ -2479,3 +2479,9 @@
   - 🔤 /dɪˈvɛl.əp njuː ˈɪn.trəsts/
   - 💡 v. + n. 培養新興趣（interst 為常見拼字誤區，應為 interests，可搭配 pursue new interests）
   - 📝 University students should develop new interests outside their major to build a well-rounded profile. (大學生應該在主修之外培養新興趣，以建立全面的個人檔案。)
+
+## 2026-12-24
+- crate
+  - 🔤 /kreɪt/
+  - 💡 n. 木條箱、貨箱；vt. 把...裝入箱中（常用於運輸或包裝貨物）
+  - 📝 The workers packed the fragile electronic devices into a wooden crate. (工人們把易碎的電子設備裝進了木箱裡。)
