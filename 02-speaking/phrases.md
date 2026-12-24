@@ -374,3 +374,4 @@
 | 環境 | the same lesson applies to | 這道理也適用於…… |
 | 表達偏好／原因 | It's a welcome change. | 這真是個令人高興的改變。 |
 | 政府 | legislature | 立法機關 |
+| 政府 | interfere in | 干涉…… |
