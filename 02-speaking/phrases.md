@@ -369,3 +369,4 @@
 | 犯罪 | housing speculation | 炒房 |
 | 環境 | alternative resources | 替代資源 |
 | 環境 | renewable sources | 可再生能源 |
+| 環境 | coal, oil, natural gas | 煤炭、石油、天然氣 |
