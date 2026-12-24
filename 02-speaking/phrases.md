@@ -370,3 +370,4 @@
 | 環境 | alternative resources | 替代資源 |
 | 環境 | renewable sources | 可再生能源 |
 | 環境 | coal, oil, natural gas | 煤炭、石油、天然氣 |
+| 環境 | carbon dioxide | 二氧化碳 |
