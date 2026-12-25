@@ -376,3 +376,4 @@
 | 政府 | legislature | 立法機關 |
 | 政府 | interfere in | 干涉…… |
 | 政府 | intervene | 介入或干涉 |
+| 表達偏好／原因 | He remains consistent | 他始終如一 |
