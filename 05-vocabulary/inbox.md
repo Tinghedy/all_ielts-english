@@ -2495,3 +2495,7 @@
   - 🔤 /bi ˈɒb.lɪ.ɡeɪ.tɪd tuː/
   - 💡 phr. 有義務去做某事，常與動詞原形連用 (adj.)
   - 📝 Employees are obligated to protect company data from unauthorized access. (員工有義務保護公司數據免受未授權的訪問。)
+- stroke of luck
+  - 🔤 /strəʊk ɒv lʌk/
+  - 💡 n. 幸運的巧合，意外的好運（常作 a stroke of luck）
+  - 📝 Getting the last ticket for the seminar was a pure stroke of luck. (能拿到研討會的最後一張票純粹是個意外的幸運。)
