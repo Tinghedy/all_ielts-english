@@ -2489,3 +2489,9 @@
   - 🔤 /əˈlɒŋ/
   - 💡 prep./adv. 順著，沿著；一同，偕同（常與 come、go、bring 等動詞連用）
   - 📝 Many local residents came along to support the new environmental initiative. (許多當地居民一起來支持這項新的環保倡議。)
+
+## 2026-12-26
+- be obligated to
+  - 🔤 /bi ˈɒb.lɪ.ɡeɪ.tɪd tuː/
+  - 💡 phr. 有義務去做某事，常與動詞原形連用 (adj.)
+  - 📝 Employees are obligated to protect company data from unauthorized access. (員工有義務保護公司數據免受未授權的訪問。)
