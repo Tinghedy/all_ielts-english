@@ -2499,3 +2499,7 @@
   - 🔤 /strəʊk ɒv lʌk/
   - 💡 n. 幸運的巧合，意外的好運（常作 a stroke of luck）
   - 📝 Getting the last ticket for the seminar was a pure stroke of luck. (能拿到研討會的最後一張票純粹是個意外的幸運。)
+- cosmetic sellers
+  - 🔤 /kɒzˈmet.ɪk ˈsel.əz/
+  - 💡 n. 化妝品銷售商、化妝品業者 (通常指販售保養品與美妝產品的商家或品牌)
+  - 📝 Many cosmetic sellers are now shifting towards eco-friendly packaging to attract green consumers. (許多化妝品業者現在正轉向環保包裝以吸引綠色消費者。)
