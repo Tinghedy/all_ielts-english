@@ -2509,3 +2509,7 @@
   - 🔤 /ˈstɛp ˌkaʊnt/
   - 💡 n. 步數（指步行時所走過的步數，常與 daily 搭配）
   - 📝 Monitoring your daily step count is a simple way to maintain a healthy lifestyle. (監控你每天的步數是保持健康生活方式的簡單方法。)
+- inconvenient
+  - 🔤 /ɪnˈkɒn.vɪn.i.ənt/
+  - 💡 adj. 不便的、有困難的（常與介詞 for 連用，指對某人造成不便）
+  - 📝 It is inconvenient for employees to commute during peak hours. (在尖峰時段通勤對員工來說很不方便。)
