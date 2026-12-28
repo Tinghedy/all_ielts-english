@@ -2513,3 +2513,8 @@
   - 🔤 /ɪnˈkɒn.vɪn.i.ənt/
   - 💡 adj. 不便的、有困難的（常與介詞 for 連用，指對某人造成不便）
   - 📝 It is inconvenient for employees to commute during peak hours. (在尖峰時段通勤對員工來說很不方便。)
+- wasteful
+  - ✏️ 原寫：wateful｜拼字錯誤，正確的形容詞應拼為 wasteful。
+  - 🔤 /ˈweɪs.fəl/
+  - 💡 adj. 浪費的；常與介詞 of 搭配（be wasteful of time/resources）。
+  - 📝 Being wasteful with energy resources can severely damage the environment. (對能源資源的浪費會嚴重破壞環境。)
