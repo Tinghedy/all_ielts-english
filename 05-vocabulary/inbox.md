@@ -2503,3 +2503,9 @@
   - 🔤 /kɒzˈmet.ɪk ˈsel.əz/
   - 💡 n. 化妝品銷售商、化妝品業者 (通常指販售保養品與美妝產品的商家或品牌)
   - 📝 Many cosmetic sellers are now shifting towards eco-friendly packaging to attract green consumers. (許多化妝品業者現在正轉向環保包裝以吸引綠色消費者。)
+
+## 2026-12-28
+- step count
+  - 🔤 /ˈstɛp ˌkaʊnt/
+  - 💡 n. 步數（指步行時所走過的步數，常與 daily 搭配）
+  - 📝 Monitoring your daily step count is a simple way to maintain a healthy lifestyle. (監控你每天的步數是保持健康生活方式的簡單方法。)
