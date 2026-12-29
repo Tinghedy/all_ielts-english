@@ -2540,3 +2540,7 @@
   - 🔤 /baʊns bæk frɒm ə lɒs/
   - 💡 phrasal verb, 指在失敗或困難後迅速恢復或振作起來，常用於描寫挫折後的復原。
   - 📝 Students need to develop the resilience to bounce back from a loss when they fail an important exam. (學生需要培養在重要考試失利後迅速振作的韌性。)
+- resist the temptation
+  - 🔤 /rɪˈzɪst ðə tɛmpˈteɪʃən/
+  - 💡 v. phr. 抵抗誘惑（搭配詞：resist the temptation to do sth）
+  - 📝 Students must learn to resist the temptation to check their phones while studying. (學生必須學會抗拒在讀書時查看手機的誘惑。)
