@@ -2544,3 +2544,7 @@
   - 🔤 /rɪˈzɪst ðə tɛmpˈteɪʃən/
   - 💡 v. phr. 抵抗誘惑（搭配詞：resist the temptation to do sth）
   - 📝 Students must learn to resist the temptation to check their phones while studying. (學生必須學會抗拒在讀書時查看手機的誘惑。)
+- must-visit
+  - 🔤 /ˈmʌst ˈvɪz.ɪt/
+  - 💡 adj. 必訪的、不容錯過的（常置於名詞前作定語，如 a must-visit destination）
+  - 📝 The newly opened science museum is a must-visit attraction for families in the city. (這座新開的科學博物館是城裡家庭不容錯過的景點。)
