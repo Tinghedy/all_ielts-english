@@ -2528,3 +2528,7 @@
   - 🔤 /ˈʌn.dər ɪˈmɛs ˈprɛʃ.ər/
   - 💡 phr. 承受巨大的壓力（immense 為形容詞，表極大的、巨大的）
   - 📝 Many modern students are under immense pressure to achieve high academic scores. (許多現代學生為了取得高學業成績而承受著巨大的壓力。)
+- pay a fortune
+  - 🔤 /peɪ ə ˈfɔː.tʃuːn/
+  - 💡 (phr.) 花大錢、付出巨資（常與 for 搭配使用）
+  - 📝 Many consumers are willing to pay a fortune for eco-friendly products. (許多消費者願意花大錢購買環保產品。)
