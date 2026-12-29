@@ -2524,3 +2524,7 @@
   - 🔤 /ˈtaɪ.ni əˈpɑːt.mənt/
   - 💡 n. 極小的公寓，常用於描述空間狹窄或都會區居住型態（搭配詞：live in a tiny apartment）
   - 📝 Many young professionals in London can only afford to live in a tiny apartment. (倫敦許多青年專業人士只能負擔得起住在極小的公寓裡。)
+- under immense pressure
+  - 🔤 /ˈʌn.dər ɪˈmɛs ˈprɛʃ.ər/
+  - 💡 phr. 承受巨大的壓力（immense 為形容詞，表極大的、巨大的）
+  - 📝 Many modern students are under immense pressure to achieve high academic scores. (許多現代學生為了取得高學業成績而承受著巨大的壓力。)
