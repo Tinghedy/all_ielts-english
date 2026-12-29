@@ -381,3 +381,4 @@
 | 物品形容詞 | durable and light | 堅固又輕便 |
 | 科技 | laboratory | 實驗室 |
 | 犯罪 | monopolise the market | 獨佔…… |
+| 表達偏好／原因 | This is the first time I have lived away from my family | 這是第一次離家生活 |
