@@ -2532,3 +2532,7 @@
   - 🔤 /peɪ ə ˈfɔː.tʃuːn/
   - 💡 (phr.) 花大錢、付出巨資（常與 for 搭配使用）
   - 📝 Many consumers are willing to pay a fortune for eco-friendly products. (許多消費者願意花大錢購買環保產品。)
+- As far as I’m concerned
+  - 🔤 /æz fɑːr æz aɪm kənˈsɜːnd/
+  - 💡 片語，就我而言 / 依我看，常在雅思寫作或口說中用來表達個人觀點。
+  - 📝 As far as I'm concerned, remote working improves productivity. (就我而言，遠距工作能提高生產力。)
