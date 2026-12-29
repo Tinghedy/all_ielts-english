@@ -2518,3 +2518,9 @@
   - 🔤 /ˈweɪs.fəl/
   - 💡 adj. 浪費的；常與介詞 of 搭配（be wasteful of time/resources）。
   - 📝 Being wasteful with energy resources can severely damage the environment. (對能源資源的浪費會嚴重破壞環境。)
+
+## 2026-12-29
+- tiny apartment
+  - 🔤 /ˈtaɪ.ni əˈpɑːt.mənt/
+  - 💡 n. 極小的公寓，常用於描述空間狹窄或都會區居住型態（搭配詞：live in a tiny apartment）
+  - 📝 Many young professionals in London can only afford to live in a tiny apartment. (倫敦許多青年專業人士只能負擔得起住在極小的公寓裡。)
