@@ -379,3 +379,4 @@
 | 表達偏好／原因 | He remains consistent | 他始終如一 |
 | 物品形容詞 | carry much more emotional weight | 承載更多……的情感分量 |
 | 物品形容詞 | durable and light | 堅固又輕便 |
+| 科技 | laboratory | 實驗室 |
