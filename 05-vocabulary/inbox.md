@@ -2536,3 +2536,7 @@
   - 🔤 /æz fɑːr æz aɪm kənˈsɜːnd/
   - 💡 片語，就我而言 / 依我看，常在雅思寫作或口說中用來表達個人觀點。
   - 📝 As far as I'm concerned, remote working improves productivity. (就我而言，遠距工作能提高生產力。)
+- bounce back from a loss
+  - 🔤 /baʊns bæk frɒm ə lɒs/
+  - 💡 phrasal verb, 指在失敗或困難後迅速恢復或振作起來，常用於描寫挫折後的復原。
+  - 📝 Students need to develop the resilience to bounce back from a loss when they fail an important exam. (學生需要培養在重要考試失利後迅速振作的韌性。)
