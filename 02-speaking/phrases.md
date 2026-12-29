@@ -380,3 +380,4 @@
 | 物品形容詞 | carry much more emotional weight | 承載更多……的情感分量 |
 | 物品形容詞 | durable and light | 堅固又輕便 |
 | 科技 | laboratory | 實驗室 |
+| 犯罪 | monopolise the market | 獨佔…… |
