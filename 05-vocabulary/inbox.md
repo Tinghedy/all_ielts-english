@@ -2554,3 +2554,7 @@
   - 🔤 /ˌɪr.ɪˈpleɪ.sə.bəl/
   - 💡 adj. 無法替代的、不可取代的（常搭配 human resource 或 value）
   - 📝 Experienced teachers play an irreplaceable role in shaping students' critical thinking skills. (經驗豐富的教師在形塑學生的批判性思考能力方面扮演著不可取代的角色。)
+- keeps me engaged
+  - 🔤 /kiːps miː ɪnˈɡeɪdʒd/
+  - 💡 v. phr. 使保持投入、使感興趣 (engage sb. 表示吸引某人的注意並使其參與)
+  - 📝 Interactive whiteboards in the classroom keep students engaged during the lessons. (教室裡的互動式白板能讓學生在課堂中保持專注。)
