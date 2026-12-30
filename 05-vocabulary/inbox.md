@@ -2558,3 +2558,7 @@
   - 🔤 /kiːps miː ɪnˈɡeɪdʒd/
   - 💡 v. phr. 使保持投入、使感興趣 (engage sb. 表示吸引某人的注意並使其參與)
   - 📝 Interactive whiteboards in the classroom keep students engaged during the lessons. (教室裡的互動式白板能讓學生在課堂中保持專注。)
+- crafts
+  - 🔤 /krɑːfts/
+  - 💡 n. 手藝、工藝品（指需要特殊技巧的實作活動或製成品）
+  - 📝 Traditional crafts are preserved and promoted to enrich cultural tourism. (傳統手藝被保存與推廣以豐富文化旅遊。)
