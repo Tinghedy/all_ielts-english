@@ -2548,3 +2548,9 @@
   - 🔤 /ˈmʌst ˈvɪz.ɪt/
   - 💡 adj. 必訪的、不容錯過的（常置於名詞前作定語，如 a must-visit destination）
   - 📝 The newly opened science museum is a must-visit attraction for families in the city. (這座新開的科學博物館是城裡家庭不容錯過的景點。)
+
+## 2026-12-30
+- irreplaceable
+  - 🔤 /ˌɪr.ɪˈpleɪ.sə.bəl/
+  - 💡 adj. 無法替代的、不可取代的（常搭配 human resource 或 value）
+  - 📝 Experienced teachers play an irreplaceable role in shaping students' critical thinking skills. (經驗豐富的教師在形塑學生的批判性思考能力方面扮演著不可取代的角色。)
