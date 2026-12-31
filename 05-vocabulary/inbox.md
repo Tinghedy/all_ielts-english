@@ -2588,3 +2588,7 @@
   - 🔤 /ɪkˈspɛr.ɪ.mənt/
   - 💡 n. 實驗，嘗試（常搭配 conduct / perform an experiment）
   - 📝 Scientists conducted a series of experiments to test the new drug. (科學家們進行了一系列實驗來測試這款新藥。)
+- Concerted
+  - 🔤 /kənˈsɜː.tɪd/
+  - 💡 adj. 協同一致的，全力以赴的（通常用於 concerted effort，表示共同努力）
+  - 📝 The government needs to take concerted action to address climate change. (政府需要採取協同一致的行動來應對氣候變遷。)
