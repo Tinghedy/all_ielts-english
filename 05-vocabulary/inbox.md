@@ -2612,3 +2612,7 @@
   - 🔤 /ˈvɛn.juː/
   - 💡 n. 活動場地、集會地點（常用搭配詞如 hold a venue、conference venue）
   - 📝 The university is searching for a suitable venue for the international conference. (這所大學正在為國際會議尋找合適的場地。)
+- packed
+  - 🔤 /pækt/
+  - 💡 adj. 擠滿人的，擁擠的（常與 be packed with 搭配使用）
+  - 📝 The lecture hall was packed with students eager to hear the professor's insights on climate change. (演講廳裡擠滿了急於聆聽教授對氣候變遷見解的學生。)
