@@ -403,3 +403,4 @@
 | 科技 | after the emergence of social media | 社群媒體出現之後 |
 | 團隊領導 | minister of sports | 體育部長 |
 | 政府 | make efforts for younger generations | 為後代子孫做出努力 |
+| 政府 | the right to know | 知情權 |
