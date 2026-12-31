@@ -2620,3 +2620,7 @@
   - 🔤 /ˈæl.ə.keɪt fʌndz tuː/
   - 💡 分配資金、撥款（動詞片語，常搭配 allocate funds to something/someone）
   - 📝 The government needs to allocate funds to renewable energy projects. (政府需要撥款給再生能源專案。)
+- neighboring areas
+  - 🔤 /ˈneɪ.bər.ɪŋ ˈeə.ri.əz/
+  - 💡 adj. 相鄰的、附近的（用於形容詞，常搭配 regions、countries 或 areas）
+  - 📝 Pollution from the industrial zone frequently affects neighboring areas. (來自工業區的汙染經常影響鄰近地區。)
