@@ -392,3 +392,4 @@
 | 政府 | ask the government to do sth. | 要求政府做……（to 不能省略） |
 | 政府 | cut government spending | 削減政府支出（不說 financial expenditure，語意重複） |
 | 政府 | a stadium | 大型體育場（gymnasium 是健身房或學校體育館） |
+| 政府 | a widely discussed issue | 一個被廣泛討論的議題（a 後面接單數 issue） |
