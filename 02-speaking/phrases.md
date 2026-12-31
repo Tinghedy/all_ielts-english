@@ -395,3 +395,4 @@
 | 政府 | a widely discussed issue | 一個被廣泛討論的議題（a 後面接單數 issue） |
 | 政府 | in the surrounding areas | 在周邊地區（不說 neighbor districts） |
 | 政府 | over the past few decades | 過去幾十年來（the past 不能省略，搭配現在完成式） |
+| 政府 | find it difficult to host international events | 覺得很難主辦國際賽事 |
