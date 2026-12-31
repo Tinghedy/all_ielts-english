@@ -2572,3 +2572,7 @@
   - 🔤 /ˈef.ərt.ləs.li/
   - 💡 adv. 不費力地，輕鬆地（用於形容動作進行得非常順暢、沒有阻礙）
   - 📝 With the help of advanced technology, students can access online learning resources effortlessly. (藉由先進科技的幫助，學生可以輕鬆取得線上學習資源。)
+- unprecedented
+  - 🔤 /ʌnˈprɛs.ɪ.den.tɪd/
+  - 💡 adj. 前所未有的，空前的（常與 scale, challenge 等詞搭配）
+  - 📝 The COVID-19 pandemic caused unprecedented disruptions to global supply chains. (COVID-19 大流行對全球供應鏈造成了前所未有的破壞。)
