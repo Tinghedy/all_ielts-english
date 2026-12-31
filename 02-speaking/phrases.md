@@ -400,3 +400,4 @@
 | 政府 | Undoubtedly, governments should invest in public services. | 毫無疑問，政府應該投資公共服務。（拼字：Undoubtedly） |
 | 政府 | In other words, they believe that... | 換句話說，他們認為……（換句話說時不用 As mentioned above） |
 | 政府 | While some people think that A, I believe that B. | 雖然有些人認為 A，但我認為 B。（While 子句不能單獨成句） |
+| 科技 | after the emergence of social media | 社群媒體出現之後 |
