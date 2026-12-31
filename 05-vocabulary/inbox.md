@@ -2616,3 +2616,7 @@
   - 🔤 /pækt/
   - 💡 adj. 擠滿人的，擁擠的（常與 be packed with 搭配使用）
   - 📝 The lecture hall was packed with students eager to hear the professor's insights on climate change. (演講廳裡擠滿了急於聆聽教授對氣候變遷見解的學生。)
+- allocate funds to
+  - 🔤 /ˈæl.ə.keɪt fʌndz tuː/
+  - 💡 分配資金、撥款（動詞片語，常搭配 allocate funds to something/someone）
+  - 📝 The government needs to allocate funds to renewable energy projects. (政府需要撥款給再生能源專案。)
