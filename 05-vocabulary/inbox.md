@@ -2608,3 +2608,7 @@
   - 🔤 /ˌkɒst ɪˈfek.tɪv/
   - 💡 adj. 符合經濟效益的、具成本效益的（常搭配 solution, method, approach 等詞）
   - 📝 Investing in renewable energy is becoming more cost-effective for modern businesses. (投資再生能源對現代企業而言正變得更具成本效益。)
+- venue
+  - 🔤 /ˈvɛn.juː/
+  - 💡 n. 活動場地、集會地點（常用搭配詞如 hold a venue、conference venue）
+  - 📝 The university is searching for a suitable venue for the international conference. (這所大學正在為國際會議尋找合適的場地。)
