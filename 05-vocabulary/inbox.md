@@ -2638,3 +2638,7 @@
   - 🔤 /ˈself ˌdɪs.ə.plɪn/
   - 💡 n. 自律，自我約束（常用搭配：have/maintain self-discipline）
   - 📝 Studying abroad requires a high level of self-discipline. (出國留學需要高度的自律。)
+- boost self-esteem
+  - 🔤 /buːst sɛlft ɪˈstiːm/
+  - 💡 n. 自尊心 (phr. 提升自信，常用動詞搭配 boost/build)
+  - 📝 Participating in group discussions can help students boost their self-esteem and communication skills. (參與小組討論有助於學生提升自尊心與溝通技巧。)
