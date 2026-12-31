@@ -397,3 +397,4 @@
 | 政府 | over the past few decades | 過去幾十年來（the past 不能省略，搭配現在完成式） |
 | 政府 | find it difficult to host international events | 覺得很難主辦國際賽事 |
 | 政府 | continue to strive for opportunities | 持續爭取機會（strive 後面要有 for，不和 try to 連用） |
+| 政府 | Undoubtedly, governments should invest in public services. | 毫無疑問，政府應該投資公共服務。（拼字：Undoubtedly） |
