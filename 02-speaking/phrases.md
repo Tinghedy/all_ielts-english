@@ -396,3 +396,4 @@
 | 政府 | in the surrounding areas | 在周邊地區（不說 neighbor districts） |
 | 政府 | over the past few decades | 過去幾十年來（the past 不能省略，搭配現在完成式） |
 | 政府 | find it difficult to host international events | 覺得很難主辦國際賽事 |
+| 政府 | continue to strive for opportunities | 持續爭取機會（strive 後面要有 for，不和 try to 連用） |
