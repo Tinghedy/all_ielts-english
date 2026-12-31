@@ -2600,3 +2600,7 @@
   - 🔤 /ˈvɪz.ɪ.tər əˈtræk.ʃən/
   - 💡 n. 觀光景點，指吸引遊客前往參觀的場所或設施（常搭配 popular, major 等形容詞）。
   - 📝 The newly opened museum has quickly become a major visitor attraction in the city. (這間新開的博物館迅速成為該市主要的觀光景點。)
+- tourist
+  - 🔤 /ˈtʊə.rɪst/
+  - 💡 n. 旅客，觀光客（常作 tourist destination/industry）
+  - 📝 Many historic cities struggle to balance local needs with tourist demands. (許多歷史名城都在努力平衡當地需求與觀光客的需求。)
