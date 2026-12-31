@@ -2592,3 +2592,7 @@
   - 🔤 /kənˈsɜː.tɪd/
   - 💡 adj. 協同一致的，全力以赴的（通常用於 concerted effort，表示共同努力）
   - 📝 The government needs to take concerted action to address climate change. (政府需要採取協同一致的行動來應對氣候變遷。)
+- make a concerted effort to
+  - 🔤 /ˈmeɪk ə kənˈsɜː.tɪd ˈef.ət tuː/
+  - 💡 phr. 做出共同的 / 堅決的努力 (後面常接原形動詞)
+  - 📝 The government must make a concerted effort to reduce carbon emissions. (政府必須共同努力減少碳排放。)
