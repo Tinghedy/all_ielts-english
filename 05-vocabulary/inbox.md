@@ -2580,3 +2580,7 @@
   - 🔤 /ˈseɪf.ɡɑːd/
   - 💡 動詞/名詞，保護、維護，常用於 safeguard against（防範...）。
   - 📝 Governments must implement strict policies to safeguard citizens' privacy in the digital age. (政府必須實施嚴格的政策，在數位時代保護公民的隱私。)
+- public figure
+  - 🔤 /ˈpʌb.lɪk ˈfɪɡ.ər/
+  - 💡 n. 公眾人物，指因職業或行徑備受大眾關注的人（常搭配 become a ~）
+  - 📝 As a public figure, she has to deal with constant media scrutiny. (身為公眾人物，她必須應付持續的媒體審查。)
