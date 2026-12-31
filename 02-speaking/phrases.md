@@ -390,3 +390,4 @@
 | 政府 | expenditure on new venues | 花在新場館上的支出（介系詞用 on，不用 for） |
 | 政府 | become a white elephant | 變成蚊子館（用 a，不是 an） |
 | 政府 | ask the government to do sth. | 要求政府做……（to 不能省略） |
+| 政府 | cut government spending | 削減政府支出（不說 financial expenditure，語意重複） |
