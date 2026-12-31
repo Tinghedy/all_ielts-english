@@ -2634,3 +2634,7 @@
   - 🔤 /ˈtɒd.lər/
   - 💡 n. 學步幼兒（指剛學會走路的小孩，約一到三歲），常與 stage 或 period 連用。
   - 📝 Early childhood education often focuses on the social development of the toddler. (幼兒早期教育通常著重於學步兒的社會化發展。)
+- self-discipline
+  - 🔤 /ˈself ˌdɪs.ə.plɪn/
+  - 💡 n. 自律，自我約束（常用搭配：have/maintain self-discipline）
+  - 📝 Studying abroad requires a high level of self-discipline. (出國留學需要高度的自律。)
