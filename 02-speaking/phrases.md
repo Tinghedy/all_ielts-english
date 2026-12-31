@@ -387,3 +387,4 @@
 | 政府 | spend money on N/V-ing | 把錢花在……（不說 spend funding；funding 不可數，搭配 allocate funding to） |
 | 政府 | cost-effective | 划算的、錢花得值得的（economical 是「省錢的」，意思不同） |
 | 政府 | be worried that + 句子 | 擔心……（worried about 後面只能接名詞） |
+| 政府 | expenditure on new venues | 花在新場館上的支出（介系詞用 on，不用 for） |
