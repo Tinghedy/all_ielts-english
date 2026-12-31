@@ -2604,3 +2604,7 @@
   - 🔤 /ˈtʊə.rɪst/
   - 💡 n. 旅客，觀光客（常作 tourist destination/industry）
   - 📝 Many historic cities struggle to balance local needs with tourist demands. (許多歷史名城都在努力平衡當地需求與觀光客的需求。)
+- cost-effective
+  - 🔤 /ˌkɒst ɪˈfek.tɪv/
+  - 💡 adj. 符合經濟效益的、具成本效益的（常搭配 solution, method, approach 等詞）
+  - 📝 Investing in renewable energy is becoming more cost-effective for modern businesses. (投資再生能源對現代企業而言正變得更具成本效益。)
