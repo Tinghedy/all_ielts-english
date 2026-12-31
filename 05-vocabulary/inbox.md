@@ -2562,3 +2562,9 @@
   - 🔤 /krɑːfts/
   - 💡 n. 手藝、工藝品（指需要特殊技巧的實作活動或製成品）
   - 📝 Traditional crafts are preserved and promoted to enrich cultural tourism. (傳統手藝被保存與推廣以豐富文化旅遊。)
+
+## 2026-12-31
+- since the rise of
+  - 🔤 /sɪns ðə raɪz ɒv/
+  - 💡 prep. 自從...興起以來（常用於連接子句，帶出時間起點，常搭配趨勢、科技或社會變遷等名詞）
+  - 📝 Since the rise of social media, communication patterns have shifted dramatically. (自從社群媒體興起以來，溝通模式已經發生了巨大的轉變。)
