@@ -2576,3 +2576,7 @@
   - 🔤 /ʌnˈprɛs.ɪ.den.tɪd/
   - 💡 adj. 前所未有的，空前的（常與 scale, challenge 等詞搭配）
   - 📝 The COVID-19 pandemic caused unprecedented disruptions to global supply chains. (COVID-19 大流行對全球供應鏈造成了前所未有的破壞。)
+- safeguard
+  - 🔤 /ˈseɪf.ɡɑːd/
+  - 💡 動詞/名詞，保護、維護，常用於 safeguard against（防範...）。
+  - 📝 Governments must implement strict policies to safeguard citizens' privacy in the digital age. (政府必須實施嚴格的政策，在數位時代保護公民的隱私。)
