@@ -385,3 +385,4 @@
 | 表達偏好／原因 | enjoy the independence | 享受獨立自主 |
 | 政府 | national defence | 國防 |
 | 政府 | spend money on N/V-ing | 把錢花在……（不說 spend funding；funding 不可數，搭配 allocate funding to） |
+| 政府 | cost-effective | 划算的、錢花得值得的（economical 是「省錢的」，意思不同） |
