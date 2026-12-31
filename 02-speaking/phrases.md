@@ -383,3 +383,4 @@
 | 犯罪 | monopolise the market | 獨佔…… |
 | 表達偏好／原因 | This is the first time I have lived away from my family | 這是第一次離家生活 |
 | 表達偏好／原因 | enjoy the independence | 享受獨立自主 |
+| 政府 | national defence | 國防 |
