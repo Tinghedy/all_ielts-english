@@ -404,3 +404,4 @@
 | 團隊領導 | minister of sports | 體育部長 |
 | 政府 | make efforts for younger generations | 為後代子孫做出努力 |
 | 政府 | the right to know | 知情權 |
+| 犯罪 | Some influencers propagate harmful beauty standards. | 有些網紅在散播有害的外貌標準。 |
