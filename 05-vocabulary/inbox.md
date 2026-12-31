@@ -2596,3 +2596,7 @@
   - 🔤 /ˈmeɪk ə kənˈsɜː.tɪd ˈef.ət tuː/
   - 💡 phr. 做出共同的 / 堅決的努力 (後面常接原形動詞)
   - 📝 The government must make a concerted effort to reduce carbon emissions. (政府必須共同努力減少碳排放。)
+- visitor attraction
+  - 🔤 /ˈvɪz.ɪ.tər əˈtræk.ʃən/
+  - 💡 n. 觀光景點，指吸引遊客前往參觀的場所或設施（常搭配 popular, major 等形容詞）。
+  - 📝 The newly opened museum has quickly become a major visitor attraction in the city. (這間新開的博物館迅速成為該市主要的觀光景點。)
