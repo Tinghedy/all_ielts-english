@@ -402,3 +402,4 @@
 | 政府 | While some people think that A, I believe that B. | 雖然有些人認為 A，但我認為 B。（While 子句不能單獨成句） |
 | 科技 | after the emergence of social media | 社群媒體出現之後 |
 | 團隊領導 | minister of sports | 體育部長 |
+| 政府 | make efforts for younger generations | 為後代子孫做出努力 |
