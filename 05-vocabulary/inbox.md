@@ -2628,3 +2628,9 @@
   - 🔤 /mɪnst pɔːk raɪs/
   - 💡 n. 滷肉飯，指用剁碎或絞碎的豬肉加上醬油等調味料燉煮後淋在白飯上的台灣傳統小吃
   - 📝 Minced pork rice is arguably the most famous comfort food in Taiwan. (滷肉飯可說是台灣最著名的家常美食。)
+
+## 2027-01-01
+- toddler
+  - 🔤 /ˈtɒd.lər/
+  - 💡 n. 學步幼兒（指剛學會走路的小孩，約一到三歲），常與 stage 或 period 連用。
+  - 📝 Early childhood education often focuses on the social development of the toddler. (幼兒早期教育通常著重於學步兒的社會化發展。)
