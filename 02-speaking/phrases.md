@@ -394,3 +394,4 @@
 | 政府 | a stadium | 大型體育場（gymnasium 是健身房或學校體育館） |
 | 政府 | a widely discussed issue | 一個被廣泛討論的議題（a 後面接單數 issue） |
 | 政府 | in the surrounding areas | 在周邊地區（不說 neighbor districts） |
+| 政府 | over the past few decades | 過去幾十年來（the past 不能省略，搭配現在完成式） |
