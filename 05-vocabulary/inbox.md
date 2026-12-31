@@ -2568,3 +2568,7 @@
   - 🔤 /sɪns ðə raɪz ɒv/
   - 💡 prep. 自從...興起以來（常用於連接子句，帶出時間起點，常搭配趨勢、科技或社會變遷等名詞）
   - 📝 Since the rise of social media, communication patterns have shifted dramatically. (自從社群媒體興起以來，溝通模式已經發生了巨大的轉變。)
+- effortlessly
+  - 🔤 /ˈef.ərt.ləs.li/
+  - 💡 adv. 不費力地，輕鬆地（用於形容動作進行得非常順暢、沒有阻礙）
+  - 📝 With the help of advanced technology, students can access online learning resources effortlessly. (藉由先進科技的幫助，學生可以輕鬆取得線上學習資源。)
