@@ -2670,3 +2670,7 @@
   - 🔤 /ˈsuː.pə.vaɪz ˈhəʊm.wɜːk/
   - 💡 v. 監督、指導（作業或工作），常用搭配詞 supervise children's study
   - 📝 Parents should supervise homework to ensure children understand the core concepts. (父母應該監督作業以確保孩子理解核心概念。)
+- excessively indulgent
+  - 🔤 /ɪkˈses.ɪv.li ɪnˈdʌl.dʒənt/
+  - 💡 adj. 過度縱容的、放縱的（常修飾行為或態度，如 indulgent parents）
+  - 📝 Excessively indulgent parenting can hinder children's development of self-discipline. (過度縱容的教養方式可能會妨礙兒童自律能力的發展。)
