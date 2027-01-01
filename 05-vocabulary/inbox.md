@@ -2650,3 +2650,7 @@
   - 🔤 /ˈsteɪ.bəl ruːˈtiːn/
   - 💡 n. 穩定的例行公事（指規律且固定作息）
   - 📝 Maintaining a stable routine helps students manage their stress during exam periods. (維持穩定的作息有助於學生在考試期間管理壓力。)
+- quality time
+  - 🔤 /ˈkwɒl.ə.ti taɪm/
+  - 💡 n. 相處的美好時光（指專注陪伴家人、伴侶或朋友的高品質時間）
+  - 📝 Parents should spend quality time with their children every day to build strong relationships. (父母每天都應該花美好的時光陪伴孩子，以建立緊密的親子關係。)
