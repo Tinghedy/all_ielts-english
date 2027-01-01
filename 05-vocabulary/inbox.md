@@ -2646,3 +2646,7 @@
   - 🔤 /bɪld ə strɒŋ bɒnd wɪð/
   - 💡 建立緊密的聯繫（動詞片語，常用於人際關係、家庭或社群，常搭配 strengthen / form）
   - 📝 Teachers should build a strong bond with students to create a positive learning environment. (老師應該與學生建立緊密的聯繫，以營造積極的學習環境。)
+- stable routine
+  - 🔤 /ˈsteɪ.bəl ruːˈtiːn/
+  - 💡 n. 穩定的例行公事（指規律且固定作息）
+  - 📝 Maintaining a stable routine helps students manage their stress during exam periods. (維持穩定的作息有助於學生在考試期間管理壓力。)
