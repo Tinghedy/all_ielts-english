@@ -2662,3 +2662,7 @@
   - 🔤 /ˈɜː.li ˈtʃaɪld.hʊd/
   - 💡 n. 早年童年期（指從出生到大約八歲的成長階段）
   - 📝 Early childhood education plays a crucial role in shaping a child's cognitive development. (幼兒教育在形塑兒童的認知發展中扮演著至關重要的角色。)
+- psychologist
+  - 🔤 /saɪˈkɒl.ə.dʒɪst/
+  - 💡 n. 心理學家，指受過專業心理學訓練並從事研究或臨床治療的專家（常用搭配：clinical psychologist 臨床心理學家）。
+  - 📝 Many universities are offering counseling services provided by a professional psychologist. (許多大學都提供由專業心理學家提供的諮商服務。)
