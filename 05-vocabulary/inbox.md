@@ -2654,3 +2654,7 @@
   - 🔤 /ˈkwɒl.ə.ti taɪm/
   - 💡 n. 相處的美好時光（指專注陪伴家人、伴侶或朋友的高品質時間）
   - 📝 Parents should spend quality time with their children every day to build strong relationships. (父母每天都應該花美好的時光陪伴孩子，以建立緊密的親子關係。)
+- set aside
+  - 🔤 /sɛt əˈsaɪd/
+  - 💡 動詞片語，意指「撥出（時間或金錢）、留出」，常用於規劃或預算場景（搭配詞：set aside time/money）。
+  - 📝 We need to set aside more funds for environmental research. (我們需要為環境研究撥出更多資金。)
