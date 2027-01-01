@@ -2642,3 +2642,7 @@
   - 🔤 /buːst sɛlft ɪˈstiːm/
   - 💡 n. 自尊心 (phr. 提升自信，常用動詞搭配 boost/build)
   - 📝 Participating in group discussions can help students boost their self-esteem and communication skills. (參與小組討論有助於學生提升自尊心與溝通技巧。)
+- build a strong bond with
+  - 🔤 /bɪld ə strɒŋ bɒnd wɪð/
+  - 💡 建立緊密的聯繫（動詞片語，常用於人際關係、家庭或社群，常搭配 strengthen / form）
+  - 📝 Teachers should build a strong bond with students to create a positive learning environment. (老師應該與學生建立緊密的聯繫，以營造積極的學習環境。)
