@@ -2658,3 +2658,7 @@
   - 🔤 /sɛt əˈsaɪd/
   - 💡 動詞片語，意指「撥出（時間或金錢）、留出」，常用於規劃或預算場景（搭配詞：set aside time/money）。
   - 📝 We need to set aside more funds for environmental research. (我們需要為環境研究撥出更多資金。)
+- early childhood
+  - 🔤 /ˈɜː.li ˈtʃaɪld.hʊd/
+  - 💡 n. 早年童年期（指從出生到大約八歲的成長階段）
+  - 📝 Early childhood education plays a crucial role in shaping a child's cognitive development. (幼兒教育在形塑兒童的認知發展中扮演著至關重要的角色。)
