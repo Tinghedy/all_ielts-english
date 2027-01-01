@@ -2666,3 +2666,7 @@
   - 🔤 /saɪˈkɒl.ə.dʒɪst/
   - 💡 n. 心理學家，指受過專業心理學訓練並從事研究或臨床治療的專家（常用搭配：clinical psychologist 臨床心理學家）。
   - 📝 Many universities are offering counseling services provided by a professional psychologist. (許多大學都提供由專業心理學家提供的諮商服務。)
+- supervise homework
+  - 🔤 /ˈsuː.pə.vaɪz ˈhəʊm.wɜːk/
+  - 💡 v. 監督、指導（作業或工作），常用搭配詞 supervise children's study
+  - 📝 Parents should supervise homework to ensure children understand the core concepts. (父母應該監督作業以確保孩子理解核心概念。)
