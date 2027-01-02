@@ -2674,3 +2674,9 @@
   - 🔤 /ɪkˈses.ɪv.li ɪnˈdʌl.dʒənt/
   - 💡 adj. 過度縱容的、放縱的（常修飾行為或態度，如 indulgent parents）
   - 📝 Excessively indulgent parenting can hinder children's development of self-discipline. (過度縱容的教養方式可能會妨礙兒童自律能力的發展。)
+
+## 2027-01-02
+- hinder
+  - 🔤 /ˈhɪn.dər/
+  - 💡 v. 阻礙，妨礙（常與 progress, development 搭配）
+  - 📝 Poor infrastructure can hinder economic development in developing countries. (基礎設施落後會阻礙發展中國家的經濟發展。)
