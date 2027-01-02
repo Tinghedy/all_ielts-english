@@ -2680,3 +2680,8 @@
   - 🔤 /ˈhɪn.dər/
   - 💡 v. 阻礙，妨礙（常與 progress, development 搭配）
   - 📝 Poor infrastructure can hinder economic development in developing countries. (基礎設施落後會阻礙發展中國家的經濟發展。)
+- discourage
+  - ✏️ 原寫：disencourage｜沒有 "disencourage" 這個單字，正確的前綴是 "dis-"，應寫為 "discourage"。
+  - 🔤 /dɪsˈkʌr.ɪdʒ/
+  - 💡 discourage (v.) 使氣餒、勸阻。常搭配 discourage someone from doing something（勸阻某人做某事）。
+  - 📝 Strict regulations discourage companies from dumping waste into the ocean. (嚴格的法規阻止了公司將廢物傾倒進海洋中。)
